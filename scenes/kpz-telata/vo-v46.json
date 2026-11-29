@@ -6,7 +6,7 @@
  "gap": 0.18,
  "lead_in": 0.1,
  "tail": 0.2,
- "tempo": 1.04,
+ "tempo": 1.0426,
  "segments": [
   {
    "id": "hook0",
@@ -150,7 +150,8 @@
    "el": {
     "context": false,
     "seed": 33
-   }
+   },
+   "tempo": 0.86
   },
   {
    "id": "mil1",
