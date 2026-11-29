@@ -322,3 +322,9 @@ KPZ: „Udělej širokoúhlou verzi videa. Budeme to pouštět na VeganFestu mez
 - Render: `node …/render.mjs reel-kpz-foto-16x9.html --audio assets-platno/vo.wav --out out/kpz-telata-platno-16x9.mp4`.
 - Změny ve svislé verzi se do plátna dostanou novým `python3 make-wide.py` (nové prvky potřebují pozici ve `wide.css`).
 
+## Do v46 (reel) – připraveno, nerenderováno
+
+| # | datum | úprava | stav |
+|---|---|---|---|
+| 1 | 2026-11-29 | 1:46 „Není to bizarní důsledek systému?“ – KPZ: „mezeru za tím, ať víc vyzní otázka; případně poslední slovo víc jako otázku“. `vo-v46.json`: pauza po bon5 0,19 → **0,8 s** (jako ve v16), tempo 1,0366 → 1,040 → 2:58,8. Nové take otázky (eleven_v3 seed 7/21/33, v2 seed 77) změřeny – stoupání na konci −2,4 až +1,1 půltónu; současný take (v2, bez kontextu, seed 33) **+3,8 půltónu = pořád nejvíc** → nechán. Nové take jsou v `el-cache`. | hlas připraven (`assets-v46`), čeká na render |
+
