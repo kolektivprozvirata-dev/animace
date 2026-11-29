@@ -329,3 +329,7 @@ KPZ: „Udělej širokoúhlou verzi videa. Budeme to pouštět na VeganFestu mez
 | 1 | 2026-11-29 | 1:46 „Není to bizarní důsledek systému?“ – KPZ: „mezeru za tím, ať víc vyzní otázka; případně poslední slovo víc jako otázku“. `vo-v46.json`: pauza po bon5 0,19 → **0,8 s** (jako ve v16), tempo 1,0366 → 1,040 → 2:58,8. Nové take otázky (eleven_v3 seed 7/21/33, v2 seed 77) změřeny – stoupání na konci −2,4 až +1,1 půltónu; současný take (v2, bez kontextu, seed 33) **+3,8 půltónu = pořád nejvíc** → nechán. Nové take jsou v `el-cache`. | ✅ |
 | 2 | 2026-11-29 | KPZ: „Ta otázka je furt taková rychlá.“ → ukázky A/B/C s větou před i po (KPZ: „pošli to s větou předtím a potom, abych slyšel kontrast“) → **„Chci verzi C“**: jen otázka `"tempo": 0.86` (o ~17 % pomaleji než zbytek; nová volba segmentu v `tts.py`), zbytek tempo 1,040 → 1,0426 → **2:58,8**. Render `out/kpz-telata-reel-v46.mp4`. | ✅ |
 
+## v47 (reel, 2026-11-29)
+
+KPZ: „V 1:44 zkrať tu pauzu za otázkou tak o 20 %.“ → `vo-v47.json`: pauza po bon5 0,8 → **0,64 s**, vše z cache, **2:58,7**. Render `out/kpz-telata-reel-v47.mp4`.
+
