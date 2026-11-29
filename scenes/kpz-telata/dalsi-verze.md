@@ -341,3 +341,7 @@ KPZ: „Ještě o 10 %.“ → pauza za otázkou 0,64 → **0,58 s**, vše z cac
 
 KPZ: „Ještě zkrať mezeru o 10 %.“ → pauza za otázkou 0,58 → **0,52 s**, vše z cache. Render `out/kpz-telata-reel-v49.mp4`.
 
+## v50 (reel, 2026-11-29)
+
+KPZ: „Ještě to zkrať o 10 %.“ → pauza za otázkou 0,52 → **0,47 s**, vše z cache. Render `out/kpz-telata-reel-v50.mp4`.
+
