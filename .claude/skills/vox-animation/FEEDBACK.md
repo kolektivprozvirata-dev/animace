@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.29.1**
+**Verze skillu: 0.29.2**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -16,7 +16,7 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 - **[titulky]** Čísla s mezerou (9 500) se mezi titulky nedělí – číslo musí být celé v jednom kousku (`tts.py` → pevná mezera). _(2026-10-19, kpz-telata v5)_
 - **[zvuk]** Voiceover: Piper, hlas `cs_CZ-jirka-medium` (`scripts/tts.py`) – od v13 jen náhled/záloha (viz ElevenLabs níže). Bez patetické hudby. _(2026-10-14, kpz-telata)_
 - **[zvuk]** Hlas KPZ: **ElevenLabs, voice_id `dSByRdUbTGloB7TFA1qD`** (od v13; dřív zvažované 7JbZPqJGWUfXXBim0T8U, Fpj3lp9mRnYq6RZpHq9D – ten o 60 % pomalejší, nevejde se), model `eleven_multilingual_v2`, `tts.py --engine elevenlabs`. Klíč = network secret pro `api.elevenlabs.io` (hlavička `xi-api-key`). Nahrávky commitovat (`"el_cache"` ve vo.json) – jsou placené a nedeterministické. _(2026-10-24, kpz-telata)_
-- **[zvuk]** Otázka musí znít jako otázka (stoupnout na konci). Když nezní: vygenerovat několik verzí jen té věty (seed, bez kontextu, pauza, model `eleven_v3`), změřit stoupnutí melodie a poslat 3–5 na výběr; vybraná se zapíše k segmentu `"el": {…}`. U KPZ vyhrál `eleven_v3` bez kontextu. **Řečnická otázka navíc pomaleji než zbytek** (segment `"tempo": 0.86`) a **pauza za ní ~0,65 s** (0,8 s bylo dlouhé); ukázky posílat vždy s větou před a po (kontrast). _(2026-10-24, kpz-telata v13; doplněno 2026-11-29, v46)_
+- **[zvuk]** Otázka musí znít jako otázka (stoupnout na konci). Když nezní: vygenerovat několik verzí jen té věty (seed, bez kontextu, pauza, model `eleven_v3`), změřit stoupnutí melodie a poslat 3–5 na výběr; vybraná se zapíše k segmentu `"el": {…}`. U KPZ vyhrál `eleven_v3` bez kontextu. **Řečnická otázka navíc pomaleji než zbytek** (segment `"tempo": 0.86`) a **pauza za ní ~0,6 s** (0,8 s bylo dlouhé, KPZ zkrátili na 0,58); ukázky posílat vždy s větou před a po (kontrast). _(2026-10-24, kpz-telata v13; doplněno 2026-11-29, v46)_
 - **[zvuk]** Hlas ElevenLabs **bez slyšitelných nádechů** mezi větami a u čárek („vždycky když dořekne část věty, tak se nadechne – to je na hovno“) – `tts.py` je vystřihne (výchozí); místo nich max. 0,15 s ticha, pauzy mezi větami pak doladit přes `pause` (u KPZ +0,15 s, ať to nezní uspěchaně). _(2026-10-24, kpz-telata v13)_
 - **[zvuk]** Hlas nesmí mít „střihy“: žádné digitální ticho mezi slovy a větami (pod hlasem tichý `room_tone`, výchozí −66 dBFS), žádné zbytky zvuku za posledním slovem nahrávky (`clean_edges`); ověřit skenem skoků hlasitosti a poslechem ve sluchátkách. _(2026-10-24, kpz-telata v13)_
 - **[zvuk]** Věta po otázce / nový odstavec má začít jako nová věta, ne „chcíple“ navazovat – u ElevenLabs bez kontextu (`"context": false`), příp. `eleven_v3` jako u otázky. _(2026-10-24, kpz-telata v13)_
@@ -166,3 +166,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-11-26 | 0.28.0 | kpz-telata plátno 16:9 | „Širokoúhlá verze pro VeganFest na plátno, žádný socky.“ „Zdroje v popisku oddělej, audio klidně pomalejší – normální vyprávění.“ | Verze pro plátno = jiná pravidla než sítě: bez limitu délky, hlas tempo ~0,95 a delší pauzy, žádné „v popisku“, logo na konci déle. 16:9 ze svislé scény generátorem (`make-wide.py` + `wide.css` s pozicemi, `window.WIDE`), ne ruční kopií. |
 | 2026-11-29 | 0.29.0 | kpz-telata v46 | „Mezera za ‚Není to bizarní důsledek systému?‘, ať víc vyzní otázka.“ → „Ta otázka je furt taková rychlá.“ → „Pošli to s větou předtím a potom, abych slyšel kontrast.“ → „Chci verzi C.“ | `tts.py`: `tempo` i v segmentu. Řečnická otázka: pomaleji (~0,86) + pauza ~0,8 s; nové take nestoupaly víc než vybraný (měřeno). Ukázky vždy v kontextu (věta před a po). |
 | 2026-11-29 | 0.29.1 | kpz-telata v47 | „V 1:44 zkrať tu pauzu za otázkou tak o 20 %.“ | Pauza za řečnickou otázkou 0,64 s (0,8 bylo moc). |
+| 2026-11-29 | 0.29.2 | kpz-telata v48 | „Ještě o 10 %.“ (pauza za otázkou) | 0,58 s. |

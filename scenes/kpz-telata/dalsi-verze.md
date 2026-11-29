@@ -333,3 +333,7 @@ KPZ: „Udělej širokoúhlou verzi videa. Budeme to pouštět na VeganFestu mez
 
 KPZ: „V 1:44 zkrať tu pauzu za otázkou tak o 20 %.“ → `vo-v47.json`: pauza po bon5 0,8 → **0,64 s**, vše z cache, **2:58,7**. Render `out/kpz-telata-reel-v47.mp4`.
 
+## v48 (reel, 2026-11-29)
+
+KPZ: „Ještě o 10 %.“ → pauza za otázkou 0,64 → **0,58 s**, vše z cache. Render `out/kpz-telata-reel-v48.mp4`.
+
