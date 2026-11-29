@@ -349,7 +349,8 @@ KPZ: „Ještě to zkrať o 10 %.“ → pauza za otázkou 0,52 → **0,47 s**, 
 
 KPZ: „Ještě o 10 % to zkrať.“ → mezera za otázkou 0,47 → **0,42 s**, vše z cache. Render `out/kpz-telata-reel-v51.mp4`.
 
-## v52 (reel, 2026-11-29) – připraveno, nerenderováno
+## v52 (reel, 2026-11-29) – **FINÁLNÍ VERZE REELU**
 
 KPZ: „Ještě to zkrať o 10 %, myslím tu mezeru. Pošli zvukovou ukázku.“ → mezera za otázkou 0,42 → **0,38 s**, vše z cache, 2:58,4. Poslána jen ukázka `out/v52-ukazka-otazka.mp3`; scéna už načítá `assets-v52`.
+- KPZ: „OK, pošli mi to takto. To bude final.“ → render `out/kpz-telata-reel-v52-final.mp4` (2:58,4). Zdroj pravdy: `reel-kpz-foto.html` + `vo-v52.json` / `assets-v52` (vo.wav se skládá z `el-cache` přes `tts.py`).
 
