@@ -1,6 +1,10 @@
 # Zdroje k reelu o telatech – texty pro sítě (finální v52)
 
-## Instagram (bez odkazů – IG je neumí proklikat)
+## Instagram – krátký řádek se zdroji přímo do popisku (popisek + zdroje = 2153 znaků z limitu 2 200)
+
+📚 Zdroje: VÚŽV (Staněk 2014, Šárová 2021, Malá 2023, Bučková 2020, Stěhulová 2008, Kašná 2022) · EFSA 2023 · Beaver 2019 · Meagher 2019 · Eriksson 2022 · Náš chov 2018, 2026 · VFU Brno 2024 · MZe/ČSÚ · Agropress 2025
+
+## Instagram – podrobné zdroje do prvního komentáře (bez odkazů – IG je neumí proklikat)
 
 📚 Žádné dojmy. Každé tvrzení ve videu má zdroj – a většina je česká.
 
