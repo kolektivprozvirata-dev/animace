@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.29.7**
+**Verze skillu: 0.29.8**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -172,3 +172,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-11-29 | 0.29.5 | kpz-telata v51 | „Ještě o 10 % to zkrať.“ | Mezera za otázkou 0,42 s. |
 | 2026-11-29 | 0.29.6 | kpz-telata v52 | „Ještě to zkrať o 10 %, myslím tu mezeru. Jo, pošli zvukovou ukázku.“ | 0,38 s. Při dolaďování pauz posílat jen zvukovou ukázku v kontextu, celé video až na pokyn (šetří čas i render). |
 | 2026-11-29 | 0.29.7 | kpz-telata v52 | „OK, pošli mi to takto. To bude final.“ | ✅ Finální reel v52 (2:58,4). |
+| 2026-11-30 | 0.29.8 | kpz-telata | „Napiš mi zdroje na Instagram a na Facebook, jako marketingový expert – jen zdroje, ale ať to nějak vypadá.“ | `scenes/kpz-telata/zdroje-socky.md`: IG bez odkazů (krátké řádky „tvrzení – zdroj“ po kapitolách videa, emoji nadpisy), FB s proklikávacími odkazy; jen zdroje, které jsou ve finálním videu. |

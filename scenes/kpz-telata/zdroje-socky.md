@@ -1,0 +1,87 @@
+# Zdroje k reelu o telatech – texty pro sítě (finální v52)
+
+## Instagram (bez odkazů – IG je neumí proklikat)
+
+📚 Žádné dojmy. Každé tvrzení ve videu má zdroj – a většina je česká.
+
+🍼 ÚVOD
+→ Tele pryč do 12 h na 87,5 % farem, boxy na 96,7 % farem (vzorek 136 farem) – Staněk a kol. 2014, VÚŽV
+→ Do 12 h, v boxu až 8 týdnů – R. Šárová (VÚŽV), Náš chov 2021
+→ „Včasné oddělení“, nad 2 h víc nemocí – metodika VÚŽV, Malá a kol. 2023
+→ Často hned po porodu – EFSA 2023
+
+1️⃣ HYGIENA
+→ Společné porodny na 67,6 % farem – Staněk a kol. 2014
+→ Nákazy v porodním kotci – metodika VÚŽV 2023
+→ Přínos časného oddělení pro zdraví nejednoznačný – Beaver a kol. 2019 (přehled 70 studií), K. Bučková (VÚŽV), Náš chov 2020
+→ Telata tzv. masných krav s matkami 6–10 měsíců – Náš chov 2018
+
+2️⃣ ZALEHNUTÍ
+→ Riziko od cizích krav a při vysoké hustotě – VFU Brno 2024, EFSA 2023
+
+3️⃣ POUTO
+→ Pozdější oddělení = silnější reakce – Stěhulová a kol. 2008, VÚŽV
+→ S mámou déle: rychlejší růst – Náš chov 2026; víc společenské – Meagher a kol. 2019
+
+4️⃣ PŘEBYTEK MLÉKA
+→ 9 574 l na krávu za rok (2024) vs. 3 982 l (1989) – MZe, ČSÚ
+→ Tele vypije 8–20 l denně – Náš chov 2026
+
+🌍 JDE TO I JINAK – A NENÍ TO IDEÁL
+→ 104 farem, tele s krávou 7–305 dní – Eriksson a kol. 2022
+→ Vyřazování dojnic – Kašná a kol. 2022 (VÚŽV), Agropress 2025
+
+🔗 Proklikávací odkazy najdete u videa na našem Facebooku.
+
+## Facebook (s odkazy)
+
+📚 Ověřili jsme každé slovo. Tady je všechno, z čeho video vychází – většinou české zdroje od chovatelů a výzkumníků samotných.
+
+🍼 ÚVOD – KDY TELE PŘICHÁZÍ O MÁMU
+▸ Tele pryč do 12 h na 87,5 % farem, individuální boxy na 96,7 % farem (dotazníkový průzkum 136 farem = 11,9 % dojnic ČR)
+Staněk a kol. 2014, Journal of Dairy Science (VÚŽV): https://pubmed.ncbi.nlm.nih.gov/24746134
+▸ Do 12 h, individuálně až 8 týdnů
+R. Šárová (VÚŽV), Náš chov 2021: https://naschov.cz/odchov-telat-a-legislativa/
+▸ „Včasné oddělení telete od matky“, telata u krav déle než 2 h víc onemocní
+G. Malá a kol. 2023, certifikovaná metodika VÚŽV: https://vuzv.cz/wp-content/uploads/2023/12/Mala-et-al_metodika_telata_2023_ww.pdf
+▸ „The great majority of dairy farms separate dam and calf immediately after birth.“
+EFSA 2023, Welfare of calves: https://doi.org/10.2903/j.efsa.2023.7896
+
+1️⃣ HYGIENA
+▸ Společné porodny na 67,6 % farem – Staněk a kol. 2014 (odkaz výše)
+▸ Infekce v porodním kotci – metodika VÚŽV 2023 (odkaz výše)
+▸ Přínos časného oddělení pro zdraví telat je nejednoznačný
+Beaver a kol. 2019, přehled 70 studií, Journal of Dairy Science: https://pmc.ncbi.nlm.nih.gov/articles/PMC7094284/
+K. Bučková (VÚŽV), „Kontakt teľaťa s matkou a jeho zdravie“, Náš chov, 16. 11. 2020 (naschov.cz)
+▸ Telata tzv. masných krav zůstávají s matkami 6–10 měsíců
+Náš chov 2018: https://naschov.cz/plodnost-a-ekonomicke-ukazatele-chovu-masnych-krav/
+
+2️⃣ ZALEHNUTÍ
+▸ Individuální porodní kotec snižuje „riziko zalehnutí, přišlápnutí cizí krávou“
+VFU Brno, Chov a welfare skotu 2024: https://cit.vfu.cz/hzwelfare/prednasky/7CHOV%20A%20WELFARE%20skotu2024.pdf
+▸ Úrazy telat a vysoká hustota ustájení – EFSA 2023 (odkaz výše)
+
+3️⃣ POUTO
+▸ Čím později oddělení, tím silnější a delší reakce krávy i telete
+Stěhulová, Lidfors, Špinka 2008 (VÚŽV), Applied Animal Behaviour Science: https://research.slu.se/en/publications/response-of-dairy-cows-and-calves-to-early-separation-effect-of-c/
+▸ Tele s mámou déle roste rychleji
+„Odchov telat u krav: úspěch možný, ale otázky zůstávají“, Náš chov, 13. 1. 2026 (naschov.cz)
+▸ … a je společenštější
+Meagher a kol. 2019, Journal of Dairy Science: https://pubmed.ncbi.nlm.nih.gov/31103300/
+
+4️⃣ PŘEBYTEK MLÉKA
+▸ Dojivost v ČR 2024: 9 574 l na krávu za rok
+MZe, komoditní karta Mléko (data ČSÚ): https://mze.gov.cz/public/portal/mze/-a94192---mh5kP-wf/komoditni-karta-mleko-duben-2026
+▸ Dojivost 1989: 3 982 l
+MZe, Mléko 12/2006: https://mze.gov.cz/public/portal/-q369005---Alni8aqp/mleko-12-2006
+▸ Tele vypije 8–20 l denně – Náš chov, 13. 1. 2026 (viz výše)
+
+🌍 JDE TO I JINAK – A PŘESTO TO NENÍ IDEÁL
+▸ 104 mléčných farem v 6 zemích, kde tele zůstává s krávou nebo kojnou 7–305 dní
+Eriksson a kol. 2022, Animal: https://orgprints.org/id/eprint/45469/1/eriksson-etal-2022-Animal-Vol16-Issue9-p1-14.pdf
+▸ Býčci na jatka – tamtéž
+▸ Dojnice vyřazované průměrně ve 3.–4. laktaci, hlavně kvůli nemocem a neplodnosti
+Kašná a kol. 2022 (VÚŽV): https://vuzv.cz/publikace/culling-reasons-in-czech-dairy-cattle/
+Agropress 2025: https://www.agropress.cz/5-faktoru-ktere-ovlivnuji-dlouhovekost-dojnic/
+
+Máte k některému zdroji otázku? Napište do komentářů, rádi to rozvedeme. 🌱
