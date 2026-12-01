@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.29.9**
+**Verze skillu: 0.29.10**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -174,3 +174,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-11-29 | 0.29.7 | kpz-telata v52 | „OK, pošli mi to takto. To bude final.“ | ✅ Finální reel v52 (2:58,4). |
 | 2026-11-30 | 0.29.8 | kpz-telata | „Napiš mi zdroje na Instagram a na Facebook, jako marketingový expert – jen zdroje, ale ať to nějak vypadá.“ | `scenes/kpz-telata/zdroje-socky.md`: IG bez odkazů (krátké řádky „tvrzení – zdroj“ po kapitolách videa, emoji nadpisy), FB s proklikávacími odkazy; jen zdroje, které jsou ve finálním videu. |
 | 2026-12-01 | 0.29.9 | kpz-telata v53 | „Přeplněná hala? Místa mají spousty… ‚plná výkalů‘ zní jako hromady hoven. Zkus další návrhy, třeba 10.“ → „1 je super, dej to tam.“ | „Stovky krav, jedna podlaha“ (schéma i kruh), řešení „Pastva a víc prostoru“. Poučení: štítky nesmí přehánět proti tomu, co říká hlas; při hledání výrazu dát hodně variant s krátkým „proč“. |
+| 2026-12-01 | 0.29.10 | kpz-telata v54 | „Když říkáme, že řešení je pastva – můžou holštýnky být v zimě na pastvě?“ → „Víc prostoru nevadí, dej to tam.“ | Řešení ve schématu „Víc prostoru“ (bez sezónní „pastvy“, na kterou se dá chytit). |

@@ -362,3 +362,9 @@ KPZ: „V 1:04 ‚Přeplněná hala‘? Místa tam mají spousty – jde o to, �
 - Hlas v52 beze změny, 2:58,4. Render `out/kpz-telata-reel-v53.mp4`.
 - Dotaz KPZ „víme, že jich v kravíně bývají stovky?“ → průměrné stádo holštýnek 327 krav (KU 2023/24), Staněk 2014: 326; na jednu halu data nejsou (viz overeni-tvrzeni J). **KPZ: nechat „Stovky krav, jedna podlaha“.**
 
+## v54 (reel, 2026-12-01)
+
+KPZ: „Můžou holštýnky být v zimě na pastvě?“ (rešerše L: venku ano, pastva jen v sezóně) → „A co tam dát jen víc prostoru?“ → „Víc prostoru nevadí, dej to tam.“
+- Schéma hygieny: přeškrtnuté řešení **„Víc prostoru“** (místo „Pastva a víc prostoru“) – stejné jako u zalehnutí (společný kořen problému).
+- Hlas v52 beze změny, 2:58,4. Render `out/kpz-telata-reel-v54.mp4`.
+
