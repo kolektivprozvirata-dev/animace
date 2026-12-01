@@ -390,3 +390,10 @@ KPZ: „Přemýšlím, jestli neoddělat těch 12 hodin úplně.“ → doporuč
 - Audit zdrojových řádků: všechny odpovídají tvrzením; nově zdroj ke „Stovky krav, jedna podlaha“ (SCHHS KU 2023/24: 327 krav; Staněk 2014: 326) – i v popisku a textech pro sítě.
 - Render `out/kpz-telata-reel-v57.mp4`.
 
+## v58 (reel, 2026-12-01)
+
+KPZ: „Spíš ‚V českých velkochovech…‘ (biochovatelé by se ozvali) + nesedí výška hlasu k ‚Tele pak…‘ + mělo by to navazovat na úvod.“ → v2 místo v3 (v3 byl o 5 půltónů výš) → „začátek věty nadšeně, jako nová kapitola“ → expresivnější take → „přidej ‚totiž‘“ → vybrána **dvojka**; dlouhá varianta „…ze kterých pochází drtivá většina mléka na trhu…“ zkoušena a zamítnuta (KPZ: „nejsem spokojený, ta informace tam být nemusí“).
+- hook1 **„V českých velkochovech se totiž tele odebírá matce většinou hned nebo během pár hodin po porodu.“** – `eleven_multilingual_v2`, plný kontext, `voice_settings: {stability 0.3, style 0.5}`; výška −0,1 půltónu proti „Tele pak…“. Tempo 1,015, **2:58,7**.
+- Zdroj ke „Stovky krav“: průměrně 272 krav na stáj (ČMSCH 2019) · stádo holštýnek 327 (SCHHS); popisek a texty pro sítě upraveny.
+- Render `out/kpz-telata-reel-v58.mp4`.
+

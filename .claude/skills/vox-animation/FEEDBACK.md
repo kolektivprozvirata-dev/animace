@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.29.12**
+**Verze skillu: 0.30.0**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -20,6 +20,7 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 - **[zvuk]** Hlas ElevenLabs **bez slyšitelných nádechů** mezi větami a u čárek („vždycky když dořekne část věty, tak se nadechne – to je na hovno“) – `tts.py` je vystřihne (výchozí); místo nich max. 0,15 s ticha, pauzy mezi větami pak doladit přes `pause` (u KPZ +0,15 s, ať to nezní uspěchaně). _(2026-10-24, kpz-telata v13)_
 - **[zvuk]** Hlas nesmí mít „střihy“: žádné digitální ticho mezi slovy a větami (pod hlasem tichý `room_tone`, výchozí −66 dBFS), žádné zbytky zvuku za posledním slovem nahrávky (`clean_edges`); ověřit skenem skoků hlasitosti a poslechem ve sluchátkách. _(2026-10-24, kpz-telata v13)_
 - **[zvuk]** Věta po otázce / nový odstavec má začít jako nová věta, ne „chcíple“ navazovat – u ElevenLabs bez kontextu (`"context": false`), příp. `eleven_v3` jako u otázky. _(2026-10-24, kpz-telata v13)_
+- **[zvuk]** Nově vložená věta musí výškou hlasu sedět k sousedním (změřit medián f0, cíl ±1 půltón) – `eleven_v3` zní u tohoto hlasu o ~5 půltónů výš než `multilingual_v2`; mezi v2 větami používat v2. _(2026-12-01, kpz-telata v58)_
 - **[zvuk]** Heslo / slogan („Zvíře není stroj ani zboží.“) oddělit tichem ~0,5 s před i za ním, ať vynikne; věta před ním musí znít jako uzavřená (ElevenLabs bez `next_text`). _(2026-10-24, kpz-telata v14)_
 - **[data]** Předjímat první námitku kritiků a formulovat tak, aby ji tvrzení ustálo („samo v boxu“ × sousedé za ohrádkou → „v samostatném boxu, ostatní telata vidí jen přes ohrádku“); u každé věty si položit otázku „co nám vyčtou?“. _(2026-10-27, kpz-telata v21)_
 - **[branding]** Logo KPZ jako vodoznak vlevo nahoře + logo v outru (`brand/kpz/`). _(2026-10-14, kpz-telata)_
@@ -177,3 +178,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-12-01 | 0.29.10 | kpz-telata v54 | „Když říkáme, že řešení je pastva – můžou holštýnky být v zimě na pastvě?“ → „Víc prostoru nevadí, dej to tam.“ | Řešení ve schématu „Víc prostoru“ (bez sezónní „pastvy“, na kterou se dá chytit). |
 | 2026-12-01 | 0.29.11 | kpz-telata | „A proč jsi tam teda dal do dvou hodin?“ | Moje chyba: větu „VÚŽV dokonce doporučuje do dvou hodin“ jsem navrhl podle vlastní zkrácené poznámky („metodika doporučuje do 2 h“), plný text jsem přečetl až potom (píše „včasné oddělení“ + víc nemocí po 2 h). Pravidlo: větu s odkazem na zdroj navrhovat až po přečtení plného textu, poznámky v overeni-tvrzeni psát jako citaci, ne parafrázi. |
 | 2026-12-01 | 0.29.12 | kpz-telata v55–v56 | „Aby vegani neřekli ‚zlehčujete to‘ a zemědělci ‚vymýšlíte si‘.“ „Často zní, že jen občas.“ „Furt to zní: do 12 hodin a občas dřív.“ | Pořadí ve větě nese význam: nejdřív typický stav (hned / pár hodin), horní mez (12 h) až potom. Kvantifikátor „většinou“, ne „často“. Upřesnit, čeho se data týkají („velkochovy“ – průměr 326 krav). |
+| 2026-12-01 | 0.30.0 | kpz-telata v58 | „Nesedí výška hlasu – ‚Tele pak…‘ je hlubší.“ „Začátek nadšeně, jako nová kapitola.“ „Úplně jsi změnil ten hlas.“ | Nová věta mezi existujícími: stejný model jako sousedé (v2), změřit výšku proti sousední větě (cíl ±1 půltón), živost přes voice_settings (stability 0.3, style 0.5), ukázky ve stejném tempu jako finál; každé přegenerování = jiný přednes → když se take líbí, neměnit text ani tempo. |

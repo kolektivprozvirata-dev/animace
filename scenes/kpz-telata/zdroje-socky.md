@@ -2,7 +2,7 @@
 
 ## Instagram – krátký řádek se zdroji přímo do popisku (popisek + zdroje = 2153 znaků z limitu 2 200)
 
-📚 Zdroje: VÚŽV (Staněk 2014, Šárová 2021, Malá 2023, Bučková 2020, Stěhulová 2008, Kašná 2022) · EFSA 2023 · ZSČR 2019 · SCHHS 2024 · Beaver 2019 · Meagher 2019 · Eriksson 2022 · Náš chov 2018, 2026 · VFU Brno 2024 · MZe/ČSÚ · Agropress 2025
+📚 Zdroje: VÚŽV (Staněk 2014, Šárová 2021, Malá 2023, Bučková 2020, Stěhulová 2008, Kašná 2022) · EFSA 2023 · ZSČR 2019 · ČMSCH 2019 · SCHHS 2024 · Beaver 2019 · Meagher 2019 · Eriksson 2022 · Náš chov 2018, 2026 · VFU Brno 2024 · MZe/ČSÚ · Agropress 2025
 
 ## Instagram – podrobné zdroje do prvního komentáře (bez odkazů – IG je neumí proklikat)
 
@@ -15,7 +15,7 @@
 
 1️⃣ HYGIENA
 → Společné porodny na 67,6 % farem – Staněk a kol. 2014
-→ Stovky krav na jedné podlaze: průměrné stádo holštýnek 327 krav – Svaz chovatelů holštýnského skotu 2024
+→ Stovky krav na jedné podlaze: průměrně 272 krav na stáj – ČMSCH 2019; stádo holštýnek 327 krav – SCHHS 2024
 → Nákazy v porodním kotci – metodika VÚŽV 2023
 → Přínos časného oddělení pro zdraví nejednoznačný – Beaver a kol. 2019 (přehled 70 studií), K. Bučková (VÚŽV), Náš chov 2020
 → Telata tzv. masných krav s matkami 6–10 měsíců – Náš chov 2018
@@ -52,7 +52,7 @@ Tele ošetřit do 1–2 h a „co nejdříve“ odstavit od matky – Zeměděls
 
 1️⃣ HYGIENA
 ▸ Společné porodny na 67,6 % farem – Staněk a kol. 2014 (odkaz výše)
-▸ Stovky krav na jedné podlaze: průměrné stádo holštýnek 327 krav
+▸ Stovky krav na jedné podlaze: průměrně 272 krav na stáj (ČMSCH, Ročenka chovu skotu 2019: https://vuzv.cz/wp-content/uploads/2020/07/Rocenka-chovu-skotu-v-Ceske-republice-za-rok-2019.pdf), průměrné stádo holštýnek 327 krav
 Svaz chovatelů holštýnského skotu ČR, výsledky KU 2023/2024: https://www.holstein.cz/cz/clanky/svazove-zalezitosti/481-vysledky-kontroly-uzitkovosti-2023-2024
 ▸ Infekce v porodním kotci – metodika VÚŽV 2023 (odkaz výše)
 ▸ Přínos časného oddělení pro zdraví telat je nejednoznačný
