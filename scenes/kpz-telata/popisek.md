@@ -18,6 +18,7 @@ Přitom jedna studie popsala přes sto mléčných farem, kde tele zůstává s 
 • Česká praxe – oddělení do 12 h po porodu (87,5 % ze 136 farem), individuální boxy (96,7 % farem): Staněk et al. (2014, dotazníkový průzkum 136 farem = 11,9 % dojnic ČR), Journal of Dairy Science 97:3973 a Agritech Science 2014 (VÚŽV); R. Šárová (VÚŽV), Náš chov 2021 – Odchov telat a legislativa (do 12 h, individuálně do 8 týdnů)
 • „Většinou hned nebo během pár hodin“: EFSA (2023) Welfare of calves – „the great majority of dairy farms separate dam and calf immediately after birth“; Zemědělský svaz ČR (2019), Management odchovu telat – tele ošetřit do 1–2 h a „co nejdříve“ odstavit od matky; doporučení oddělit do 2 h: G. Malá a kol. (2023), Management odchovu skupinově ustájených telat – certifikovaná metodika VÚŽV
 • Společné porodny (67,6 % farem): Staněk et al. (2014); infekce v porodním kotci: metodika VÚŽV (2023)
+• Stovky krav na jedné podlaze – průměrné stádo holštýnek 327 krav: Svaz chovatelů holštýnského skotu ČR, výsledky KU 2023/2024
 • Zdraví telat a kontakt s matkou (přínos časného oddělení ve studiích nejednoznačný): K. Bučková (VÚŽV), Náš chov 12/2020; Beaver et al. (2019), Journal of Dairy Science 102:5784
 • Odstav telat tzv. masných krav (6–10 měsíců): Náš chov 2018 – Plodnost a ekonomické ukazatele chovu masných krav
 • Zalehnutí a přišlápnutí telete cizí krávou: VFU Brno – Chov a welfare skotu (přednáška, 2024); úrazy telat a hustota ustájení: EFSA (2023)

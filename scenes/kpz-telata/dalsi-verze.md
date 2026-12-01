@@ -375,10 +375,18 @@ KPZ: „Můžeme říct ‚Často je to ale hned‘? … aby vegani neřekli ‚
 - Štítek „Většinou do pár hodin, někde hned“ (naskočí s větou; tele se vytrhne při „hned“), štítek VÚŽV 2 h pryč. Zdroj: EFSA 2023, Zemědělský svaz ČR 2019. Popisek a zdroje pro sítě upraveny.
 - Uvolněné ~2 s → tempo 1,0426 → 1,030 (hlas o kousek pomalejší), **2:58,4**.
 
-## v56 (reel, 2026-12-01) – připraveno, čeká na OK k renderu
+## v56 (reel, 2026-12-01) – nahrazeno v57
 
 KPZ: „Furt mi přijde, že to zní: do 12 hodin a občas někde i dřív.“ → otočit pořadí → „Na naprosté většině velkochovů…? Do dat započítáváme i Frantíka s pěti kravami.“ (ne – průzkum Staněk 2014: 136 farem, průměrně 326 krav) → „jednička dobrá, jen ta poslední věta“.
 - hook1 **„Na českých farmách se tele odebírá matce většinou hned nebo během pár hodin po porodu.“** (eleven_v3 bez kontextu), hook2 **„Na naprosté většině velkochovů nejpozději do 12 hodin.“** – obě nově namluvené.
 - Obraz: štítek „Většinou hned nebo do pár hodin“ při „většinou“, tele se vytrhne při „hned“, pak velké „Do 12 h“ + „na 87,5 % ze 136 velkochovů (VÚŽV 2014)“. Zdroj: „hned / pár hodin – EFSA 2023, Zemědělský svaz ČR 2019 · do 12 h – Staněk… (136 farem, průměrně 326 krav)…“. Popisek a zdroje pro sítě upraveny.
 - Tempo 1,0345 → **2:58,7**.
+
+## v57 (reel, 2026-12-01)
+
+KPZ: „Přemýšlím, jestli neoddělat těch 12 hodin úplně.“ → doporučeno: jen z hlasu, na obrazovce nechat → „OK, udělej rovnou nový render.“ + „Sedí k tomu teď zdroje?“
+- Hlas: věta „Na naprosté většině velkochovů nejpozději do 12 hodin.“ vystřižena (z cache, nic nového). Pauza po „…hned nebo během pár hodin po porodu.“ 0,8 s, tempo 1,0345 → **1,015** (uvolněný čas = pomalejší hlas), **2:58,6**.
+- Obraz: „Do 12 h“ + „nejpozději · na 87,5 % ze 136 velkochovů (VÚŽV 2014)“ naskočí na konci věty jako doklad.
+- Audit zdrojových řádků: všechny odpovídají tvrzením; nově zdroj ke „Stovky krav, jedna podlaha“ (SCHHS KU 2023/24: 327 krav; Staněk 2014: 326) – i v popisku a textech pro sítě.
+- Render `out/kpz-telata-reel-v57.mp4`.
 
