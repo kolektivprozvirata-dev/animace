@@ -405,3 +405,7 @@ KPZ: „Teď je tam zbytečně velká pauza u ‚Tele pak tráví‘.“ → pau
 
 KPZ: „Ještě o 20 % to zkrať.“ → pauza před „Tele pak tráví…“ 0,35 → **0,28 s**, vše z cache. Poslána zvuková ukázka.
 
+## v61 (reel, 2026-12-01)
+
+KPZ: „Klidně to dej na 2:59 a zpomal text.“ (+ „to už člověk asi neucítí“) → tempo 1,015 → **1,011** (o 0,4 % pomaleji), **2:58,9**, vše z cache. Render `out/kpz-telata-reel-v61.mp4` (render v60 zastaven).
+
