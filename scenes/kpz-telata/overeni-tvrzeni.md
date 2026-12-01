@@ -285,3 +285,13 @@ Neověřeno (jen úryvek vyhledávače, docplayer.cz/soucitne.cz blokované):
 - diplomová práce ČZU: „ihned po narození“ 2,2 % chovů, „do jedné hodiny“ 22,8 %, medián ~4–5 h po porodu; soucitne.cz: „4–5 hodin“.
 Závěr: pro EU má „hned“ oporu (EFSA). **Pro ČR změřený podíl „hned“ neexistuje**; neověřená česká data naznačují spíš hodiny (medián ~4–5 h)
 a „hned“ v doslovném smyslu jen na malé části farem. Doporučení (VÚŽV, ZSČR) tlačí na „co nejdřív“. Riziko námitky zemědělců: střední.
+
+## N · Velkochovy – kolik mléka z nich pochází (dotaz KPZ 2026-12-01)
+
+✔ Ročenka Chov skotu v ČR 2019 (ČMSCH), tab. 41–42 (plný text):
+- v KU 2019 je **95,6 %** všech krav v ČR; 1 070 podniků, 1 274 stájí; **324 krav na podnik, 272 krav na stáj**;
+- podíl krav podle velikosti podniku: do 100 krav **3,6 %**, nad 100 krav **96,4 %**, nad 200 krav **88,5 %**, nad 500 krav **48,5 %**;
+- „Průměrná velikost podniků a stájí patří mezi nejvyšší v rámci států Evropské unie“.
+https://vuzv.cz/wp-content/uploads/2020/07/Rocenka-chovu-skotu-v-Ceske-republice-za-rok-2019.pdf
+→ „velkochovy, ze kterých pochází drtivá většina mléka na trhu“ obstojí (krávy ≈ mléko; přes 96 % krav v podnicích nad 100 krav).
+→ „Stovky krav, jedna podlaha“: průměrná stáj 272 krav (2019) – silnější doklad než velikost stáda (část J).
