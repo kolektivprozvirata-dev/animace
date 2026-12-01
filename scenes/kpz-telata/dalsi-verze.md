@@ -360,4 +360,5 @@ KPZ: „V 1:04 ‚Přeplněná hala‘? Místa tam mají spousty – jde o to, �
 - Schéma hygieny: Problém **„Stovky krav, jedna podlaha“** (místo „Přeplněná, špinavá hala“), přeškrtnuté řešení **„Pastva a víc prostoru“** (místo „Víc prostoru a úklid“).
 - Bizarní kruh: uzel **„Stovky krav, jedna podlaha“** (místo „Málo místa, výkaly“).
 - Hlas v52 beze změny, 2:58,4. Render `out/kpz-telata-reel-v53.mp4`.
+- Dotaz KPZ „víme, že jich v kravíně bývají stovky?“ → průměrné stádo holštýnek 327 krav (KU 2023/24), Staněk 2014: 326; na jednu halu data nejsou (viz overeni-tvrzeni J). **KPZ: nechat „Stovky krav, jedna podlaha“.**
 
