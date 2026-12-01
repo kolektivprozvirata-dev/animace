@@ -119,6 +119,8 @@ používat jen s vysvětlením.
 
 ## Specifické postoje KPZ (z feedbacku)
 
+- **Kravíny [KPZ, 2026-12-01]:** nepsat „přeplněná hala“ ani „plná výkalů“ – haly bývají velké a výkaly se většinou uklízejí; problém jsou zbytky a bakterie na společné podlaze a to, že krávy nemají kam jinam → „Stovky krav, jedna podlaha“.
+
 - **Refrén „Odnese to (zase) tele a jeho máma.“ [KPZ, 2026-11-09]:** nechat i když se opakuje – bez něj „to tam chybí“ (pokus v37 zamítnut, i přes pomalejší hlas). Opakování pointy je záměr, ne chyba.
 - **Začátek videa [KPZ]:** začínat hookem (nejsilnější fakt – odebrání telete), ne popisem
   toho, jaké krávy jsou.

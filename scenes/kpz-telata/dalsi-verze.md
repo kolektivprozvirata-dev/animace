@@ -354,3 +354,10 @@ KPZ: „Ještě o 10 % to zkrať.“ → mezera za otázkou 0,47 → **0,42 s**,
 KPZ: „Ještě to zkrať o 10 %, myslím tu mezeru. Pošli zvukovou ukázku.“ → mezera za otázkou 0,42 → **0,38 s**, vše z cache, 2:58,4. Poslána jen ukázka `out/v52-ukazka-otazka.mp3`; scéna už načítá `assets-v52`.
 - KPZ: „OK, pošli mi to takto. To bude final.“ → render `out/kpz-telata-reel-v52-final.mp4` (2:58,4). Zdroj pravdy: `reel-kpz-foto.html` + `vo-v52.json` / `assets-v52` (vo.wav se skládá z `el-cache` přes `tts.py`).
 
+## v53 (reel, 2026-12-01) – nový finál
+
+KPZ: „V 1:04 ‚Přeplněná hala‘? Místa tam mají spousty – jde o to, že tam zůstávají bakterie z výkalů a krávy nemůžou jinam. „Plná výkalů“ zní jako hromady hoven – většinou se uklízí, zůstávají vodové zbytky.“ → 10 návrhů → „1 je super“.
+- Schéma hygieny: Problém **„Stovky krav, jedna podlaha“** (místo „Přeplněná, špinavá hala“), přeškrtnuté řešení **„Pastva a víc prostoru“** (místo „Víc prostoru a úklid“).
+- Bizarní kruh: uzel **„Stovky krav, jedna podlaha“** (místo „Málo místa, výkaly“).
+- Hlas v52 beze změny, 2:58,4. Render `out/kpz-telata-reel-v53.mp4`.
+
