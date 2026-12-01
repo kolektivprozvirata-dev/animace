@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.30.0**
+**Verze skillu: 0.30.1**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -179,3 +179,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-12-01 | 0.29.11 | kpz-telata | „A proč jsi tam teda dal do dvou hodin?“ | Moje chyba: větu „VÚŽV dokonce doporučuje do dvou hodin“ jsem navrhl podle vlastní zkrácené poznámky („metodika doporučuje do 2 h“), plný text jsem přečetl až potom (píše „včasné oddělení“ + víc nemocí po 2 h). Pravidlo: větu s odkazem na zdroj navrhovat až po přečtení plného textu, poznámky v overeni-tvrzeni psát jako citaci, ne parafrázi. |
 | 2026-12-01 | 0.29.12 | kpz-telata v55–v56 | „Aby vegani neřekli ‚zlehčujete to‘ a zemědělci ‚vymýšlíte si‘.“ „Často zní, že jen občas.“ „Furt to zní: do 12 hodin a občas dřív.“ | Pořadí ve větě nese význam: nejdřív typický stav (hned / pár hodin), horní mez (12 h) až potom. Kvantifikátor „většinou“, ne „často“. Upřesnit, čeho se data týkají („velkochovy“ – průměr 326 krav). |
 | 2026-12-01 | 0.30.0 | kpz-telata v58 | „Nesedí výška hlasu – ‚Tele pak…‘ je hlubší.“ „Začátek nadšeně, jako nová kapitola.“ „Úplně jsi změnil ten hlas.“ | Nová věta mezi existujícími: stejný model jako sousedé (v2), změřit výšku proti sousední větě (cíl ±1 půltón), živost přes voice_settings (stability 0.3, style 0.5), ukázky ve stejném tempu jako finál; každé přegenerování = jiný přednes → když se take líbí, neměnit text ani tempo. |
+| 2026-12-01 | 0.30.1 | kpz-telata v59–v60 | „Zbytečně velká pauza u ‚Tele pak tráví‘.“ → „Ještě o 20 %.“ → „Tohle je ideál.“ | Pauza mezi úvodní větou a „Tele pak…“ 0,28 s (0,8 bylo moc). Mezi souvětími v jednom odstavci držet ~0,2–0,3 s. |
