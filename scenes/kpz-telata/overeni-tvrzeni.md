@@ -248,3 +248,15 @@ G. Malá a kol. (2023): *Management odchovu skupinově ustájených telat*, cert
 - Pozor: „stádo“ = chov na farmě, může být ve více halách. Počet krav **v jedné hale** se v ČR nikde neeviduje
   (velkokapacitní moderní haly bývají na stovky krav, staré kravíny i pod sto).
 → „Stovky krav“ obstojí pro farmu / stádo (průměr ~330), pro jednu halu jen jako typický případ velkokapacitní haly.
+
+## K · Jak dlouho zůstávají telata masných krav s matkami (dotaz KPZ 2026-12-01: „i měsíce“?)
+
+KPZ: „Nemělo by být v 0:54 ‚telata zůstávají s matkami i měsíce‘? Někdy je poměrně rychle odvezou na jatka.“
+- ✔ Náš chov 11. 1. 2018: „telata odstavená ve věku šesti až deseti měsíců“ (hlavní tržní produkt KBTPM).
+- ✔ Ročenka chovu skotu 2019 (ČSCHMS): telata masných plemen se v KUMP váží ve 120 a 210 dnech – běžně jsou tedy u matek přes 7 měsíců.
+- (ú) ČZU výukové materiály, Zpravodaj ČSCHMS: s matkami „až do odstavu v přibližném věku 7–8 měsíců“; JU ČB: 6–7, až 10 měsíců;
+  časný odstav (40–50 dní) se týká mléčných telat, ne KBTPM.
+- (ú) Po odstavu se býčci prodávají jako zástav (do ~300 kg, do ~13 měsíců) do výkrmu, často na vývoz (Turecko, Slovinsko, Chorvatsko, Maďarsko – ČSCHMS),
+  na jatka jdou až po výkrmu.
+- Rychlé odvezení telat (do pár týdnů) se týká **mléčných** chovů (býčci, kříženci), ne masných krav.
+→ „telata tam zůstávají s matkami měsíce“ odpovídá datům; „i měsíce“ by naznačovalo, že jde o výjimku. Doporučeno neměnit.
