@@ -8,7 +8,7 @@
 <script src="../../.claude/skills/vox-animation/runtime/vox.js"></script>
 <script src="../../.claude/skills/vox-animation/runtime/vox-icons.js"></script>
 <script src="../../brand/kpz/kpz-theme.js"></script>
-<script src="assets-v58/vo-timing.js"></script>
+<script src="assets-v59/vo-timing.js"></script>
 <style>
   /* Scénář v5 (scenar-v5.md, hlas assets-v5/) ve stylu KPZ se skutečnými zvířaty jako papírové výstřižky
      (scripts/cutout.py). Fotky v assets/foto-provizorni/ jsou provizorní (Unsplash) – nahradit fotkami KPZ. */
@@ -542,7 +542,7 @@
       // v57: věta o 12 hodinách už v hlase není → „Do 12 h“ naskočí po vytržení telete jako doklad
       const H2 = HAS('hook2'), tNow = ((H2 && hasW('hook2', 'hned')) ? W('hook2', 'hned') : W('hook1', 'hned')) - 0.1;
       const t0 = T('hook1'), tBox = T('hook3') + 0.45,
-        tNum = hasW('hook1', 'do 12') ? W('hook1', 'do 12') : (H2 && hasW('hook2', 'do 12')) ? W('hook2', 'do 12') : W('hook1', 'po porodu') - 0.05;   // až na konci věty, ať „12 h“ nepřebije „hned“
+        tNum = hasW('hook1', 'do 12') ? W('hook1', 'do 12') : (H2 && hasW('hook2', 'do 12')) ? W('hook2', 'do 12') : W('hook1', 'po porodu') - 0.6;   // ke konci věty (po „hned“), ať „12 h“ nepřebije „hned“; v59: kratší pauza → o chvilku dřív
       const out0 = prog(t, t0 - 0.25, 0.25);
       sticker('#st1', t, 0.6, 8);
       const ph = pop(t, 0.35, 0.5);

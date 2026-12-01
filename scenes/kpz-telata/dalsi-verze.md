@@ -397,3 +397,7 @@ KPZ: „Spíš ‚V českých velkochovech…‘ (biochovatelé by se ozvali) + 
 - Zdroj ke „Stovky krav“: průměrně 272 krav na stáj (ČMSCH 2019) · stádo holštýnek 327 (SCHHS); popisek a texty pro sítě upraveny.
 - Render `out/kpz-telata-reel-v58.mp4`.
 
+## v59 (reel, 2026-12-01) – připraveno, nerenderováno
+
+KPZ: „Teď je tam zbytečně velká pauza u ‚Tele pak tráví‘.“ → pauza po hook1 0,8 → **0,35 s**, „Do 12 h“ naskočí o chvilku dřív (0,6 s před „po porodu“), vše z cache, **2:58,3**. Poslána zvuková ukázka.
+
