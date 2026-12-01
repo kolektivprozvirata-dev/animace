@@ -401,3 +401,7 @@ KPZ: „Spíš ‚V českých velkochovech…‘ (biochovatelé by se ozvali) + 
 
 KPZ: „Teď je tam zbytečně velká pauza u ‚Tele pak tráví‘.“ → pauza po hook1 0,8 → **0,35 s**, „Do 12 h“ naskočí o chvilku dřív (0,6 s před „po porodu“), vše z cache, **2:58,3**. Poslána zvuková ukázka.
 
+## v60 (reel, 2026-12-01) – připraveno
+
+KPZ: „Ještě o 20 % to zkrať.“ → pauza před „Tele pak tráví…“ 0,35 → **0,28 s**, vše z cache. Poslána zvuková ukázka.
+
