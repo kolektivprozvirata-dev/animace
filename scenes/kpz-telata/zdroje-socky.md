@@ -2,7 +2,7 @@
 
 ## Instagram – krátký řádek se zdroji přímo do popisku (popisek + zdroje = 2153 znaků z limitu 2 200)
 
-📚 Zdroje: VÚŽV (Staněk 2014, Šárová 2021, Malá 2023, Bučková 2020, Stěhulová 2008, Kašná 2022) · EFSA 2023 · Beaver 2019 · Meagher 2019 · Eriksson 2022 · Náš chov 2018, 2026 · VFU Brno 2024 · MZe/ČSÚ · Agropress 2025
+📚 Zdroje: VÚŽV (Staněk 2014, Šárová 2021, Malá 2023, Bučková 2020, Stěhulová 2008, Kašná 2022) · EFSA 2023 · ZSČR 2019 · Beaver 2019 · Meagher 2019 · Eriksson 2022 · Náš chov 2018, 2026 · VFU Brno 2024 · MZe/ČSÚ · Agropress 2025
 
 ## Instagram – podrobné zdroje do prvního komentáře (bez odkazů – IG je neumí proklikat)
 
@@ -11,8 +11,7 @@
 🍼 ÚVOD
 → Tele pryč do 12 h na 87,5 % farem, boxy na 96,7 % farem (vzorek 136 farem) – Staněk a kol. 2014, VÚŽV
 → Do 12 h, v boxu až 8 týdnů – R. Šárová (VÚŽV), Náš chov 2021
-→ „Včasné oddělení“, nad 2 h víc nemocí – metodika VÚŽV, Malá a kol. 2023
-→ Často hned po porodu – EFSA 2023
+→ Většinou během prvních hodin, někde i hned – EFSA 2023, Zemědělský svaz ČR 2019
 
 1️⃣ HYGIENA
 → Společné porodny na 67,6 % farem – Staněk a kol. 2014
@@ -46,10 +45,9 @@
 Staněk a kol. 2014, Journal of Dairy Science (VÚŽV): https://pubmed.ncbi.nlm.nih.gov/24746134
 ▸ Do 12 h, individuálně až 8 týdnů
 R. Šárová (VÚŽV), Náš chov 2021: https://naschov.cz/odchov-telat-a-legislativa/
-▸ „Včasné oddělení telete od matky“, telata u krav déle než 2 h víc onemocní
-G. Malá a kol. 2023, certifikovaná metodika VÚŽV: https://vuzv.cz/wp-content/uploads/2023/12/Mala-et-al_metodika_telata_2023_ww.pdf
-▸ „The great majority of dairy farms separate dam and calf immediately after birth.“
+▸ Většinou během prvních hodin, někde i hned: „The great majority of dairy farms separate dam and calf immediately after birth.“
 EFSA 2023, Welfare of calves: https://doi.org/10.2903/j.efsa.2023.7896
+Tele ošetřit do 1–2 h a „co nejdříve“ odstavit od matky – Zemědělský svaz ČR 2019: https://www.zscr.cz/download/files/Management_odchovu_telat_v_soucasnych_podminkach_vysokouzitkovych_stad_dojeneho_skotu.pdf
 
 1️⃣ HYGIENA
 ▸ Společné porodny na 67,6 % farem – Staněk a kol. 2014 (odkaz výše)

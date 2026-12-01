@@ -8,7 +8,7 @@
 <script src="../../.claude/skills/vox-animation/runtime/vox.js"></script>
 <script src="../../.claude/skills/vox-animation/runtime/vox-icons.js"></script>
 <script src="../../brand/kpz/kpz-theme.js"></script>
-<script src="assets-v52/vo-timing.js"></script>
+<script src="assets-v55/vo-timing.js"></script>
 <style>
   /* Scénář v5 (scenar-v5.md, hlas assets-v5/) ve stylu KPZ se skutečnými zvířaty jako papírové výstřižky
      (scripts/cutout.py). Fotky v assets/foto-provizorni/ jsou provizorní (Unsplash) – nahradit fotkami KPZ. */
@@ -57,7 +57,7 @@
     </div>
     <!-- v40: doporučení VÚŽV (metodika Malá a kol. 2023) – při „Výzkumný ústav … do dvou hodin“, pak ho vystřídá „V praxi většinou: hned“ -->
     <div class="abs tag green big print" id="h-rec" style="left:90px; top:700px; font-size:56px; white-space:nowrap">VÚŽV doporučuje: do 2 h</div>
-    <div class="abs tag red big print" id="h-now" style="left:90px; top:700px; font-size:64px; white-space:nowrap">V praxi často: hned</div>
+    <div class="abs tag red big print" id="h-now" style="left:90px; top:700px; font-size:54px; white-space:nowrap">Většinou do pár hodin, někde hned</div>
     <!-- v11: dvojice fotek KPZ – do trhu kráva s teletem (par), při „hned“ výměna za celou krávu (mama) a tele odjede (tele); stejné plátno -->
     <div class="kpz-cut" id="h-pair" style="left:150px; top:800px; width:780px"><img src="assets/foto-kpz/vystrizky/trh2-par.png"></div>
     <div class="kpz-cut" id="h-cow" style="left:150px; top:800px; width:780px"><img src="assets/foto-kpz/vystrizky/trh2-mama.png"></div>
@@ -386,7 +386,7 @@
   // české zdroje tam, kde říkají totéž co zahraniční (overeni-tvrzeni.md, část F)
   let SRCS = null;
   const srcParts = () => SRCS || (SRCS = [
-    [T('hook1'), T('hook3'), 'Zdroj: do 12 h – Staněk et al. 2014 (VÚŽV, 136 farem), Šárová, Náš chov 2021 · do 2 h – metodika VÚŽV (Malá a kol. 2023) · hned – EFSA 2023'],
+    [T('hook1'), T('hook3'), 'Zdroj: do 12 h – Staněk et al. 2014 (VÚŽV, 136 farem), Šárová, Náš chov 2021 · první hodiny, hned – EFSA 2023, Zemědělský svaz ČR 2019'],
     [T('hook3'), C.s1[1], 'Zdroj: boxy na 96,7 % ze 136 farem – Staněk et al. 2014 (VÚŽV) · do 8 týdnů – Šárová, Náš chov 2021'],
     [T('hyg2') - 0.1, W('hyg2', 'mámou') - 0.35, 'Zdroj: společné porodny na 67,6 % ze 136 farem – Staněk et al. 2014 (VÚŽV) · nákazy v porodním kotci – metodika VÚŽV 2023'],
     // (karta „Přehled studií · K. Bučková…“ má zdroj v sobě – řádek by ji duplikoval a překrýval)
@@ -550,7 +550,7 @@
       fadeUp('#h-eye', t, t0 + 0.1, 40, 0.35, 1 - prog(t, tBox - 0.3, 0.3));
       popIn('#h-num', t, tNum, { origin: '0% 50%', r: -1.5, o: 1 - prog(t, tBox - 0.3, 0.3) });
       if (HAS('hook1b')) popIn('#h-rec', t, W('hook1b', 'doporučuje') - 0.1, { r: -3, o: 1 - prog(t, tNow - 0.2, 0.15) }); else set('#h-rec', { o: 0 });
-      popIn('#h-now', t, tNow, { r: -5, o: 1 - prog(t, tBox - 0.3, 0.3) });
+      popIn('#h-now', t, hasW('hook2', 'Většinou') ? T('hook2') + 0.15 : tNow, { r: -3, o: 1 - prog(t, tBox - 0.3, 0.3) });   // v55: štítek se celou větou, tele se vytrhne až při „hned“
       const cowOut = prog(t, tBox - 0.3, 0.45, ease.inCubic);
       const tear = prog(t, tNow - 0.05, 0.6, ease.inCubic);
       const jolt = (t >= tNow - 0.05 && t < tNow + 0.2) ? 7 : 0;

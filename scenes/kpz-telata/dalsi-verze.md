@@ -368,3 +368,10 @@ KPZ: „Můžou holštýnky být v zimě na pastvě?“ (rešerše L: venku ano,
 - Schéma hygieny: přeškrtnuté řešení **„Víc prostoru“** (místo „Pastva a víc prostoru“) – stejné jako u zalehnutí (společný kořen problému).
 - Hlas v52 beze změny, 2:58,4. Render `out/kpz-telata-reel-v54.mp4`.
 
+## v55 (reel, 2026-12-01) – připraveno, čeká na OK k renderu
+
+KPZ: „Můžeme říct ‚Často je to ale hned‘? … aby vegani neřekli ‚zlehčujete to‘ a zemědělci ‚vymýšlíte si‘“ → „Často zní, že jen občas“ → **„dej tam jedničku“**.
+- Místo „Výzkumný ústav … dokonce doporučuje do dvou hodin. Často je to ale hned.“ → **„Většinou už během prvních hodin, někde i hned.“** (nová jen tato věta; id hook2).
+- Štítek „Většinou do pár hodin, někde hned“ (naskočí s větou; tele se vytrhne při „hned“), štítek VÚŽV 2 h pryč. Zdroj: EFSA 2023, Zemědělský svaz ČR 2019. Popisek a zdroje pro sítě upraveny.
+- Uvolněné ~2 s → tempo 1,0426 → 1,030 (hlas o kousek pomalejší), **2:58,4**.
+
