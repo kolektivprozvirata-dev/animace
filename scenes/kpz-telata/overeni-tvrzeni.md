@@ -237,3 +237,14 @@ G. Malá a kol. (2023): *Management odchovu skupinově ustájených telat*, cert
 „Včasné oddělení telete od matky a jeho umístění do individuálního boxu/kotce má pozitivní vliv na snížení incidence onemocnění. U telat, která zůstala u krav po dobu delší než 2 hodiny, byla prokázána vyšší frekvence výskytu onemocnění z důvodu jejich expozice velkému množství infekčních agens v porodním kotci. U telat, která zůstávala u matky déle než 24 hodin, byla zjištěna vyšší mortalita.“ Shrnutí (s. 27): „Včasné oddělení telete od matky z porodního kotce.“
 → Doslova „doporučuje do 2 hodin“ v metodice **není** (v40/v41 „dokonce doporučuje do dvou hodin“ bylo přehnané). v42: „Podle Výzkumného ústavu živočišné výroby by tele nemělo zůstat u matky déle než dvě hodiny.“ = věrná parafráze (doporučuje včasné oddělení, nad 2 h víc nemocí). Pozor: metodika je na straně chovatelů – citovat jen jako „co se doporučuje v praxi“, ne jako důkaz.
 
+
+## J · Kolik krav je v kravíně (dotaz KPZ 2026-12-01, ke štítku „Stovky krav, jedna podlaha“)
+
+- ✔ Svaz chovatelů holštýnského skotu ČR, výsledky KU 2023/2024: „Průměrná velikost stád se zvýšila o 2 ks na 327 krav ve stádu.“
+  (v KU 336 390 krav, z toho 209 250 holštýnek) – https://www.holstein.cz/cz/clanky/svazove-zalezitosti/481-vysledky-kontroly-uzitkovosti-2023-2024
+- (ú) Ročenka SCHHS 2024/2025: průměrně 333 krav ve stádu (holštýnky).
+- ✔ Staněk a kol. 2014 (136 farem, holštýnky i český strakatý skot): průměrná velikost stáda 326 ± 131 krav.
+- ✔ Ročenka chovu skotu v ČR 2019, tab. 22 (náklady podle velikosti stáda, 108 podniků): do 300 krav 18 podniků, 300–500: 36, 500–700: 29, 700–900: 14, nad 900: 11.
+- Pozor: „stádo“ = chov na farmě, může být ve více halách. Počet krav **v jedné hale** se v ČR nikde neeviduje
+  (velkokapacitní moderní haly bývají na stovky krav, staré kravíny i pod sto).
+→ „Stovky krav“ obstojí pro farmu / stádo (průměr ~330), pro jednu halu jen jako typický případ velkokapacitní haly.
