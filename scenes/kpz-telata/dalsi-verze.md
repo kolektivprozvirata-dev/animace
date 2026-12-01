@@ -368,10 +368,17 @@ KPZ: „Můžou holštýnky být v zimě na pastvě?“ (rešerše L: venku ano,
 - Schéma hygieny: přeškrtnuté řešení **„Víc prostoru“** (místo „Pastva a víc prostoru“) – stejné jako u zalehnutí (společný kořen problému).
 - Hlas v52 beze změny, 2:58,4. Render `out/kpz-telata-reel-v54.mp4`.
 
-## v55 (reel, 2026-12-01) – připraveno, čeká na OK k renderu
+## v55 (reel, 2026-12-01) – nahrazeno v56
 
 KPZ: „Můžeme říct ‚Často je to ale hned‘? … aby vegani neřekli ‚zlehčujete to‘ a zemědělci ‚vymýšlíte si‘“ → „Často zní, že jen občas“ → **„dej tam jedničku“**.
 - Místo „Výzkumný ústav … dokonce doporučuje do dvou hodin. Často je to ale hned.“ → **„Většinou už během prvních hodin, někde i hned.“** (nová jen tato věta; id hook2).
 - Štítek „Většinou do pár hodin, někde hned“ (naskočí s větou; tele se vytrhne při „hned“), štítek VÚŽV 2 h pryč. Zdroj: EFSA 2023, Zemědělský svaz ČR 2019. Popisek a zdroje pro sítě upraveny.
 - Uvolněné ~2 s → tempo 1,0426 → 1,030 (hlas o kousek pomalejší), **2:58,4**.
+
+## v56 (reel, 2026-12-01) – připraveno, čeká na OK k renderu
+
+KPZ: „Furt mi přijde, že to zní: do 12 hodin a občas někde i dřív.“ → otočit pořadí → „Na naprosté většině velkochovů…? Do dat započítáváme i Frantíka s pěti kravami.“ (ne – průzkum Staněk 2014: 136 farem, průměrně 326 krav) → „jednička dobrá, jen ta poslední věta“.
+- hook1 **„Na českých farmách se tele odebírá matce většinou hned nebo během pár hodin po porodu.“** (eleven_v3 bez kontextu), hook2 **„Na naprosté většině velkochovů nejpozději do 12 hodin.“** – obě nově namluvené.
+- Obraz: štítek „Většinou hned nebo do pár hodin“ při „většinou“, tele se vytrhne při „hned“, pak velké „Do 12 h“ + „na 87,5 % ze 136 velkochovů (VÚŽV 2014)“. Zdroj: „hned / pár hodin – EFSA 2023, Zemědělský svaz ČR 2019 · do 12 h – Staněk… (136 farem, průměrně 326 krav)…“. Popisek a zdroje pro sítě upraveny.
+- Tempo 1,0345 → **2:58,7**.
 

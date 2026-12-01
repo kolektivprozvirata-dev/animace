@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.29.11**
+**Verze skillu: 0.29.12**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -176,3 +176,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-12-01 | 0.29.9 | kpz-telata v53 | „Přeplněná hala? Místa mají spousty… ‚plná výkalů‘ zní jako hromady hoven. Zkus další návrhy, třeba 10.“ → „1 je super, dej to tam.“ | „Stovky krav, jedna podlaha“ (schéma i kruh), řešení „Pastva a víc prostoru“. Poučení: štítky nesmí přehánět proti tomu, co říká hlas; při hledání výrazu dát hodně variant s krátkým „proč“. |
 | 2026-12-01 | 0.29.10 | kpz-telata v54 | „Když říkáme, že řešení je pastva – můžou holštýnky být v zimě na pastvě?“ → „Víc prostoru nevadí, dej to tam.“ | Řešení ve schématu „Víc prostoru“ (bez sezónní „pastvy“, na kterou se dá chytit). |
 | 2026-12-01 | 0.29.11 | kpz-telata | „A proč jsi tam teda dal do dvou hodin?“ | Moje chyba: větu „VÚŽV dokonce doporučuje do dvou hodin“ jsem navrhl podle vlastní zkrácené poznámky („metodika doporučuje do 2 h“), plný text jsem přečetl až potom (píše „včasné oddělení“ + víc nemocí po 2 h). Pravidlo: větu s odkazem na zdroj navrhovat až po přečtení plného textu, poznámky v overeni-tvrzeni psát jako citaci, ne parafrázi. |
+| 2026-12-01 | 0.29.12 | kpz-telata v55–v56 | „Aby vegani neřekli ‚zlehčujete to‘ a zemědělci ‚vymýšlíte si‘.“ „Často zní, že jen občas.“ „Furt to zní: do 12 hodin a občas dřív.“ | Pořadí ve větě nese význam: nejdřív typický stav (hned / pár hodin), horní mez (12 h) až potom. Kvantifikátor „většinou“, ne „často“. Upřesnit, čeho se data týkají („velkochovy“ – průměr 326 krav). |

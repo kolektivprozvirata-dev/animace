@@ -9,9 +9,9 @@
 📚 Žádné dojmy. Každé tvrzení ve videu má zdroj – a většina je česká.
 
 🍼 ÚVOD
-→ Tele pryč do 12 h na 87,5 % farem, boxy na 96,7 % farem (vzorek 136 farem) – Staněk a kol. 2014, VÚŽV
+→ Do 12 h na 87,5 % velkochovů, boxy na 96,7 % (136 farem, průměrně 326 krav) – Staněk a kol. 2014, VÚŽV
 → Do 12 h, v boxu až 8 týdnů – R. Šárová (VÚŽV), Náš chov 2021
-→ Většinou během prvních hodin, někde i hned – EFSA 2023, Zemědělský svaz ČR 2019
+→ Většinou hned nebo během pár hodin – EFSA 2023, Zemědělský svaz ČR 2019
 
 1️⃣ HYGIENA
 → Společné porodny na 67,6 % farem – Staněk a kol. 2014
@@ -41,11 +41,11 @@
 📚 Ověřili jsme každé slovo. Tady je všechno, z čeho video vychází – většinou české zdroje od chovatelů a výzkumníků samotných.
 
 🍼 ÚVOD – KDY TELE PŘICHÁZÍ O MÁMU
-▸ Tele pryč do 12 h na 87,5 % farem, individuální boxy na 96,7 % farem (dotazníkový průzkum 136 farem = 11,9 % dojnic ČR)
+▸ Nejpozději do 12 h na 87,5 % velkochovů, individuální boxy na 96,7 % (dotazníkový průzkum 136 farem s průměrně 326 kravami = 11,9 % dojnic ČR)
 Staněk a kol. 2014, Journal of Dairy Science (VÚŽV): https://pubmed.ncbi.nlm.nih.gov/24746134
 ▸ Do 12 h, individuálně až 8 týdnů
 R. Šárová (VÚŽV), Náš chov 2021: https://naschov.cz/odchov-telat-a-legislativa/
-▸ Většinou během prvních hodin, někde i hned: „The great majority of dairy farms separate dam and calf immediately after birth.“
+▸ Většinou hned nebo během pár hodin: „The great majority of dairy farms separate dam and calf immediately after birth.“
 EFSA 2023, Welfare of calves: https://doi.org/10.2903/j.efsa.2023.7896
 Tele ošetřit do 1–2 h a „co nejdříve“ odstavit od matky – Zemědělský svaz ČR 2019: https://www.zscr.cz/download/files/Management_odchovu_telat_v_soucasnych_podminkach_vysokouzitkovych_stad_dojeneho_skotu.pdf
 
