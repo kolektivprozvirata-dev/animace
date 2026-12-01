@@ -271,3 +271,17 @@ KPZ: „Nemělo by být v 0:54 ‚telata zůstávají s matkami i měsíce‘? N
 - EFSA 2023 (Welfare of dairy cows, EFSA Journal 21(5):7993): doporučuje přístup na pastvu aspoň 2 měsíce v roce (hlavně v létě), rizika pastvy: chybějící přístřešek,
   voda, nedostatek krmiva, parazité. https://pmc.ncbi.nlm.nih.gov/articles/PMC10186071
 → „Pastva a víc prostoru“ obstojí: pastva v sezóně (cca duben–říjen), v zimě výběh a víc prostoru. Masné krávy s telaty zimují venku běžně.
+
+## M · „Často je to ale hned“ – objektivně (dotaz KPZ 2026-12-01: „co když na to upozorní zemědělci?“)
+
+Ověřeno (plný text):
+- Staněk a kol. 2014 (VÚŽV, 136 farem): oddělení **do 12 h na 87,5 % farem** – podrobnější rozdělení (hned / do 1 h…) v abstraktu není, plný text za paywallem.
+- ZSČR, sborník 2019 (Management odchovu telat…): „V moderních systémech … se nejčastěji praktikuje časný odsun telat **do 12 hodin** po porodu“;
+  doporučení: ošetření „do jedné, maximálně dvou hodin po narození … Poté bychom měli tele **co nejdříve** odstavit z porodního kotce a od matky“.
+- Metodika VÚŽV 2023 (Malá a kol.): „včasné oddělení“; telata u krav déle než 2 h víc nemocná. (Tvrzení „15–30 minut“ z vyhledávače v metodice NENÍ.)
+- EFSA 2023 (Welfare of calves): „the great majority of dairy farms separate dam and calf immediately after birth“ (EU, kvalitativně, bez procent;
+  jinde „shortly after birth (e.g. within 1 h)“, Klein-Jöbstl 2015 – Rakousko).
+Neověřeno (jen úryvek vyhledávače, docplayer.cz/soucitne.cz blokované):
+- diplomová práce ČZU: „ihned po narození“ 2,2 % chovů, „do jedné hodiny“ 22,8 %, medián ~4–5 h po porodu; soucitne.cz: „4–5 hodin“.
+Závěr: pro EU má „hned“ oporu (EFSA). **Pro ČR změřený podíl „hned“ neexistuje**; neověřená česká data naznačují spíš hodiny (medián ~4–5 h)
+a „hned“ v doslovném smyslu jen na malé části farem. Doporučení (VÚŽV, ZSČR) tlačí na „co nejdřív“. Riziko námitky zemědělců: střední.
