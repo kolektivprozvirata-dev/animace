@@ -409,3 +409,9 @@ KPZ: „Ještě o 20 % to zkrať.“ → pauza před „Tele pak tráví…“ 0
 
 KPZ: „Klidně to dej na 2:59 a zpomal text.“ (+ „to už člověk asi neucítí“) → tempo 1,015 → **1,011** (o 0,4 % pomaleji), **2:58,9**, vše z cache. Render `out/kpz-telata-reel-v61.mp4` (render v60 zastaven).
 
+## v62 (reel, 2026-12-01)
+
+KPZ: „Nedávej tam ‚Většinou hned…‘, ale ‚často hned, nebo pár hodin po porodu‘. To je podle mě nejvíc neprůstřelný.“ → 3 take → „Dvojka.“
+- hook1 **„V českých velkochovech se totiž tele odebírá matce často hned, nebo pár hodin po porodu.“** – `eleven_multilingual_v2`, `voice_settings: {stability 0.3, style 0.5}`, seed 3; ostatní z cache. Tempo 1,0087, **2:58,9** (`vo-v62.json`, `assets-v62`).
+- Obraz: štítek „Často hned, nebo pár hodin po porodu“ naskočí při „často“; „Do 12 h – nejpozději · na 87,5 % ze 136 velkochovů“ beze změny. Popisek a texty pro sítě sladěny.
+- Render `out/kpz-telata-reel-v62.mp4`.

@@ -8,7 +8,7 @@
 <script src="../../.claude/skills/vox-animation/runtime/vox.js"></script>
 <script src="../../.claude/skills/vox-animation/runtime/vox-icons.js"></script>
 <script src="../../brand/kpz/kpz-theme.js"></script>
-<script src="assets-v61/vo-timing.js"></script>
+<script src="assets-v62/vo-timing.js"></script>
 <style>
   /* Scénář v5 (scenar-v5.md, hlas assets-v5/) ve stylu KPZ se skutečnými zvířaty jako papírové výstřižky
      (scripts/cutout.py). Fotky v assets/foto-provizorni/ jsou provizorní (Unsplash) – nahradit fotkami KPZ. */
@@ -57,7 +57,7 @@
     </div>
     <!-- v40: doporučení VÚŽV (metodika Malá a kol. 2023) – při „Výzkumný ústav … do dvou hodin“, pak ho vystřídá „V praxi většinou: hned“ -->
     <div class="abs tag green big print" id="h-rec" style="left:90px; top:700px; font-size:56px; white-space:nowrap">VÚŽV doporučuje: do 2 h</div>
-    <div class="abs tag red big print" id="h-now" style="left:90px; top:700px; font-size:54px; white-space:nowrap">Většinou hned nebo do pár hodin</div>
+    <div class="abs tag red big print" id="h-now" style="left:90px; top:700px; font-size:54px; white-space:nowrap">Často hned, nebo pár hodin po porodu</div>
     <!-- v11: dvojice fotek KPZ – do trhu kráva s teletem (par), při „hned“ výměna za celou krávu (mama) a tele odjede (tele); stejné plátno -->
     <div class="kpz-cut" id="h-pair" style="left:150px; top:800px; width:780px"><img src="assets/foto-kpz/vystrizky/trh2-par.png"></div>
     <div class="kpz-cut" id="h-cow" style="left:150px; top:800px; width:780px"><img src="assets/foto-kpz/vystrizky/trh2-mama.png"></div>
@@ -555,7 +555,8 @@
       fadeUp('#h-eye', t, t0 + 0.1, 40, 0.35, 1 - prog(t, tBox - 0.3, 0.3));
       popIn('#h-num', t, tNum, { origin: '0% 50%', r: -1.5, o: 1 - prog(t, tBox - 0.3, 0.3) });
       if (HAS('hook1b')) popIn('#h-rec', t, W('hook1b', 'doporučuje') - 0.1, { r: -3, o: 1 - prog(t, tNow - 0.2, 0.15) }); else set('#h-rec', { o: 0 });
-      const tNowTag = hasW('hook1', 'většinou') ? W('hook1', 'většinou') - 0.1 : (H2 && hasW('hook2', 'Většinou')) ? T('hook2') + 0.15 : tNow;   // štítek s větou, tele se vytrhne při „hned“
+      const tNowTag = hasW('hook1', 'většinou') ? W('hook1', 'většinou') - 0.1 : hasW('hook1', 'často') ? W('hook1', 'často') - 0.1
+        : (H2 && hasW('hook2', 'Většinou')) ? T('hook2') + 0.15 : tNow;   // štítek s větou, tele se vytrhne při „hned“
       popIn('#h-now', t, tNowTag, { r: -3, o: 1 - prog(t, tBox - 0.3, 0.3) });
       const cowOut = prog(t, tBox - 0.3, 0.45, ease.inCubic);
       const tear = prog(t, tNow - 0.05, 0.6, ease.inCubic);

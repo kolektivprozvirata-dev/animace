@@ -11,7 +11,7 @@
 🍼 ÚVOD
 → Do 12 h na 87,5 % velkochovů, boxy na 96,7 % (136 farem, průměrně 326 krav) – Staněk a kol. 2014, VÚŽV
 → Do 12 h, v boxu až 8 týdnů – R. Šárová (VÚŽV), Náš chov 2021
-→ Většinou hned nebo během pár hodin – EFSA 2023, Zemědělský svaz ČR 2019
+→ Často hned, nebo pár hodin po porodu – EFSA 2023, Zemědělský svaz ČR 2019
 
 1️⃣ HYGIENA
 → Společné porodny na 67,6 % farem – Staněk a kol. 2014
@@ -46,7 +46,7 @@
 Staněk a kol. 2014, Journal of Dairy Science (VÚŽV): https://pubmed.ncbi.nlm.nih.gov/24746134
 ▸ Do 12 h, individuálně až 8 týdnů
 R. Šárová (VÚŽV), Náš chov 2021: https://naschov.cz/odchov-telat-a-legislativa/
-▸ Většinou hned nebo během pár hodin: „The great majority of dairy farms separate dam and calf immediately after birth.“
+▸ Často hned, nebo pár hodin po porodu: „The great majority of dairy farms separate dam and calf immediately after birth.“
 EFSA 2023, Welfare of calves: https://doi.org/10.2903/j.efsa.2023.7896
 Tele ošetřit do 1–2 h a „co nejdříve“ odstavit od matky – Zemědělský svaz ČR 2019: https://www.zscr.cz/download/files/Management_odchovu_telat_v_soucasnych_podminkach_vysokouzitkovych_stad_dojeneho_skotu.pdf
 
