@@ -260,3 +260,14 @@ KPZ: „Nemělo by být v 0:54 ‚telata zůstávají s matkami i měsíce‘? N
   na jatka jdou až po výkrmu.
 - Rychlé odvezení telat (do pár týdnů) se týká **mléčných** chovů (býčci, kříženci), ne masných krav.
 → „telata tam zůstávají s matkami měsíce“ odpovídá datům; „i měsíce“ by naznačovalo, že jde o výjimku. Doporučeno neměnit.
+
+## L · Můžou holštýnky být v zimě venku / na pastvě? (dotaz KPZ 2026-12-01, k řešení „Pastva a víc prostoru“)
+
+- Zima snášejí dojnice dobře: dolní kritická teplota u dojnice v dobré kondici se suchou zimní srstí je hluboko pod nulou
+  (Penn State Extension: pod ~−8 °C; Manitoba: −30 až −45 °C kvůli velké produkci tepla z krmiva; Maine: ~0 °C). Rozhoduje vítr, mokrá srst, kondice → potřebují
+  závětří/přístřešek, suché lože, vodu a krmivo. (ú – jen z vyhledávání)
+- V zimě neroste tráva → nejde o „pastvu“ (spásání), ale o pobyt venku s přikrmováním (výběh, zimoviště). Dojnice se dojí 2–3× denně → výběh u stáje.
+- ČR: celoroční pobyt venku je u dojnic výjimka (dojnice dojené robotem ve stáji, výběh u chléva; dojnice se pasou hlavně v podhůří), u masných krav běžné zimoviště (část H).
+- EFSA 2023 (Welfare of dairy cows, EFSA Journal 21(5):7993): doporučuje přístup na pastvu aspoň 2 měsíce v roce (hlavně v létě), rizika pastvy: chybějící přístřešek,
+  voda, nedostatek krmiva, parazité. https://pmc.ncbi.nlm.nih.gov/articles/PMC10186071
+→ „Pastva a víc prostoru“ obstojí: pastva v sezóně (cca duben–říjen), v zimě výběh a víc prostoru. Masné krávy s telaty zimují venku běžně.
