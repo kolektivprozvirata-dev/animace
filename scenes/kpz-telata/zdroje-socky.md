@@ -94,3 +94,56 @@ Kašná a kol. 2022 (VÚŽV): https://vuzv.cz/publikace/culling-reasons-in-czech
 Agropress 2025: https://www.agropress.cz/5-faktoru-ktere-ovlivnuji-dlouhovekost-dojnic/
 
 Máte k některému zdroji otázku? Napište do komentářů, rádi to rozvedeme. 🌱
+
+## YouTube Shorts – NÁZEV + POPIS (vše v popisu, žádný komentář)
+
+Podmínky: název max. 100 znaků (ve feedu Shorts je vidět jen ~40), popis max. 5 000 znaků, **odkazy v popisu Shorts nejsou proklikávací**.
+Popisek + FB verze = 5 763 znaků → nevejde se (a odkazy by stejně nefungovaly) → popis = popisek + podrobné zdroje bez odkazů (IG komentář), 3353 znaků.
+
+Název (doporučený): **Proč telata v kravínech nezůstávají s mámou?**
+Další varianty: „Krabice mléka začíná porodem 🐄“ · „4 důvody, proč chovatelé oddělují tele od mámy – a co o nich víme“
+
+Popis:
+
+Věděli jste, že krabice mléka z obchodu začíná porodem? 🐄 V českých velkochovech se tele odebírá matce často hned, nebo pár hodin po porodu – na naprosté většině z nich nejpozději do 12 hodin. Pak tráví týdny v samostatném boxu, přestože je to společenské zvíře. Ať hned, nebo později, oddělit mládě od matky je kruté.
+
+Chovatelé mají několik argumentů. Nejčastěji slýcháme tyto čtyři – a co o nich víme:
+1️⃣ Hygiena – krávy často rodí ve společných porodnách, kde se nákazy snadno šíří. S mámou by tele muselo do velkokapacitní haly: spousta krav pod jednou střechou, výkaly a moč přibývají průběžně, a i když se většinou uklízejí, čistá podlaha nebude. Oproti tomu u tzv. masných krav na pastvě zůstávají telata s matkami měsíce. Ani v kravínech ale výzkumy jednoznačně nepotvrzují, že by tele bez mámy bylo zdravější. I kdyby měli chovatelé pravdu, problém je stejně v prostředí, které sami vytvořili.
+2️⃣ Zalehnutí – údajně hrozí tam, kde je moc krav na malém prostoru. Na pastvě u tzv. masných krav se o něm prakticky neslyší. Problém je opět v tom, kolik krav chovatelé nahromadí na jedno místo.
+3️⃣ Pouto – pozdější oddělení podle výzkumů bolí víc. Přitom tele, které zůstane s mámou déle, lépe roste a je společenštější. Takže aby je odloučení nebolelo, odloučí je dřív. Není to bizarní důsledek systému?
+4️⃣ Přebytek mléka – jako každá máma, i kráva dává mléko primárně pro své mládě. Tzv. dojnice dnes v Česku tvoří v průměru přes 9 500 litrů mléka ročně – protože ji lidé desítky let šlechtili na výkon.
+
+Přitom jedna studie popsala přes sto mléčných farem, kde tele zůstává s krávou týdny až měsíce. Okamžité oddělení tedy nutné není ani z pohledu chovatelů. Pokud ale konzumujete mateřské mléko nebo sýry, ani tady nehledejte útěchu: býčci jdou na jatka a tzv. dojnice taky, když přestanou být pro lidi výnosné. Zvíře není stroj ani zboží. 🌱
+
+#veganstvi #zvirata #mleko #kolektivprozvirata
+
+📚 Odkud čerpáme: většina zdrojů je česká a pochází přímo z chovatelského prostředí – od chovatelských svazů, z časopisů pro chovatele a z Výzkumného ústavu živočišné výroby.
+
+🍼 ÚVOD
+→ Často hned, nebo pár hodin po porodu – EFSA 2023, Zemědělský svaz ČR 2019
+→ Nejpozději do 12 h na 87,5 % velkochovů, boxy na 96,7 % (136 farem, průměrně 326 krav) – Staněk a kol. 2014, VÚŽV
+→ Do 12 h, v boxu až 8 týdnů – R. Šárová (VÚŽV), Náš chov 2021
+
+1️⃣ HYGIENA
+→ Společné porodny na 67,6 % farem – Staněk a kol. 2014
+→ Stovky krav na jedné podlaze: průměrně 272 krav na stáj – ČMSCH 2019; stádo holštýnek 327 krav – SCHHS 2024
+→ Nákazy v porodním kotci – metodika VÚŽV 2023
+→ Přínos časného oddělení pro zdraví nejednoznačný – Beaver a kol. 2019 (přehled 70 studií), K. Bučková (VÚŽV), Náš chov 2020
+→ Telata tzv. masných krav s matkami 6–10 měsíců – Náš chov 2018
+
+2️⃣ ZALEHNUTÍ
+→ Riziko od cizích krav a při vysoké hustotě – VFU Brno 2024, EFSA 2023
+
+3️⃣ POUTO
+→ Pozdější oddělení = silnější reakce – Stěhulová a kol. 2008, VÚŽV
+→ S mámou déle: rychlejší růst – Náš chov 2026; víc společenské – Meagher a kol. 2019
+
+4️⃣ PŘEBYTEK MLÉKA
+→ 9 574 l na krávu za rok (2024) vs. 3 982 l (1989) – MZe, ČSÚ
+→ Tele vypije 8–20 l denně – Náš chov 2026
+
+🌍 JDE TO I JINAK – A NENÍ TO IDEÁL
+→ 104 farem, tele s krávou 7–305 dní – Eriksson a kol. 2022
+→ Vyřazování dojnic – Kašná a kol. 2022 (VÚŽV), Agropress 2025
+
+🔗 Proklikávací odkazy najdete u videa na našem Facebooku.
