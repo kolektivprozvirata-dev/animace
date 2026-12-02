@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.30.2**
+**Verze skillu: 0.30.3**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -181,3 +181,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-12-01 | 0.30.0 | kpz-telata v58 | „Nesedí výška hlasu – ‚Tele pak…‘ je hlubší.“ „Začátek nadšeně, jako nová kapitola.“ „Úplně jsi změnil ten hlas.“ | Nová věta mezi existujícími: stejný model jako sousedé (v2), změřit výšku proti sousední větě (cíl ±1 půltón), živost přes voice_settings (stability 0.3, style 0.5), ukázky ve stejném tempu jako finál; každé přegenerování = jiný přednes → když se take líbí, neměnit text ani tempo. |
 | 2026-12-01 | 0.30.1 | kpz-telata v59–v60 | „Zbytečně velká pauza u ‚Tele pak tráví‘.“ → „Ještě o 20 %.“ → „Tohle je ideál.“ | Pauza mezi úvodní větou a „Tele pak…“ 0,28 s (0,8 bylo moc). Mezi souvětími v jednom odstavci držet ~0,2–0,3 s. |
 | 2026-12-01 | 0.30.2 | kpz-telata v62 | „Nedávej tam ‚Většinou hned nebo pár hodin‘, ale ‚často hned, nebo pár hodin po porodu‘. To je podle mě nejvíc neprůstřelný.“ → „Dvojka.“ | Konečná podoba kvantifikátoru (přebíjí „většinou“ z 0.29.12): „často“ patří jen k „hned“ (podíl „hned“ pro ČR změřený nemáme), druhá půlka „nebo pár hodin po porodu“ pokrývá zbytek, horní mez „do 12 h“ jen na obrazovce. Ze tří take vybrán seed 3 (v2, stability 0.3, style 0.5). |
+| 2026-12-02 | 0.30.3 | kpz-telata zdroje | „Nedával bych tam ‚Ověřili jsme každé slovo‘, spíš ‚Většina zdrojů pochází od samotných českých chovatelů a publikací pro chovatele…‘“ | Úvod k textům se zdroji věcně a bez chlubení: odkud zdroje jsou (chovatelské svazy, časopisy pro chovatele, VÚŽV), ne jak důkladně jsme ověřovali. Formulaci držet podle skutečného složení zdrojů (sečteno: 14 českých / 4 zahraniční). Pravidlo i v `brand/kpz/README.md`. |

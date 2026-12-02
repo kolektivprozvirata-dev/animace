@@ -204,4 +204,5 @@ Nový projekt = kopie do `scenes/<projekt>/`, vlastní `vo-v1.json` (stejné nas
 - Fotky: zvíře = výstřižek z fotky, kresba = věci a schémata; jen celá zvířata; čísla na známkách a loga podniků rozostřit;
   skutečné fotky z farem označit „Ilustrační záběr“. Ilustrační obrázky zvířat smí být z Midjourney (aby se nebraly cizí fotky) –
   **neoznačovat** je (rozhodnutí KPZ 2026-10-27); viditelná slabina: prázdné ušní známky.
+- Texty se zdroji pro sítě: úvodní hláška bez chlubení („Ověřili jsme každé slovo“, „Žádné dojmy“ ne) – věcně říct, odkud zdroje jsou (české chovatelské svazy, časopisy pro chovatele, VÚŽV).
 - Komunikace: tykáme si; vysvětlovat krátce, v číslovaných bodech, jen na tématu; ke změnám textu nabídnout 2–3 varianty s doporučením.

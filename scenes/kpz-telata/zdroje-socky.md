@@ -6,7 +6,7 @@
 
 ## Instagram – podrobné zdroje do prvního komentáře (bez odkazů – IG je neumí proklikat)
 
-📚 Žádné dojmy. Každé tvrzení ve videu má zdroj – a většina je česká.
+📚 Odkud čerpáme: většina zdrojů je česká a pochází přímo z chovatelského prostředí – od chovatelských svazů, z časopisů pro chovatele a z Výzkumného ústavu živočišné výroby.
 
 🍼 ÚVOD
 → Často hned, nebo pár hodin po porodu – EFSA 2023, Zemědělský svaz ČR 2019
@@ -39,7 +39,7 @@
 
 ## Facebook (s odkazy)
 
-📚 Ověřili jsme každé slovo. Tady je všechno, z čeho video vychází – většinou české zdroje od chovatelů a výzkumníků samotných.
+📚 Odkud čerpáme: většina zdrojů je česká a pochází přímo z chovatelského prostředí – od chovatelských svazů, z odborných časopisů pro chovatele (Náš chov, Agropress) a z Výzkumného ústavu živočišné výroby. Doplňují je data ministerstva zemědělství a mezinárodní vědecké studie.
 
 🍼 ÚVOD – KDY TELE PŘICHÁZÍ O MÁMU
 ▸ Často hned, nebo pár hodin po porodu: „The great majority of dairy farms separate dam and calf immediately after birth.“
