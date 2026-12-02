@@ -1,6 +1,6 @@
-# Zdroje k reelu o telatech – texty pro sítě (finální v52)
+# Zdroje k reelu o telatech – texty pro sítě (finální v62)
 
-## Instagram – krátký řádek se zdroji přímo do popisku (popisek + zdroje = 2153 znaků z limitu 2 200)
+## Instagram – krátký řádek se zdroji přímo do popisku (popisek + zdroje = 2 158 znaků z limitu 2 200)
 
 📚 Zdroje: VÚŽV (Staněk 2014, Šárová 2021, Malá 2023, Bučková 2020, Stěhulová 2008, Kašná 2022) · EFSA 2023 · ZSČR 2019 · ČMSCH 2019 · SCHHS 2024 · Beaver 2019 · Meagher 2019 · Eriksson 2022 · Náš chov 2018, 2026 · VFU Brno 2024 · MZe/ČSÚ · Agropress 2025
 
@@ -9,9 +9,9 @@
 📚 Žádné dojmy. Každé tvrzení ve videu má zdroj – a většina je česká.
 
 🍼 ÚVOD
-→ Do 12 h na 87,5 % velkochovů, boxy na 96,7 % (136 farem, průměrně 326 krav) – Staněk a kol. 2014, VÚŽV
-→ Do 12 h, v boxu až 8 týdnů – R. Šárová (VÚŽV), Náš chov 2021
 → Často hned, nebo pár hodin po porodu – EFSA 2023, Zemědělský svaz ČR 2019
+→ Nejpozději do 12 h na 87,5 % velkochovů, boxy na 96,7 % (136 farem, průměrně 326 krav) – Staněk a kol. 2014, VÚŽV
+→ Do 12 h, v boxu až 8 týdnů – R. Šárová (VÚŽV), Náš chov 2021
 
 1️⃣ HYGIENA
 → Společné porodny na 67,6 % farem – Staněk a kol. 2014
@@ -42,19 +42,20 @@
 📚 Ověřili jsme každé slovo. Tady je všechno, z čeho video vychází – většinou české zdroje od chovatelů a výzkumníků samotných.
 
 🍼 ÚVOD – KDY TELE PŘICHÁZÍ O MÁMU
+▸ Často hned, nebo pár hodin po porodu: „The great majority of dairy farms separate dam and calf immediately after birth.“
+EFSA 2023, Welfare of calves: https://doi.org/10.2903/j.efsa.2023.7896
+Tele ošetřit do 1–2 h a „co nejdříve“ odstavit od matky – Zemědělský svaz ČR 2019: https://www.zscr.cz/download/files/Management_odchovu_telat_v_soucasnych_podminkach_vysokouzitkovych_stad_dojeneho_skotu.pdf
 ▸ Nejpozději do 12 h na 87,5 % velkochovů, individuální boxy na 96,7 % (dotazníkový průzkum 136 farem s průměrně 326 kravami = 11,9 % dojnic ČR)
 Staněk a kol. 2014, Journal of Dairy Science (VÚŽV): https://pubmed.ncbi.nlm.nih.gov/24746134
 ▸ Do 12 h, individuálně až 8 týdnů
 R. Šárová (VÚŽV), Náš chov 2021: https://naschov.cz/odchov-telat-a-legislativa/
-▸ Často hned, nebo pár hodin po porodu: „The great majority of dairy farms separate dam and calf immediately after birth.“
-EFSA 2023, Welfare of calves: https://doi.org/10.2903/j.efsa.2023.7896
-Tele ošetřit do 1–2 h a „co nejdříve“ odstavit od matky – Zemědělský svaz ČR 2019: https://www.zscr.cz/download/files/Management_odchovu_telat_v_soucasnych_podminkach_vysokouzitkovych_stad_dojeneho_skotu.pdf
 
 1️⃣ HYGIENA
 ▸ Společné porodny na 67,6 % farem – Staněk a kol. 2014 (odkaz výše)
 ▸ Stovky krav na jedné podlaze: průměrně 272 krav na stáj (ČMSCH, Ročenka chovu skotu 2019: https://vuzv.cz/wp-content/uploads/2020/07/Rocenka-chovu-skotu-v-Ceske-republice-za-rok-2019.pdf), průměrné stádo holštýnek 327 krav
 Svaz chovatelů holštýnského skotu ČR, výsledky KU 2023/2024: https://www.holstein.cz/cz/clanky/svazove-zalezitosti/481-vysledky-kontroly-uzitkovosti-2023-2024
-▸ Infekce v porodním kotci – metodika VÚŽV 2023 (odkaz výše)
+▸ Infekce v porodním kotci
+G. Malá a kol., certifikovaná metodika VÚŽV 2023: https://vuzv.cz/wp-content/uploads/2023/12/Mala-et-al_metodika_telata_2023_ww.pdf
 ▸ Přínos časného oddělení pro zdraví telat je nejednoznačný
 Beaver a kol. 2019, přehled 70 studií, Journal of Dairy Science: https://pmc.ncbi.nlm.nih.gov/articles/PMC7094284/
 K. Bučková (VÚŽV), „Kontakt teľaťa s matkou a jeho zdravie“, Náš chov, 16. 11. 2020 (naschov.cz)
