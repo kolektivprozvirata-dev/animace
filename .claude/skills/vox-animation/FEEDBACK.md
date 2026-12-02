@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.30.4**
+**Verze skillu: 0.30.5**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -183,3 +183,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-12-01 | 0.30.2 | kpz-telata v62 | „Nedávej tam ‚Většinou hned nebo pár hodin‘, ale ‚často hned, nebo pár hodin po porodu‘. To je podle mě nejvíc neprůstřelný.“ → „Dvojka.“ | Konečná podoba kvantifikátoru (přebíjí „většinou“ z 0.29.12): „často“ patří jen k „hned“ (podíl „hned“ pro ČR změřený nemáme), druhá půlka „nebo pár hodin po porodu“ pokrývá zbytek, horní mez „do 12 h“ jen na obrazovce. Ze tří take vybrán seed 3 (v2, stability 0.3, style 0.5). |
 | 2026-12-02 | 0.30.3 | kpz-telata zdroje | „Nedával bych tam ‚Ověřili jsme každé slovo‘, spíš ‚Většina zdrojů pochází od samotných českých chovatelů a publikací pro chovatele…‘“ | Úvod k textům se zdroji věcně a bez chlubení: odkud zdroje jsou (chovatelské svazy, časopisy pro chovatele, VÚŽV), ne jak důkladně jsme ověřovali. Formulaci držet podle skutečného složení zdrojů (sečteno: 14 českých / 4 zahraniční). Pravidlo i v `brand/kpz/README.md`. |
 | 2026-12-02 | 0.30.4 | kpz-telata zdroje | „Proč to musím na IG dávat jako první komentář? Nevleze se to do popisku? Pokud ne, připiš k popisku taky text na začátek.“ | Podrobné zdroje se nevejdou (popisek 1 904 + zdroje 1 453 > 2 200, počítat v UTF-16 kvůli emoji). Řádek do popisku má stejnou úvodní hlášku jako komentář + odkaz „Podrobně v prvním komentáři 👇“; roky vypuštěny (jsou v komentáři), aby se vešel. |
+| 2026-12-02 | 0.30.5 | kpz-telata zdroje | „Já to nechápu – to dlouhé na FB je taky do komentáře? Na FB se to do popisku vejde, ne?“ | U textů pro sítě vždy napsat u každého bloku, KAM přesně patří (IG popisek / IG první komentář / FB popisek). FB: popisek + dlouhé zdroje s odkazy celé do příspěvku. |

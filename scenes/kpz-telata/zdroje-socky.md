@@ -1,13 +1,13 @@
 # Zdroje k reelu o telatech – texty pro sítě (finální v62)
 
-## Instagram – zdroje na konec popisku (popisek + zdroje = 2 171 znaků z limitu 2 200; roky jsou v komentáři)
+## Instagram – POPISEK: text popisku + tento blok na konec (popisek + zdroje = 2 171 znaků z limitu 2 200; roky jsou v komentáři)
 
 Podrobný seznam se do popisku nevejde: popisek 1 904 + podrobné zdroje 1 453 = 3 359 znaků > 2 200 → první komentář.
 
 📚 Odkud čerpáme: většina zdrojů je česká, přímo z chovatelského prostředí. Podrobně v prvním komentáři 👇
 VÚŽV (Staněk, Šárová, Malá, Bučková, Stěhulová, Kašná) · EFSA · ZSČR · ČMSCH · SCHHS · Beaver · Meagher · Eriksson · Náš chov · VFU Brno · MZe/ČSÚ · Agropress
 
-## Instagram – podrobné zdroje do prvního komentáře (bez odkazů – IG je neumí proklikat)
+## Instagram – PRVNÍ KOMENTÁŘ: podrobné zdroje (bez odkazů – IG je neumí proklikat)
 
 📚 Odkud čerpáme: většina zdrojů je česká a pochází přímo z chovatelského prostředí – od chovatelských svazů, z časopisů pro chovatele a z Výzkumného ústavu živočišné výroby.
 
@@ -40,7 +40,7 @@ VÚŽV (Staněk, Šárová, Malá, Bučková, Stěhulová, Kašná) · EFSA · Z
 
 🔗 Proklikávací odkazy najdete u videa na našem Facebooku.
 
-## Facebook (s odkazy)
+## Facebook – POPISEK: text popisku + tento blok na konec (vše v příspěvku, žádný komentář; limit FB ~63 000 znaků)
 
 📚 Odkud čerpáme: většina zdrojů je česká a pochází přímo z chovatelského prostředí – od chovatelských svazů, z odborných časopisů pro chovatele (Náš chov, Agropress) a z Výzkumného ústavu živočišné výroby. Doplňují je data ministerstva zemědělství a mezinárodní vědecké studie.
 
