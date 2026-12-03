@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.30.8**
+**Verze skillu: 0.30.9**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -187,3 +187,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-12-02 | 0.30.6 | kpz-telata zdroje | „Dávám to ještě na YouTube do Shorts – jaký název? Zdroje do popisku stejné jako na FB, nebo jiné podmínky?“ | YouTube Shorts: název ≤ 100 znaků (vidět ~40), popis ≤ 5 000, odkazy v popisu Shorts neproklikávací → popis = popisek + podrobné zdroje bez odkazů. Shorts až 3 min, reel 2:59 projde. |
 | 2026-12-03 | 0.30.7 | kpz-telata plátno v62 | „Už jsem to uzavřel a uploadnul. Teď udělej znovu verzi 16:9.“ | Plátno = převod finálního svislého hlasu (tempo 0,95, pauzy ×1,7 min. 0,35, bez „Zdroje v popisku“) + `make-wide.py`. Segmentové tempo (řečnická otázka) přepočítat, aby zůstal stejný poměr proti zbytku. |
 | 2026-12-03 | 0.30.8 | kpz-telata komentáře | „Máme první komenty. Odpovídej jménem organizace, slušně a věcně. Vždycky mi napiš, která odpověď je ke komu. Jsi nad věcí, slušný a věcný.“ | Odpovědi do `odpovedi-komentare.md`, nadpis = jméno + citace komentáře; zásady v `brand/kpz/README.md`. |
+| 2026-12-03 | 0.30.9 | kpz-telata komentáře | „Dopiš obecně, že kravíny známe, hodně z nich je v našem seriálu Síla soucitu… a vycházíme i ze svědectví bývalých pracovníků. U Ondřeje víc k polím, polopaticky… monokultury… veganský svět by pole zvládl. Nepiš to tak strojově, ať to nepůsobí jako AI.“ | Texty pro lidi (komentáře, popisky) psát hovorově: kratší věty, méně pomlček/závorek/citací v závorce, přirovnání místo čísel tam, kde to jde; zdroj zmínit ve větě. Čísla mimo zdroje videa zapsat do souboru s odpověďmi. |
