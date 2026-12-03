@@ -1,6 +1,6 @@
 // vygenerováno scripts/tts.py – neupravovat ručně
 window.VO = {
- "duration": 204.96,
+ "duration": 200.023,
  "segments": [
   {
    "id": "hook0",
@@ -29,960 +29,922 @@ window.VO = {
   {
    "id": "hook1",
    "t0": 4.96,
-   "t1": 10.592,
-   "text": "Na naprosté většině českých farem se tele odebírá matce *do 12 hodin* po porodu.",
+   "t1": 10.711,
+   "text": "V českých velkochovech se totiž tele odebírá matce často *hned*, nebo pár hodin po porodu.",
    "cap": true,
    "chunks": [
     {
      "t0": 4.96,
-     "text": "Na naprosté většině",
-     "t1": 6.191
+     "text": "V českých velkochovech se",
+     "t1": 6.463
     },
     {
-     "t0": 6.191,
-     "text": "českých farem se tele",
-     "t1": 7.57
+     "t0": 6.463,
+     "text": "totiž tele odebírá matce",
+     "t1": 8.027
     },
     {
-     "t0": 7.57,
-     "text": "odebírá matce *do* *12* *hodin*",
-     "t1": 9.507
+     "t0": 8.027,
+     "text": "často *hned*,",
+     "t1": 9.005
     },
     {
-     "t0": 9.507,
-     "text": "po porodu.",
-     "t1": 10.592
-    }
-   ]
-  },
-  {
-   "id": "hook1b",
-   "t0": 10.942,
-   "t1": 14.912,
-   "text": "Výzkumný ústav živočišné výroby dokonce doporučuje *do dvou hodin.*",
-   "cap": true,
-   "chunks": [
-    {
-     "t0": 10.942,
-     "text": "Výzkumný ústav živočišné",
-     "t1": 12.604
-    },
-    {
-     "t0": 12.604,
-     "text": "výroby dokonce doporučuje",
-     "t1": 14.083
-    },
-    {
-     "t0": 14.083,
-     "text": "*do* *dvou* *hodin.*",
-     "t1": 14.912
-    }
-   ]
-  },
-  {
-   "id": "hook2",
-   "t0": 15.262,
-   "t1": 16.469,
-   "text": "Často je to ale *hned.*",
-   "cap": true,
-   "chunks": [
-    {
-     "t0": 15.262,
-     "text": "Často je to ale *hned.*",
-     "t1": 16.469
+     "t0": 9.005,
+     "text": "nebo pár hodin po porodu.",
+     "t1": 10.711
     }
    ]
   },
   {
    "id": "hook3",
-   "t0": 16.819,
-   "t1": 23.172,
+   "t0": 11.191,
+   "t1": 17.544,
    "text": "Tele pak v drtivé většině chovů tráví týdny *v samostatném boxu,* přestože je to *společenské zvíře.*",
    "cap": true,
    "chunks": [
     {
-     "t0": 16.819,
+     "t0": 11.191,
      "text": "Tele pak v drtivé většině",
-     "t1": 18.359
+     "t1": 12.731
     },
     {
-     "t0": 18.359,
+     "t0": 12.731,
      "text": "chovů tráví týdny *v*",
-     "t1": 19.667
+     "t1": 14.039
     },
     {
-     "t0": 19.667,
+     "t0": 14.039,
      "text": "*samostatném* *boxu,*",
-     "t1": 21.096
+     "t1": 15.468
     },
     {
-     "t0": 21.096,
+     "t0": 15.468,
      "text": "přestože je to *společenské*",
-     "t1": 22.685
+     "t1": 17.058
     },
     {
-     "t0": 22.685,
+     "t0": 17.058,
      "text": "*zvíře.*",
-     "t1": 23.172
+     "t1": 17.544
     }
    ]
   },
   {
    "id": "veg2",
-   "t0": 24.112,
-   "t1": 28.324,
+   "t0": 18.484,
+   "t1": 22.696,
    "text": "Ať hned, nebo později, oddělit mládě od matky po porodu je *kruté.*",
    "cap": true,
    "chunks": [
     {
-     "t0": 24.112,
+     "t0": 18.484,
      "text": "Ať hned, nebo později,",
-     "t1": 25.75
+     "t1": 20.122
     },
     {
-     "t0": 25.75,
+     "t0": 20.122,
      "text": "oddělit mládě od matky po",
-     "t1": 27.325
+     "t1": 21.698
     },
     {
-     "t0": 27.325,
+     "t0": 21.698,
      "text": "porodu je *kruté.*",
-     "t1": 28.324
+     "t1": 22.696
     }
    ]
   },
   {
    "id": "why",
-   "t0": 28.714,
-   "t1": 33.137,
+   "t0": 23.086,
+   "t1": 27.51,
    "text": "Chovatelé mají několik argumentů. Nejčastěji slýcháme *tyto čtyři.*",
    "cap": true,
    "chunks": [
     {
-     "t0": 28.714,
+     "t0": 23.086,
      "text": "Chovatelé mají několik",
-     "t1": 29.985
+     "t1": 24.357
     },
     {
-     "t0": 29.985,
+     "t0": 24.357,
      "text": "argumentů.",
-     "t1": 30.926
+     "t1": 25.298
     },
     {
-     "t0": 30.926,
+     "t0": 25.298,
      "text": "Nejčastěji slýcháme *tyto*",
-     "t1": 32.417
+     "t1": 26.789
     },
     {
-     "t0": 32.417,
+     "t0": 26.789,
      "text": "*čtyři.*",
-     "t1": 33.137
+     "t1": 27.51
     }
    ]
   },
   {
    "id": "hyg1",
-   "t0": 33.487,
-   "t1": 37.662,
+   "t0": 27.86,
+   "t1": 32.034,
    "text": "Za prvé: *hygiena.* Tele prý musí pryč, aby se nenakazilo.",
    "cap": true,
    "chunks": [
     {
-     "t0": 33.487,
+     "t0": 27.86,
      "text": "Za prvé: *hygiena.*",
-     "t1": 35.309
+     "t1": 29.681
     },
     {
-     "t0": 35.309,
+     "t0": 29.681,
      "text": "Tele prý musí pryč,",
-     "t1": 36.592
+     "t1": 30.964
     },
     {
-     "t0": 36.592,
+     "t0": 30.964,
      "text": "aby se nenakazilo.",
-     "t1": 37.662
+     "t1": 32.034
     }
    ]
   },
   {
    "id": "hyg2",
-   "t0": 38.012,
-   "t1": 55.301,
+   "t0": 32.384,
+   "t1": 49.673,
    "text": "Jenže krávy často rodí ve *společných porodnách*, kde se nákazy snadno šíří. A s mámou by tele muselo do *velkokapacitní haly:* spousta krav pod jednou střechou, výkaly a moč přibývají průběžně. A i když se většinou uklízejí, podlaha čistá nebude a *bakteriím* se tam daří.",
    "cap": true,
    "chunks": [
     {
-     "t0": 38.012,
+     "t0": 32.384,
      "text": "Jenže krávy často rodí ve",
-     "t1": 39.467
+     "t1": 33.839
     },
     {
-     "t0": 39.467,
+     "t0": 33.839,
      "text": "*společných* *porodnách*,",
-     "t1": 40.872
+     "t1": 35.244
     },
     {
-     "t0": 40.872,
+     "t0": 35.244,
      "text": "kde se nákazy snadno šíří.",
-     "t1": 42.938
+     "t1": 37.31
     },
     {
-     "t0": 42.938,
+     "t0": 37.31,
      "text": "A s mámou by tele",
-     "t1": 43.951
+     "t1": 38.323
     },
     {
-     "t0": 43.951,
+     "t0": 38.323,
      "text": "muselo do *velkokapacitní*",
-     "t1": 45.491
+     "t1": 39.863
     },
     {
-     "t0": 45.491,
+     "t0": 39.863,
      "text": "*haly:* spousta krav pod",
-     "t1": 47.081
+     "t1": 41.453
     },
     {
-     "t0": 47.081,
+     "t0": 41.453,
      "text": "jednou střechou,",
-     "t1": 47.85
+     "t1": 42.222
     },
     {
-     "t0": 47.85,
+     "t0": 42.222,
      "text": "výkaly a moč přibývají",
-     "t1": 49.708
+     "t1": 44.08
     },
     {
-     "t0": 49.708,
+     "t0": 44.08,
      "text": "průběžně. A i když se",
-     "t1": 51.272
+     "t1": 45.644
     },
     {
-     "t0": 51.272,
+     "t0": 45.644,
      "text": "většinou uklízejí,",
-     "t1": 52.641
+     "t1": 47.013
     },
     {
-     "t0": 52.641,
+     "t0": 47.013,
      "text": "podlaha čistá nebude a",
-     "t1": 54.059
+     "t1": 48.431
     },
     {
-     "t0": 54.059,
+     "t0": 48.431,
      "text": "*bakteriím* se tam daří.",
-     "t1": 55.301
+     "t1": 49.673
     }
    ]
   },
   {
    "id": "hyg3",
-   "t0": 55.651,
-   "t1": 62.899,
+   "t0": 50.023,
+   "t1": 57.271,
    "text": "Oproti tomu u tzv. masných krav na pastvě je prostoru dost a telata tam zůstávají s matkami *měsíce.*",
    "cap": true,
    "chunks": [
     {
-     "t0": 55.651,
+     "t0": 50.023,
      "text": "Oproti tomu u tzv.",
-     "t1": 57.167
+     "t1": 51.539
     },
     {
-     "t0": 57.167,
+     "t0": 51.539,
      "text": "masných krav na pastvě je",
-     "t1": 58.865
+     "t1": 53.237
     },
     {
-     "t0": 58.865,
+     "t0": 53.237,
      "text": "prostoru dost a telata tam",
-     "t1": 60.894
+     "t1": 55.267
     },
     {
-     "t0": 60.894,
+     "t0": 55.267,
      "text": "zůstávají s matkami *měsíce.*",
-     "t1": 62.899
+     "t1": 57.271
     }
    ]
   },
   {
    "id": "hyg2b",
-   "t0": 63.289,
-   "t1": 68.087,
+   "t0": 57.661,
+   "t1": 62.46,
    "text": "Ani v kravínech ale výzkumy jednoznačně *nepotvrzují,* že by tele bez mámy bylo zdravější.",
    "cap": true,
    "chunks": [
     {
-     "t0": 63.289,
+     "t0": 57.661,
      "text": "Ani v kravínech ale",
-     "t1": 64.328
+     "t1": 58.7
     },
     {
-     "t0": 64.328,
+     "t0": 58.7,
      "text": "výzkumy jednoznačně",
-     "t1": 65.379
+     "t1": 59.751
     },
     {
-     "t0": 65.379,
+     "t0": 59.751,
      "text": "*nepotvrzují,*",
-     "t1": 66.112
+     "t1": 60.485
     },
     {
-     "t0": 66.112,
+     "t0": 60.485,
      "text": "že by tele bez mámy",
-     "t1": 67.163
+     "t1": 61.535
     },
     {
-     "t0": 67.163,
+     "t0": 61.535,
      "text": "bylo zdravější.",
-     "t1": 68.087
+     "t1": 62.46
     }
    ]
   },
   {
    "id": "hyg4",
-   "t0": 68.437,
-   "t1": 76.771,
+   "t0": 62.81,
+   "t1": 71.143,
    "text": "I kdyby měli chovatelé pravdu, problém je stejně v prostředí, které sami vytvořili. Odnese to, jak jinak, *tele a jeho máma.*",
    "cap": true,
    "chunks": [
     {
-     "t0": 68.437,
+     "t0": 62.81,
      "text": "I kdyby měli chovatelé",
-     "t1": 69.696
+     "t1": 64.069
     },
     {
-     "t0": 69.696,
+     "t0": 64.069,
      "text": "pravdu, problém je stejně",
-     "t1": 71.236
+     "t1": 65.609
     },
     {
-     "t0": 71.236,
+     "t0": 65.609,
      "text": "v prostředí,",
-     "t1": 71.908
+     "t1": 66.28
     },
     {
-     "t0": 71.908,
+     "t0": 66.28,
      "text": "které sami vytvořili.",
-     "t1": 73.461
+     "t1": 67.833
     },
     {
-     "t0": 73.461,
+     "t0": 67.833,
      "text": "Odnese to,",
-     "t1": 74.156
+     "t1": 68.529
     },
     {
-     "t0": 74.156,
+     "t0": 68.529,
      "text": "jak jinak,",
-     "t1": 74.939
+     "t1": 69.312
     },
     {
-     "t0": 74.939,
+     "t0": 69.312,
      "text": "*tele* *a* *jeho* *máma.*",
-     "t1": 76.771
+     "t1": 71.143
     }
    ]
   },
   {
    "id": "cru1",
-   "t0": 77.161,
-   "t1": 79.8,
+   "t0": 71.533,
+   "t1": 74.172,
    "text": "Za druhé: kráva může tele *zalehnout.*",
    "cap": true,
    "chunks": [
     {
-     "t0": 77.161,
+     "t0": 71.533,
      "text": "Za druhé: kráva může tele",
-     "t1": 79.141
+     "t1": 73.513
     },
     {
-     "t0": 79.141,
+     "t0": 73.513,
      "text": "*zalehnout.*",
-     "t1": 79.8
+     "t1": 74.172
     }
    ]
   },
   {
    "id": "cru2",
-   "t0": 80.15,
-   "t1": 88.505,
+   "t0": 74.522,
+   "t1": 82.877,
    "text": "To údajně hrozí tam, kde je *moc krav na malém prostoru.* Na pastvě u tzv. masných krav se o zalehnutí prakticky neslyší.",
    "cap": true,
    "chunks": [
     {
-     "t0": 80.15,
+     "t0": 74.522,
      "text": "To údajně hrozí tam,",
-     "t1": 81.849
+     "t1": 76.221
     },
     {
-     "t0": 81.849,
+     "t0": 76.221,
      "text": "kde je *moc* *krav* *na*",
-     "t1": 82.79
+     "t1": 77.162
     },
     {
-     "t0": 82.79,
+     "t0": 77.162,
      "text": "*malém* *prostoru.*",
-     "t1": 84.171
+     "t1": 78.543
     },
     {
-     "t0": 84.171,
+     "t0": 78.543,
      "text": "Na pastvě u tzv.",
-     "t1": 85.295
+     "t1": 79.668
     },
     {
-     "t0": 85.295,
+     "t0": 79.668,
      "text": "masných krav se o",
-     "t1": 86.518
+     "t1": 80.89
     },
     {
-     "t0": 86.518,
+     "t0": 80.89,
      "text": "zalehnutí prakticky",
-     "t1": 87.581
+     "t1": 81.953
     },
     {
-     "t0": 87.581,
+     "t0": 81.953,
      "text": "neslyší.",
-     "t1": 88.505
+     "t1": 82.877
     }
    ]
   },
   {
    "id": "cru3",
-   "t0": 88.855,
-   "t1": 95.82,
+   "t0": 83.227,
+   "t1": 90.192,
    "text": "Problém je opět v tom, kolik krav chovatelé nahromadí na jedno místo. Odnese to zase *tele a jeho máma.*",
    "cap": true,
    "chunks": [
     {
-     "t0": 88.855,
+     "t0": 83.227,
      "text": "Problém je opět v tom,",
-     "t1": 90.371
+     "t1": 84.743
     },
     {
-     "t0": 90.371,
+     "t0": 84.743,
      "text": "kolik krav chovatelé",
-     "t1": 91.654
+     "t1": 86.026
     },
     {
-     "t0": 91.654,
+     "t0": 86.026,
      "text": "nahromadí na jedno místo.",
-     "t1": 93.255
+     "t1": 87.627
     },
     {
-     "t0": 93.255,
+     "t0": 87.627,
      "text": "Odnese to zase *tele* *a*",
-     "t1": 94.929
+     "t1": 89.301
     },
     {
-     "t0": 94.929,
+     "t0": 89.301,
      "text": "*jeho* *máma.*",
-     "t1": 95.82
+     "t1": 90.192
     }
    ]
   },
   {
    "id": "bon1",
-   "t0": 96.17,
-   "t1": 111.18,
+   "t0": 90.542,
+   "t1": 105.553,
    "text": "Za třetí: *pouto.* Mezi matkou a narozeným teletem vzniká pochopitelně mateřské pouto. Pozdější oddělení podle výzkumů *bolí víc.* Přitom tele, které zůstane s mámou déle, podle výzkumů *lépe roste* a je společenštější.",
    "cap": true,
    "chunks": [
     {
-     "t0": 96.17,
+     "t0": 90.542,
      "text": "Za třetí: *pouto.*",
-     "t1": 97.983
+     "t1": 92.356
     },
     {
-     "t0": 97.983,
+     "t0": 92.356,
      "text": "Mezi matkou a narozeným",
-     "t1": 99.426
+     "t1": 93.798
     },
     {
-     "t0": 99.426,
+     "t0": 93.798,
      "text": "teletem vzniká",
-     "t1": 100.342
+     "t1": 94.715
     },
     {
-     "t0": 100.342,
+     "t0": 94.715,
      "text": "pochopitelně mateřské",
-     "t1": 101.687
+     "t1": 96.059
     },
     {
-     "t0": 101.687,
+     "t0": 96.059,
      "text": "pouto. Pozdější oddělení",
-     "t1": 103.654
+     "t1": 98.026
     },
     {
-     "t0": 103.654,
+     "t0": 98.026,
      "text": "podle výzkumů *bolí* *víc.*",
-     "t1": 105.462
+     "t1": 99.835
     },
     {
-     "t0": 105.462,
+     "t0": 99.835,
      "text": "Přitom tele,",
-     "t1": 106.269
+     "t1": 100.641
     },
     {
-     "t0": 106.269,
+     "t0": 100.641,
      "text": "které zůstane s mámou",
-     "t1": 107.577
+     "t1": 101.949
     },
     {
-     "t0": 107.577,
+     "t0": 101.949,
      "text": "déle, podle výzkumů *lépe*",
-     "t1": 109.361
+     "t1": 103.734
     },
     {
-     "t0": 109.361,
+     "t0": 103.734,
      "text": "*roste* a je společenštější.",
-     "t1": 111.18
+     "t1": 105.553
     }
    ]
   },
   {
    "id": "bon3",
-   "t0": 112.03,
-   "t1": 114.107,
+   "t0": 106.403,
+   "t1": 108.48,
    "text": "Takže aby je odloučení nebolelo,",
    "cap": false,
    "chunks": [
     {
-     "t0": 112.03,
+     "t0": 106.403,
      "text": "Takže aby je odloučení",
-     "t1": 113.314
+     "t1": 107.686
     },
     {
-     "t0": 113.314,
+     "t0": 107.686,
      "text": "nebolelo,",
-     "t1": 114.107
+     "t1": 108.48
     }
    ]
   },
   {
    "id": "bon4",
-   "t0": 114.697,
-   "t1": 115.761,
+   "t0": 109.07,
+   "t1": 110.133,
    "text": "odloučí je dřív.",
    "cap": false,
    "chunks": [
     {
-     "t0": 114.697,
+     "t0": 109.07,
      "text": "odloučí je dřív.",
-     "t1": 115.761
+     "t1": 110.133
     }
    ]
   },
   {
    "id": "bon5",
-   "t0": 116.531,
-   "t1": 118.803,
+   "t0": 110.903,
+   "t1": 113.565,
    "text": "Není to bizarní důsledek systému?",
    "cap": false,
    "chunks": [
     {
-     "t0": 116.531,
+     "t0": 110.903,
      "text": "Není to bizarní důsledek",
-     "t1": 117.973
+     "t1": 112.594
     },
     {
-     "t0": 117.973,
+     "t0": 112.594,
      "text": "systému?",
-     "t1": 118.803
+     "t1": 113.565
     }
    ]
   },
   {
    "id": "mil1",
-   "t0": 119.153,
-   "t1": 124.114,
+   "t0": 114.215,
+   "t1": 119.176,
    "text": "Za čtvrté: kráva prý vytváří tolik mléka, že by ho tele *nevypilo.*",
    "cap": true,
    "chunks": [
     {
-     "t0": 119.153,
+     "t0": 114.215,
      "text": "Za čtvrté:",
-     "t1": 120.229
+     "t1": 115.291
     },
     {
-     "t0": 120.229,
+     "t0": 115.291,
      "text": "kráva prý vytváří tolik",
-     "t1": 121.854
+     "t1": 116.917
     },
     {
-     "t0": 121.854,
+     "t0": 116.917,
      "text": "mléka, že by ho tele",
-     "t1": 123.235
+     "t1": 118.298
     },
     {
-     "t0": 123.235,
+     "t0": 118.298,
      "text": "*nevypilo.*",
-     "t1": 124.114
+     "t1": 119.176
     }
    ]
   },
   {
    "id": "mil2",
-   "t0": 124.464,
-   "t1": 132.799,
+   "t0": 119.526,
+   "t1": 127.861,
    "text": "Jako každá máma, i kráva dává mléko *primárně pro své mládě.* A tolik ho tvoří proto, že ji lidé desítky let šlechtili na výkon.",
    "cap": true,
    "chunks": [
     {
-     "t0": 124.464,
+     "t0": 119.526,
      "text": "Jako každá máma,",
-     "t1": 125.577
+     "t1": 120.639
     },
     {
-     "t0": 125.577,
+     "t0": 120.639,
      "text": "i kráva dává mléko",
-     "t1": 126.847
+     "t1": 121.91
     },
     {
-     "t0": 126.847,
+     "t0": 121.91,
      "text": "*primárně* *pro* *své* *mládě.*",
-     "t1": 128.509
+     "t1": 123.572
     },
     {
-     "t0": 128.509,
+     "t0": 123.572,
      "text": "A tolik ho tvoří proto,",
-     "t1": 130.257
+     "t1": 125.319
     },
     {
-     "t0": 130.257,
+     "t0": 125.319,
      "text": "že ji lidé desítky let",
-     "t1": 131.662
+     "t1": 126.724
     },
     {
-     "t0": 131.662,
+     "t0": 126.724,
      "text": "šlechtili na výkon.",
-     "t1": 132.799
+     "t1": 127.861
     }
    ]
   },
   {
    "id": "mil3",
-   "t0": 133.149,
-   "t1": 138.969,
+   "t0": 128.211,
+   "t1": 134.031,
    "text": "Tzv. dojnice dnes v Česku tvoří v průměru přes *9 500 litrů* mléka ročně.",
    "cap": true,
    "chunks": [
     {
-     "t0": 133.149,
+     "t0": 128.211,
      "text": "Tzv. dojnice dnes v Česku",
-     "t1": 135.545
+     "t1": 130.607
     },
     {
-     "t0": 135.545,
+     "t0": 130.607,
      "text": "tvoří v průměru přes *9 500*",
-     "t1": 137.255
+     "t1": 132.318
     },
     {
-     "t0": 137.255,
+     "t0": 132.318,
      "text": "*litrů* mléka ročně.",
-     "t1": 138.969
+     "t1": 134.031
     }
    ]
   },
   {
    "id": "mil4",
-   "t0": 139.319,
-   "t1": 144.027,
+   "t0": 134.381,
+   "t1": 139.089,
    "text": "Problém tedy není tele, ale systém, který z krávy udělal *mašinu* na mléko.",
    "cap": true,
    "chunks": [
     {
-     "t0": 139.319,
+     "t0": 134.381,
      "text": "Problém tedy není tele,",
-     "t1": 140.944
+     "t1": 136.007
     },
     {
-     "t0": 140.944,
+     "t0": 136.007,
      "text": "ale systém,",
-     "t1": 141.776
+     "t1": 136.838
     },
     {
-     "t0": 141.776,
+     "t0": 136.838,
      "text": "který z krávy udělal",
-     "t1": 143.009
+     "t1": 138.072
     },
     {
-     "t0": 143.009,
+     "t0": 138.072,
      "text": "*mašinu* na mléko.",
-     "t1": 144.027
+     "t1": 139.089
     }
    ]
   },
   {
    "id": "loop",
-   "t0": 144.417,
-   "t1": 157.373,
+   "t0": 139.479,
+   "t1": 152.435,
    "text": "Systém si tak problémy vytvoří *velkokapacitními halami* plnými krav a kravami vyšlechtěnými na maximální výkon. Důsledek řeší tím, že matce vezme mládě. *Krutou praxi* vydává za nutnost.",
    "cap": true,
    "chunks": [
     {
-     "t0": 144.417,
+     "t0": 139.479,
      "text": "Systém si tak problémy",
-     "t1": 145.822
+     "t1": 140.884
     },
     {
-     "t0": 145.822,
+     "t0": 140.884,
      "text": "vytvoří *velkokapacitními*",
-     "t1": 147.41
+     "t1": 142.473
     },
     {
-     "t0": 147.41,
+     "t0": 142.473,
      "text": "*halami* plnými krav a",
-     "t1": 149.427
+     "t1": 144.49
     },
     {
-     "t0": 149.427,
+     "t0": 144.49,
      "text": "kravami vyšlechtěnými na",
-     "t1": 150.882
+     "t1": 145.944
     },
     {
-     "t0": 150.882,
+     "t0": 145.944,
      "text": "maximální výkon.",
-     "t1": 152.399
+     "t1": 147.461
     },
     {
-     "t0": 152.399,
+     "t0": 147.461,
      "text": "Důsledek řeší tím,",
-     "t1": 153.658
+     "t1": 148.72
     },
     {
-     "t0": 153.658,
+     "t0": 148.72,
      "text": "že matce vezme mládě.",
-     "t1": 155.246
+     "t1": 150.309
     },
     {
-     "t0": 155.246,
+     "t0": 150.309,
      "text": "*Krutou* *praxi* vydává za",
-     "t1": 156.786
+     "t1": 151.849
     },
     {
-     "t0": 156.786,
+     "t0": 151.849,
      "text": "nutnost.",
-     "t1": 157.373
+     "t1": 152.435
     }
    ]
   },
   {
    "id": "alt1",
-   "t0": 157.763,
-   "t1": 167.185,
+   "t0": 152.825,
+   "t1": 162.248,
    "text": "Přitom jedna studie popsala přes sto mléčných farem, kde tele zůstává s krávou týdny až měsíce. A krávám se tam i tak odebírá mateřské mléko pro lidi.",
    "cap": true,
    "chunks": [
     {
-     "t0": 157.763,
+     "t0": 152.825,
      "text": "Přitom jedna studie",
-     "t1": 158.911
+     "t1": 153.974
     },
     {
-     "t0": 158.911,
+     "t0": 153.974,
      "text": "popsala přes sto mléčných",
-     "t1": 160.353
+     "t1": 155.416
     },
     {
-     "t0": 160.353,
+     "t0": 155.416,
      "text": "farem, kde tele zůstává s",
-     "t1": 162.138
+     "t1": 157.2
     },
     {
-     "t0": 162.138,
+     "t0": 157.2,
      "text": "krávou týdny až měsíce.",
-     "t1": 164.11
+     "t1": 159.173
     },
     {
-     "t0": 164.11,
+     "t0": 159.173,
      "text": "A krávám se tam i",
-     "t1": 165.112
+     "t1": 160.175
     },
     {
-     "t0": 165.112,
+     "t0": 160.175,
      "text": "tak odebírá mateřské mléko",
-     "t1": 166.689
+     "t1": 161.752
     },
     {
-     "t0": 166.689,
+     "t0": 161.752,
      "text": "pro lidi.",
-     "t1": 167.185
+     "t1": 162.248
     }
    ]
   },
   {
    "id": "alt1b",
-   "t0": 167.535,
-   "t1": 175.105,
+   "t0": 162.598,
+   "t1": 170.167,
    "text": "Okamžité oddělení tedy *nutné není* ani z pohledu chovatelů. A přebytek mléka je jen výmluva, která se jim hodí, ne důvod.",
    "cap": true,
    "chunks": [
     {
-     "t0": 167.535,
+     "t0": 162.598,
      "text": "Okamžité oddělení tedy",
-     "t1": 168.929
+     "t1": 163.992
     },
     {
-     "t0": 168.929,
+     "t0": 163.992,
      "text": "*nutné* *není* ani z pohledu",
-     "t1": 170.309
+     "t1": 165.372
     },
     {
-     "t0": 170.309,
+     "t0": 165.372,
      "text": "chovatelů.",
-     "t1": 171.214
+     "t1": 166.277
     },
     {
-     "t0": 171.214,
+     "t0": 166.277,
      "text": "A přebytek mléka je jen",
-     "t1": 172.546
+     "t1": 167.609
     },
     {
-     "t0": 172.546,
+     "t0": 167.609,
      "text": "výmluva, která se jim",
-     "t1": 173.659
+     "t1": 168.721
     },
     {
-     "t0": 173.659,
+     "t0": 168.721,
      "text": "hodí, ne důvod.",
-     "t1": 175.105
+     "t1": 170.167
     }
    ]
   },
   {
    "id": "alt2",
-   "t0": 175.455,
-   "t1": 186.204,
+   "t0": 170.517,
+   "t1": 181.267,
    "text": "Pokud ale konzumujete mateřské mléko nebo sýry, ani tady *nehledejte útěchu.* I odtud jdou *býčci na jatka* a tzv. dojnice taky, když přestanou být pro lidi výnosné.",
    "cap": true,
    "chunks": [
     {
-     "t0": 175.455,
+     "t0": 170.517,
      "text": "Pokud ale konzumujete",
-     "t1": 176.592
+     "t1": 171.654
     },
     {
-     "t0": 176.592,
+     "t0": 171.654,
      "text": "mateřské mléko nebo sýry,",
-     "t1": 178.204
+     "t1": 173.267
     },
     {
-     "t0": 178.204,
+     "t0": 173.267,
      "text": "ani tady *nehledejte*",
-     "t1": 179.487
+     "t1": 174.55
     },
     {
-     "t0": 179.487,
+     "t0": 174.55,
      "text": "*útěchu.* I odtud jdou *býčci*",
-     "t1": 181.871
+     "t1": 176.933
     },
     {
-     "t0": 181.871,
+     "t0": 176.933,
      "text": "*na* *jatka* a tzv.",
-     "t1": 183.166
+     "t1": 178.229
     },
     {
-     "t0": 183.166,
+     "t0": 178.229,
      "text": "dojnice taky,",
-     "t1": 184.169
+     "t1": 179.231
     },
     {
-     "t0": 184.169,
+     "t0": 179.231,
      "text": "když přestanou být pro",
-     "t1": 185.121
+     "t1": 180.184
     },
     {
-     "t0": 185.121,
+     "t0": 180.184,
      "text": "lidi výnosné.",
-     "t1": 186.204
+     "t1": 181.267
     }
    ]
   },
   {
    "id": "alt2b",
-   "t0": 186.554,
-   "t1": 191.564,
+   "t0": 181.617,
+   "t1": 186.626,
    "text": "Je to taky *krvavý a krutý byznys,* jen se v něm zvířata mají možná o trochu lépe.",
    "cap": true,
    "chunks": [
     {
-     "t0": 186.554,
+     "t0": 181.617,
      "text": "Je to taky *krvavý* *a*",
-     "t1": 187.691
+     "t1": 182.754
     },
     {
-     "t0": 187.691,
+     "t0": 182.754,
      "text": "*krutý* *byznys,*",
-     "t1": 188.815
+     "t1": 183.878
     },
     {
-     "t0": 188.815,
+     "t0": 183.878,
      "text": "jen se v něm zvířata",
-     "t1": 189.854
+     "t1": 184.917
     },
     {
-     "t0": 189.854,
+     "t0": 184.917,
      "text": "mají možná o trochu lépe.",
-     "t1": 191.564
+     "t1": 186.626
     }
    ]
   },
   {
    "id": "dem1",
-   "t0": 192.634,
-   "t1": 195.696,
+   "t0": 187.696,
+   "t1": 190.759,
    "text": "Celý ten kruh se točí, protože jeho mléko *kupujeme.*",
    "cap": true,
    "chunks": [
     {
-     "t0": 192.634,
+     "t0": 187.696,
      "text": "Celý ten kruh se točí,",
-     "t1": 194.076
+     "t1": 189.139
     },
     {
-     "t0": 194.076,
+     "t0": 189.139,
      "text": "protože jeho mléko",
-     "t1": 195.065
+     "t1": 190.128
     },
     {
-     "t0": 195.065,
+     "t0": 190.128,
      "text": "*kupujeme.*",
-     "t1": 195.696
+     "t1": 190.759
     }
    ]
   },
   {
    "id": "dem2",
-   "t0": 196.046,
-   "t1": 200.004,
+   "t0": 191.109,
+   "t1": 195.066,
    "text": "Vystoupit z něj ale můžeme. *Rostlinných alternativ* je spousta.",
    "cap": true,
    "chunks": [
     {
-     "t0": 196.046,
+     "t0": 191.109,
      "text": "Vystoupit z něj ale",
-     "t1": 197.22
+     "t1": 192.282
     },
     {
-     "t0": 197.22,
+     "t0": 192.282,
      "text": "můžeme. *Rostlinných*",
-     "t1": 198.649
+     "t1": 193.712
     },
     {
-     "t0": 198.649,
+     "t0": 193.712,
      "text": "*alternativ* je spousta.",
-     "t1": 200.004
+     "t1": 195.066
     }
    ]
   },
   {
    "id": "out",
-   "t0": 200.354,
-   "t1": 201.96,
+   "t0": 195.416,
+   "t1": 197.023,
    "text": "Kolektiv pro zvířata.",
    "cap": false,
    "chunks": [
     {
-     "t0": 200.354,
+     "t0": 195.416,
      "text": "Kolektiv pro zvířata.",
-     "t1": 201.96
+     "t1": 197.023
     }
    ]
   }

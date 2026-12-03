@@ -56,11 +56,11 @@
     <div class="abs eyebrow" id="h-eye" style="left:80px; top:290px">Mléčné chovy · Česko</div>
     <div class="abs" id="h-num" style="left:70px; top:350px">
       <div class="big-number kblocks print" style="font-size:200px; line-height:1.3"><span class="kb">Do 12 h</span></div>
-      <div class="tag print" style="margin-top:14px; font-size:42px">na 87,5 % ze 136 farem (VÚŽV 2014)</div>
+      <div class="tag print" style="margin-top:14px; font-size:40px">nejpozději · na 87,5 % ze 136 velkochovů (VÚŽV 2014)</div>
     </div>
     <!-- v40: doporučení VÚŽV (metodika Malá a kol. 2023) – při „Výzkumný ústav … do dvou hodin“, pak ho vystřídá „V praxi většinou: hned“ -->
     <div class="abs tag green big print" id="h-rec" style="left:90px; top:700px; font-size:56px; white-space:nowrap">VÚŽV doporučuje: do 2 h</div>
-    <div class="abs tag red big print" id="h-now" style="left:90px; top:700px; font-size:64px; white-space:nowrap">V praxi často: hned</div>
+    <div class="abs tag red big print" id="h-now" style="left:90px; top:700px; font-size:54px; white-space:nowrap">Často hned, nebo pár hodin po porodu</div>
     <!-- v11: dvojice fotek KPZ – do trhu kráva s teletem (par), při „hned“ výměna za celou krávu (mama) a tele odjede (tele); stejné plátno -->
     <div class="kpz-cut" id="h-pair" style="left:150px; top:800px; width:780px"><img src="assets/foto-kpz/vystrizky/trh2-par.png"></div>
     <div class="kpz-cut" id="h-cow" style="left:150px; top:800px; width:780px"><img src="assets/foto-kpz/vystrizky/trh2-mama.png"></div>
@@ -165,10 +165,10 @@
     <!-- d) schéma -->
     <div class="abs" id="g-sch" style="left:90px; top:430px; width:900px">
       <div class="eyebrow">Problém</div>
-      <div class="h2 kblocks print" style="margin:4px 0 26px"><span class="kb cream">Přeplněná, špinavá hala</span></div>
+      <div class="h2 kblocks print" style="margin:4px 0 26px"><span class="kb cream">Stovky krav, jedna podlaha</span></div>
       <svg width="90" height="120"><path d="M45,8 L45,96 M16,70 L45,104 L74,70" fill="none" stroke="var(--kpz-maroon)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" filter="url(#kpz-brush)"/></svg>
       <div class="eyebrow" style="margin-top:16px">Řešení</div>
-      <div class="h2 kblocks print" style="margin:4px 0 26px"><span class="strike-wrap"><span class="kb cream">Víc prostoru a úklid</span><span class="strike" id="g-strike"></span></span></div>
+      <div class="h2 kblocks print" style="margin:4px 0 26px"><span class="strike-wrap"><span class="kb cream">Víc prostoru</span><span class="strike" id="g-strike"></span></span></div>
       <div class="tag red big print" id="g-res" style="font-size:78px">Odebrat tele</div>
     </div>
   </div></div>
@@ -266,7 +266,7 @@
     <div class="abs" id="l-ring" style="left:0; top:0; width:1080px; height:1920px">
       <svg width="1080" height="1920" style="position:absolute;left:0;top:0" id="l-svg"></svg>
       <div class="ring-node tag print" id="l-n0" style="left:540px; top:490px">Velkokapacitní<br>hala</div>
-      <div class="ring-node tag print" id="l-n1" style="left:860px; top:725px">Málo místa,<br>výkaly</div>
+      <div class="ring-node tag print" id="l-n1" style="left:860px; top:725px">Stovky krav,<br>jedna podlaha</div>
       <div class="ring-node tag print" id="l-n2" style="left:745px; top:1105px">Přešlechtěné<br>krávy</div>
       <div class="ring-node tag print" id="l-n3" style="left:335px; top:1105px">Nákazy, zalehnutí,<br>přebytek mléka</div>
       <div class="ring-node tag red print" id="l-n4" style="left:220px; top:725px">„Nutné“<br>oddělení</div>
@@ -389,11 +389,12 @@
   // české zdroje tam, kde říkají totéž co zahraniční (overeni-tvrzeni.md, část F)
   let SRCS = null;
   const srcParts = () => SRCS || (SRCS = [
-    [T('hook1'), T('hook3'), 'Zdroj: do 12 h – Staněk et al. 2014 (VÚŽV, 136 farem), Šárová, Náš chov 2021 · do 2 h – metodika VÚŽV (Malá a kol. 2023) · hned – EFSA 2023'],
+    [T('hook1'), T('hook3'), 'Zdroj: hned / pár hodin – EFSA 2023, Zemědělský svaz ČR 2019 · do 12 h – Staněk et al. 2014 (VÚŽV, 136 farem, průměrně 326 krav), Šárová, Náš chov 2021'],
     [T('hook3'), C.s1[1], 'Zdroj: boxy na 96,7 % ze 136 farem – Staněk et al. 2014 (VÚŽV) · do 8 týdnů – Šárová, Náš chov 2021'],
     [T('hyg2') - 0.1, W('hyg2', 'mámou') - 0.35, 'Zdroj: společné porodny na 67,6 % ze 136 farem – Staněk et al. 2014 (VÚŽV) · nákazy v porodním kotci – metodika VÚŽV 2023'],
     // (karta „Přehled studií · K. Bučková…“ má zdroj v sobě – řádek by ji duplikoval a překrýval)
     [T('hyg3') - 0.2, T('hyg2b') - 0.2, 'Zdroj: tzv. masné krávy – telata odstavená ve věku 6–10 měsíců (Náš chov 2018)'],
+    [T('hyg4') - 0.05, C.s4[1], 'Zdroj: stovky krav – průměrně 272 krav na stáj (ČMSCH, Ročenka chovu skotu 2019) · průměrné stádo holštýnek 327 (SCHHS, KU 2023/24)'],
     [T('cru2'), T('cru3') - 0.2, 'Zdroj: zalehnutí cizí krávou – VFU Brno 2024 · vysoká hustota ustájení – EFSA 2023'],
     [C.s6[0] + 0.4, C.s6[1], 'Zdroj: Stěhulová et al. 2008 (VÚŽV) · s mámou déle: rychlejší růst – Náš chov 1/2026, víc společenské – Meagher et al. 2019'],
     [T('mil3') - 0.1, T('mil4') - 0.2, 'Zdroj: dojivost 2024 – MZe/ČSÚ · 1989 – MZe 2006 · příjem telete – Náš chov 1/2026'],
@@ -540,7 +541,11 @@
   VOX.scene((t) => {
     // ---------- 1 · HOOK ----------
     if (frame('s1', t, 1.0, 1.06, '50% 55%')) {
-      const t0 = T('hook1'), tNum = W('hook1', 'do 12'), tNow = W('hook2', 'hned') - 0.1, tBox = T('hook3') + 0.45;
+      // v56: „hned“ je v první větě, „do 12“ ve druhé (staré verze naopak)
+      // v57: věta o 12 hodinách už v hlase není → „Do 12 h“ naskočí po vytržení telete jako doklad
+      const H2 = HAS('hook2'), tNow = ((H2 && hasW('hook2', 'hned')) ? W('hook2', 'hned') : W('hook1', 'hned')) - 0.1;
+      const t0 = T('hook1'), tBox = T('hook3') + 0.45,
+        tNum = hasW('hook1', 'do 12') ? W('hook1', 'do 12') : (H2 && hasW('hook2', 'do 12')) ? W('hook2', 'do 12') : W('hook1', 'po porodu') - 0.6;   // ke konci věty (po „hned“), ať „12 h“ nepřebije „hned“; v59: kratší pauza → o chvilku dřív
       const out0 = prog(t, t0 - 0.25, 0.25);
       sticker('#st1', t, 0.6, 8);
       const ph = pop(t, 0.35, 0.5);
@@ -553,7 +558,9 @@
       fadeUp('#h-eye', t, t0 + 0.1, 40, 0.35, 1 - prog(t, tBox - 0.3, 0.3));
       popIn('#h-num', t, tNum, { origin: '0% 50%', r: -1.5, o: 1 - prog(t, tBox - 0.3, 0.3) });
       if (HAS('hook1b')) popIn('#h-rec', t, W('hook1b', 'doporučuje') - 0.1, { r: -3, o: 1 - prog(t, tNow - 0.2, 0.15) }); else set('#h-rec', { o: 0 });
-      popIn('#h-now', t, tNow, { r: -5, o: 1 - prog(t, tBox - 0.3, 0.3) });
+      const tNowTag = hasW('hook1', 'většinou') ? W('hook1', 'většinou') - 0.1 : hasW('hook1', 'často') ? W('hook1', 'často') - 0.1
+        : (H2 && hasW('hook2', 'Většinou')) ? T('hook2') + 0.15 : tNow;   // štítek s větou, tele se vytrhne při „hned“
+      popIn('#h-now', t, tNowTag, { r: -3, o: 1 - prog(t, tBox - 0.3, 0.3) });
       const cowOut = prog(t, tBox - 0.3, 0.45, ease.inCubic);
       const tear = prog(t, tNow - 0.05, 0.6, ease.inCubic);
       const jolt = (t >= tNow - 0.05 && t < tNow + 0.2) ? 7 : 0;

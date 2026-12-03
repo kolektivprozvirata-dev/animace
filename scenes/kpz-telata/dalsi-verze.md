@@ -415,3 +415,10 @@ KPZ: „Nedávej tam ‚Většinou hned…‘, ale ‚často hned, nebo pár hod
 - hook1 **„V českých velkochovech se totiž tele odebírá matce často hned, nebo pár hodin po porodu.“** – `eleven_multilingual_v2`, `voice_settings: {stability 0.3, style 0.5}`, seed 3; ostatní z cache. Tempo 1,0087, **2:58,9** (`vo-v62.json`, `assets-v62`).
 - Obraz: štítek „Často hned, nebo pár hodin po porodu“ naskočí při „často“; „Do 12 h – nejpozději · na 87,5 % ze 136 velkochovů“ beze změny. Popisek a texty pro sítě sladěny.
 - Render `out/kpz-telata-reel-v62.mp4`.
+
+## Plátno 16:9 podle v62 (2026-12-03)
+
+KPZ: „Už jsem to uzavřel a uploadnul. Teď udělej znovu verzi 16:9.“
+- **Hlas** `vo-platno.json` nově z `vo-v62.json` stejným převodem jako poprvé: tempo 0,95, gap 0,32, breath_pause 0,28, pauzy ×1,7 (min. 0,35 s), outro `cut_after` „zvířata.“, konec drží logo 3 s. Řečnická otázka (bon5) `tempo` 0,81 = stejný poměr zpomalení proti zbytku jako v reelu (0,86 / 1,0087). Vše z cache → `assets-platno`, **3:20**.
+- **Obraz** `python3 make-wide.py` z finální svislé scény (nový úvod, „Často hned, nebo pár hodin po porodu“, „Do 12 h“, fotky kravínů, „Stovky krav, jedna podlaha“, „Víc prostoru“) – `wide.css` beze změny, kontaktní archy 88 + 42 snímků bez kolizí.
+- Render `out/kpz-telata-platno-16x9-v62.mp4`.
