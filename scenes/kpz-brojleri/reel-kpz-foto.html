@@ -2,13 +2,13 @@
 <html lang="cs">
 <head>
 <meta charset="utf-8">
-<title>KPZ – kuřata ve výkalech (reel 9:16, styl KPZ, v7)</title>
+<title>KPZ – kuřata ve výkalech (reel 9:16, styl KPZ, v8)</title>
 <link rel="stylesheet" href="../../.claude/skills/vox-animation/runtime/vox.css">
 <link rel="stylesheet" href="../../brand/kpz/kpz-theme.css">
 <script src="../../.claude/skills/vox-animation/runtime/vox.js"></script>
 <script src="../../.claude/skills/vox-animation/runtime/vox-icons.js"></script>
 <script src="../../brand/kpz/kpz-theme.js"></script>
-<script src="assets-v7/vo-timing.js"></script>
+<script src="assets-v8/vo-timing.js"></script>
 <style>
   /* Scénář v7 (scenar-v7.md, hlas assets-v7/) ve stylu KPZ – šablona scenes/kpz-telata/reel-kpz-foto.html.
      Fotky v assets/foto-provizorni/ jsou provizorní (dataset na HF) – nahradit fotkami KPZ (README u fotek). */
@@ -218,6 +218,28 @@
     <!-- „A většina z nich se předtím válí ve vlastních výkalech.“ – návrat k hlavnímu sdělení (fotka jako v úvodu) -->
     <div class="kpz-cut" id="n-photo" style="left:250px; top:700px; width:560px"><img src="assets/foto-provizorni/vystrizky/kure-sedi-tvar.png"><div class="abs ilu" style="right:90px; bottom:80px">Ilustrační záběr</div></div>
     <div class="abs tag red big print" id="n-poo" style="left:110px; top:1200px; font-size:56px; white-space:nowrap">Ve vlastních výkalech</div>
+    <!-- v8: „Svého psa nebo kočku bychom v tom nenechali ani den. Proč by si to zasloužila kuřata?“ – pes a kočka v čistém pelíšku nad kuřetem -->
+    <div class="abs" id="n-bed" style="left:250px; top:600px; width:580px"><svg viewBox="0 0 580 84" width="100%"><ellipse cx="290" cy="46" rx="284" ry="36" fill="#17323d"/><ellipse cx="290" cy="40" rx="272" ry="31" fill="#115c61"/><ellipse cx="290" cy="34" rx="238" ry="20" fill="#3f877c"/></svg></div>
+    <div class="abs" id="n-cat" style="left:300px; top:378px; width:196px"></div>
+    <div class="abs" id="n-dog" style="left:560px; top:354px; width:228px"></div>
+    <div class="abs tag red big print" id="n-ani" style="left:800px; top:440px; font-size:56px; white-space:nowrap">Ani den</div>
+    <div class="abs tag red print" id="n-q" style="left:850px; top:760px; font-size:170px; line-height:1; padding:6px 34px">?</div>
+    <!-- v8: „Maso z takových hal přitom prodává většina obchodních řetězců.“ – regál s vaničkami -->
+    <div class="abs tag yellow big print" id="n-shop" style="left:540px; top:500px; font-size:64px; white-space:nowrap">Většina obchodních řetězců</div>
+    <div class="abs" id="n-sh1" style="left:90px; top:830px; width:900px; height:24px; background:var(--kpz-teal-d); transform-origin:0 50%"></div>
+    <div class="abs" id="n-sh2" style="left:90px; top:1170px; width:900px; height:24px; background:var(--kpz-teal-d); transform-origin:0 50%"></div>
+    <div class="abs" id="n-pk0" style="left:100px; top:662px; width:290px"></div>
+    <div class="abs" id="n-pt0" style="left:205px; top:862px; width:80px"></div>
+    <div class="abs" id="n-pk1" style="left:395px; top:662px; width:290px"></div>
+    <div class="abs" id="n-pt1" style="left:500px; top:862px; width:80px"></div>
+    <div class="abs" id="n-pk2" style="left:690px; top:662px; width:290px"></div>
+    <div class="abs" id="n-pt2" style="left:795px; top:862px; width:80px"></div>
+    <div class="abs" id="n-pk3" style="left:100px; top:1002px; width:290px"></div>
+    <div class="abs" id="n-pt3" style="left:205px; top:1202px; width:80px"></div>
+    <div class="abs" id="n-pk4" style="left:395px; top:1002px; width:290px"></div>
+    <div class="abs" id="n-pt4" style="left:500px; top:1202px; width:80px"></div>
+    <div class="abs" id="n-pk5" style="left:690px; top:1002px; width:290px"></div>
+    <div class="abs" id="n-pt5" style="left:795px; top:1202px; width:80px"></div>
     <div class="abs eyebrow" id="n-eye" style="left:80px; top:290px">Nabídka a poptávka</div>
     <div class="abs" id="n-ring" style="left:0; top:0; width:1080px; height:1920px">
       <svg width="1080" height="1920" style="position:absolute;left:0;top:0" id="n-svg"></svg>
@@ -282,7 +304,8 @@
     [W('lez4', 'hnojivo') - 0.6, C.s5[1], 'Zdroj: drůbeží trus s podestýlkou = statkové hnojivo – vyhl. 377/2013 Sb.'],
     [C.s6[0] + 0.3, T('dus2'), 'Zdroj: čpavek z trusu – M. Kosťuková (VFU), Náš chov 2023 · Mikulášková, Glancová (VÚŽV), Náš chov 2024'],
     [T('dus2'), C.s6[1], 'Zdroj: popáleniny na kůži a končetinách – VÚŽV, Náš chov 2024 · kontaktní dermatitidy jsou bolestivé – EFSA 2023'],
-    [C.s9[0] + 0.3, W('zav1b', 'neběží') - 0.3, 'Zdroj: ČSÚ 2025 – součet čtvrtletí ≈ 116 mil. poražených kuřat · podestýlka se po celý výkrm nemění – K. Mikulášková, L. Glancová (VÚŽV), Náš chov 2024'],
+    [T('shop') - 0.2, W('zav1b', 'neběží') - 0.3, 'Zdroj: odhad MZe – 95 % kuřecího masa v obchodech je z konvenčních chovů (Seznam Zprávy) · v konvenčních halách se podestýlka po celý výkrm nemění (VÚŽV)'],
+    [C.s9[0] + 0.3, T('shop') - 0.2, 'Zdroj: ČSÚ 2025 – součet čtvrtletí ≈ 116 mil. poražených kuřat · podestýlka se po celý výkrm nemění – K. Mikulášková, L. Glancová (VÚŽV), Náš chov 2024'],
   ]);
 
   /** zobrazí záběr, kamera pomalu najíždí, blur přes oba střihy */
@@ -320,6 +343,8 @@
   put('o-st1', KPZ.sticker('sprig')); put('o-st2', KPZ.sticker('wheat')); put('o-st3', KPZ.sticker('heart'));
   put('dk7', KPZ.bg('#0d4a4f'));
   put('n-cart', VOXI.icon('cart')); put('n-barn', VOXI.icon('barn')); put('n-tag', VOXI.icon('tag', 'Kč')); put('n-plant', VOXI.icon('plant'));
+  put('n-cat', VOXI.icon('cat')); put('n-dog', VOXI.icon('dog'));
+  for (let i = 0; i < 6; i++) { put('n-pk' + i, VOXI.icon('chickenpack')); put('n-pt' + i, VOXI.icon('tag', 'Kč')); }
 
   /** vrstva s nerovnou horní hranou (podestýlka v řezu) */
   const R0 = VOX.rng(5);
@@ -535,12 +560,31 @@
     if (frame('s9', t, 1.0, 1.04, '50% 40%')) {
       const t0 = T('zav1'), tSys = W('zav1b', 'neběží') - 0.3, tBuy = W('zav1b', 'kupujeme'), t3 = T('zav2'), tAlt = W('zav2', 'Rostlinných');
       const outN = prog(t, tSys - 0.25, 0.3);
-      fadeUp('#n-num', t, t0 + 0.05, 40, 0.35, 1 - outN);
+      const tPet = T('pet1'), tShop = T('shop');
+      const outNum = prog(t, tPet - 0.3, 0.35), outP = prog(t, tShop - 0.35, 0.3);
+      fadeUp('#n-num', t, t0 + 0.05, 40, 0.35, 1 - outNum);
       count('#n-cnt', 0, 110000000, prog(t, W('zav1', 'přes') - 0.2, 1.1, ease.outCubic));
       // „…se předtím válí ve vlastních výkalech“: pod číslem fotka kuřete v podestýlce + štítek
       const ph9 = pop(t, T('zav1h') - 0.1, 0.5);
-      cutout('#n-photo', t, 'np', 0, 0, 2, ph9 || 0.001, (ph9 > 0 ? 1 : 0) * (1 - outN));
-      popIn('#n-poo', t, W('zav1h', 'válí') - 0.1, { r: -2, o: 1 - outN });
+      const kick = pop(t, W('pet2', 'kuřata') - 0.1, 0.3) * (1 - prog(t, W('pet2', 'kuřata') + 0.25, 0.4));   // ťuk na „kuřata?“
+      cutout('#n-photo', t, 'np', 0, 0, 2, (ph9 || 0.001) * (1 + 0.04 * kick), (ph9 > 0 ? 1 : 0) * (1 - outP));
+      popIn('#n-poo', t, W('zav1h', 'válí') - 0.1, { r: -2, o: 1 - outP });
+      // pes a kočka v čistém pelíšku (místo čísla) · „ani den“ · „?“ u kuřete
+      const bd = pop(t, tPet - 0.05, 0.4);
+      set('#n-bed', { s: bd, o: (bd > 0 ? 1 : 0) * (1 - outP) });
+      cutout('#n-cat', t, 'nc', 0, 0, -3, pop(t, tPet + 0.1, 0.45) || 0.001, (pop(t, tPet + 0.1) > 0 ? 1 : 0) * (1 - outP));
+      cutout('#n-dog', t, 'nd', 0, 0, 3, pop(t, W('pet1', 'kočku') - 0.25, 0.45) || 0.001, (pop(t, W('pet1', 'kočku') - 0.25) > 0 ? 1 : 0) * (1 - outP));
+      popIn('#n-ani', t, W('pet1', 'ani') - 0.1, { r: 4, o: 1 - outP });
+      popIn('#n-q', t, W('pet2', 'kuřata') - 0.15, { r: 8, o: 1 - outP });
+      // regál: vaničky „KUŘECÍ“ ve většině řetězců
+      set('#n-sh1', { sx: prog(t, tShop - 0.1, 0.35, ease.outCubic), o: 1 - outN });
+      set('#n-sh2', { sx: prog(t, tShop, 0.35, ease.outCubic), o: 1 - outN });
+      for (let i = 0; i < 6; i++) {
+        const pk = pop(t, tShop + 0.15 + i * 0.09, 0.4);
+        cutout('#n-pk' + i, t, 'pk' + i, 0, 0, (i % 2 ? 2 : -2), pk || 0.001, (pk > 0 ? 1 : 0) * (1 - outN));
+        popIn('#n-pt' + i, t, tShop + 0.35 + i * 0.09, { r: i % 2 ? 6 : -5, o: 1 - outN });
+      }
+      node('#n-shop', pop(t, W('shop', 'většina') - 0.1, 0.35), { x: 0, y: 0, r: -2 }, 1 - outN);
       fadeUp('#n-eye', t, tSys - 0.1);
       const out = prog(t, t3 + 0.4, 0.5, ease.inOutCubic);
       ['#n-barn', '#n-tag', '#n-cart', '#n-l2', '#n-l1'].forEach((s, i) => node(s, pop(t, tSys + i * 0.18), boil(t, s, 1, .3), 1 - 0.6 * out));
@@ -562,7 +606,7 @@
       sticker('#o-st1', t, t0 + 0.45, -6); sticker('#o-st2', t, t0 + 0.6, 10); sticker('#o-st3', t, t0 + 0.75, -4);
       fadeUp('#o-name', t, t0 + 0.5);
       fadeUp('#o-web', t, t0 + 0.9);
-      fadeUp('#o-src', t, T('out2') - 0.1);   // dovětek „Zdroje v popisku.“ (samostatná věta, tišeji)
+      fadeUp('#o-src', t, W('out', 'Zdroje') - 0.1);   // jako u telat: „Kolektiv pro zvířata. Zdroje v popisku.“ jednou větou
     }
 
     jiggle(t);

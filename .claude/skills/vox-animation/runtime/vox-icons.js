@@ -4,7 +4,8 @@
  *
  *   el.innerHTML = VOXI.cow();                 // kráva z boku (hlavou doleva)
  *   el.innerHTML = VOXI.cow({ calf: true });   // tele
- *   el.innerHTML = VOXI.icon('germ');          // ikony: germ, cart, milk, cheese, yogurt, plant, scissors, tag, barn
+ *   el.innerHTML = VOXI.icon('germ');          // ikony: germ, cart, milk, cheese, yogurt, plant, scissors, tag, barn,
+ *                                              //        cat, dog (sedí zepředu, pes s obojkem), chickenpack (vanička KUŘECÍ)
  *   VOXI.palette({ ink: '#17323d', ... });     // jiná paleta (volat před kreslením)
  *
  * Kreslí se do viewBoxu; velikost určuje CSS šířka obalového elementu.
@@ -15,6 +16,7 @@
     ink: '#141414', paper: '#fbf8f2', pink: '#e8b4a6', shade: '#e6dfd1', horn: '#efe4c9',
     germ: '#c8442a', steel: '#cfd3d6', red: '#e4472b', blue: '#2f6db5', leaf: '#00c800', stem: '#2f8a2f',
     soil: '#f1e9d4', price: '#fff200', barn: '#c9533b', border: '#fbf8f2', cheese: '#f3c64e',
+    cat: '#e9a35c', dog: '#c99366', dogEar: '#8a5b3c', meat: '#f1bfa6',
   };
   let uid = 0;
 
@@ -137,6 +139,48 @@
       <path d="M38,104 L162,104 L154,166 L46,166 Z" fill="${P.blue}"/>
       <text x="100" y="146" text-anchor="middle" font-family="Inter Display, Inter, sans-serif" font-weight="900" font-size="26" fill="#fff">JOGURT</text>
       <rect x="20" y="24" width="160" height="24" rx="6" fill="${P.shade}" stroke="${P.ink}" stroke-width="6"/></svg>`,
+    cat: () => `<svg viewBox="0 0 160 212" width="100%" overflow="visible">
+      <path d="M108,198 C150,202 162,162 140,134" fill="none" stroke="${P.ink}" stroke-width="17" stroke-linecap="round"/>
+      <path d="M108,198 C150,202 162,162 140,134" fill="none" stroke="${P.cat}" stroke-width="7" stroke-linecap="round"/>
+      <path d="M48,202 C26,200 26,160 38,130 C46,108 60,98 80,98 C100,98 114,108 122,130 C134,160 134,200 112,202 Z" fill="${P.cat}" stroke="${P.ink}" stroke-width="6" stroke-linejoin="round"/>
+      <ellipse cx="80" cy="138" rx="17" ry="24" fill="${P.paper}"/>
+      <path d="M66,152 L66,198 M94,152 L94,198" stroke="${P.ink}" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="59" cy="202" rx="14" ry="8" fill="${P.cat}" stroke="${P.ink}" stroke-width="5"/><ellipse cx="101" cy="202" rx="14" ry="8" fill="${P.cat}" stroke="${P.ink}" stroke-width="5"/>
+      <path d="M42,60 L46,12 L78,40 Z M118,60 L114,12 L82,40 Z" fill="${P.cat}" stroke="${P.ink}" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M50,48 L52,26 L67,40 Z M110,48 L108,26 L93,40 Z" fill="${P.pink}"/>
+      <ellipse cx="80" cy="66" rx="43" ry="36" fill="${P.cat}" stroke="${P.ink}" stroke-width="6"/>
+      <path d="M80,32 L80,46 M69,34 L71,46 M91,34 L89,46" stroke="${P.ink}" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="80" cy="82" rx="17" ry="12" fill="${P.paper}"/>
+      <ellipse cx="63" cy="62" rx="5" ry="7" fill="${P.ink}"/><ellipse cx="97" cy="62" rx="5" ry="7" fill="${P.ink}"/>
+      <circle cx="64.5" cy="59.5" r="1.8" fill="#fff"/><circle cx="98.5" cy="59.5" r="1.8" fill="#fff"/>
+      <path d="M74,75 L86,75 L80,82 Z" fill="${P.pink}" stroke="${P.ink}" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M80,82 Q80,89 73,89 M80,82 Q80,89 87,89" fill="none" stroke="${P.ink}" stroke-width="3" stroke-linecap="round"/>
+      <path d="M62,80 L34,75 M62,86 L34,90 M98,80 L126,75 M98,86 L126,90" stroke="${P.ink}" stroke-width="2.5" stroke-linecap="round"/></svg>`,
+    dog: () => `<svg viewBox="0 0 180 224" width="100%" overflow="visible">
+      <path d="M126,204 C160,200 170,172 160,148" fill="none" stroke="${P.ink}" stroke-width="16" stroke-linecap="round"/>
+      <path d="M126,204 C160,200 170,172 160,148" fill="none" stroke="${P.dog}" stroke-width="6" stroke-linecap="round"/>
+      <path d="M50,214 C28,212 28,166 42,136 C52,114 70,104 90,104 C110,104 128,114 138,136 C152,166 152,212 130,214 Z" fill="${P.dog}" stroke="${P.ink}" stroke-width="6" stroke-linejoin="round"/>
+      <ellipse cx="90" cy="152" rx="21" ry="30" fill="${P.paper}"/>
+      <path d="M73,162 L73,210 M107,162 L107,210" stroke="${P.ink}" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="66" cy="214" rx="16" ry="8" fill="${P.dog}" stroke="${P.ink}" stroke-width="5"/><ellipse cx="114" cy="214" rx="16" ry="8" fill="${P.dog}" stroke="${P.ink}" stroke-width="5"/>
+      <path d="M56,110 Q90,128 124,110" fill="none" stroke="${P.ink}" stroke-width="15" stroke-linecap="round"/>
+      <path d="M56,110 Q90,128 124,110" fill="none" stroke="${P.red}" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="90" cy="128" r="9" fill="${P.price}" stroke="${P.ink}" stroke-width="3.5"/>
+      <path d="M50,60 C50,32 68,20 90,20 C112,20 130,32 130,60 C130,88 112,104 90,104 C68,104 50,88 50,60 Z" fill="${P.dog}" stroke="${P.ink}" stroke-width="6"/>
+      <path d="M58,30 C38,28 24,54 28,82 C30,98 48,98 54,84 C60,66 62,46 58,30 Z M122,30 C142,28 156,54 152,82 C150,98 132,98 126,84 C120,66 118,46 122,30 Z" fill="${P.dogEar}" stroke="${P.ink}" stroke-width="6" stroke-linejoin="round"/>
+      <ellipse cx="90" cy="82" rx="23" ry="17" fill="${P.paper}"/>
+      <ellipse cx="74" cy="56" rx="5.5" ry="6.5" fill="${P.ink}"/><ellipse cx="106" cy="56" rx="5.5" ry="6.5" fill="${P.ink}"/>
+      <circle cx="75.5" cy="53.5" r="2" fill="#fff"/><circle cx="107.5" cy="53.5" r="2" fill="#fff"/>
+      <path d="M84,91 Q90,104 96,91 Z" fill="${P.pink}" stroke="${P.ink}" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M90,78 L90,87 M90,87 Q83,93 77,87 M90,87 Q97,93 103,87" fill="none" stroke="${P.ink}" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="90" cy="74" rx="9.5" ry="6.5" fill="${P.ink}"/></svg>`,
+    chickenpack: (txt = 'KUŘECÍ') => `<svg viewBox="0 0 200 118" width="100%" overflow="visible">
+      <path d="M24,48 C28,16 66,8 100,16 C134,8 172,16 176,48 Z" fill="${P.meat}" stroke="${P.ink}" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M70,20 C78,30 80,40 78,48 M130,20 C122,30 120,40 122,48" fill="none" stroke="${P.ink}" stroke-width="3" stroke-linecap="round"/>
+      <path d="M36,32 L56,20 M146,26 L162,18" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+      <path d="M8,46 L192,46 L180,114 L20,114 Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="6" stroke-linejoin="round"/>
+      <rect x="40" y="60" width="120" height="42" fill="${P.price}" stroke="${P.ink}" stroke-width="4"/>
+      <text x="100" y="90" text-anchor="middle" font-family="Inter Display, Inter, sans-serif" font-weight="900" font-size="26" fill="${P.ink}">${txt}</text></svg>`,
     barn: () => `<svg viewBox="0 0 200 170" width="100%" overflow="visible">
       <path d="M10,70 L100,8 L190,70 L190,164 L10,164 Z" fill="${P.barn}" stroke="${P.ink}" stroke-width="7" stroke-linejoin="round"/>
       <path d="M70,164 L70,96 L130,96 L130,164" fill="${P.paper}" stroke="${P.ink}" stroke-width="6"/>

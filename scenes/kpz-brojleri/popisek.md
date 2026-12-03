@@ -1,4 +1,4 @@
-# Popisek k reelu (návrh, v7 – Instagram, 2:39)
+# Popisek k reelu (návrh, v8 – Instagram, 2:49)
 
 Válí se vaše jídlo ve svých vlastních výkalech? 🐔 Než kuře skončí na talíři, žije ve většině případů v hale s desítkami tisíc dalších. Celý jeho život trvá jen kolem 30 dní – a celou tu dobu žije na stejné podestýlce, která se nemění.
 
@@ -6,7 +6,7 @@ Možná znáte fotky z hal, které ukazují prodejci: roztomilá malá žlutá k
 
 Podestýlka se po celou dobu výkrmu nemění. Některé zdroje uvádějí, že se na ni přisype další, podle našich zkušeností se to ale v praxi nejspíše neděje. A i když ano, ta stará zůstává pod ní. Vyklidí se až po vyskladnění, když kuřata odvezou na jatka. V posledních dnech kuřata většinu dne leží – a válí se ve vlastních výkalech. Přitom se přirozeně koupou v suchém prachu, tak si čistí peří. Z trusu se navíc uvolňuje čpavek, který dráždí oči a dýchací cesty, a na kůži, která je dlouho ve vlhkém trusu, vznikají bolestivé popáleniny.
 
-Reklamní fotky s kuřátky na čisté podestýlce nelžou. Jen jsou z prvních dnů. V Česku ročně skončí na jatkách přes 110 milionů kuřat a většina z nich se předtím válí ve vlastních výkalech. Systém běží, protože kuřecí maso kupujeme. Vystoupit z něj můžeme: rostlinných alternativ je spousta. 🌱
+Reklamní fotky s kuřátky na čisté podestýlce nelžou. Jen jsou z prvních dnů. V Česku ročně skončí na jatkách přes 110 milionů kuřat a většina z nich se předtím válí ve vlastních výkalech. Svého psa nebo kočku bychom v tom nenechali ani den – proč by si to zasloužila kuřata? Maso z takových hal přitom prodává většina obchodních řetězců. Systém běží, protože kuřecí maso kupujeme. Vystoupit z něj můžeme: rostlinných alternativ je spousta. 🌱
 
 #veganstvi #zvirata #kurata #kolektivprozvirata
 
@@ -23,4 +23,5 @@ Reklamní fotky s kuřátky na čisté podestýlce nelžou. Jen jsou z prvních 
 • Ležení ~76 % času u zdravých kuřat (39–49 dní): Weeks et al. (2000), Applied Animal Behaviour Science 67:111
 • Haly pro 28–45 tisíc kuřat: Náš chov 2021; Seznam Zprávy 2024
 • Poražená kuřata 2025 (≈ 116 mil.): ČSÚ – Živočišná výroba, 1.–4. čtvrtletí 2025
+• Kuřecí maso v obchodech z konvenčních chovů (odhad MZe: 95 %): Seznam Zprávy – „Pravidla chovu kuřat se zpřísní v celé Evropě. Počkáme, říká ministerstvo“
 • Investigace z českých hal: OBRAZ – Obránci zvířat (2024), reportáž Seznam Zprávy „Zmrzačena v mezích zákona“; Zvířata nejíme – Kuřata / Výkrm

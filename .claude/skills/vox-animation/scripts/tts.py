@@ -48,6 +48,8 @@ ElevenLabs („engine“: „elevenlabs“ ve vo.json, nebo --engine):
     nejvýš „breath_pause“ s (výchozí 0,15), na konci segmentu jen pauza „pause“/„gap“; nechat je:
     „debreath“: false ve vo.json nebo --keep-breaths. Funguje i nad cache – nic se znovu neplatí.
   - „tempo“: 1.015 ve vo.json = celý hlas o 1,5 % rychleji (ffmpeg atempo, výška beze změny, časy titulků se přepočtou)
+    „tempo“ i v jednom segmentu = jen tahle věta jinou rychlostí (např. 0.88 = pomalejší řečnická otázka,
+    nebo převzatá nahrávka z jiného videa v jejím původním tempu).
     – na doladění délky bez nového namlouvání; do ~3 % neslyšitelné
   - zvuk před prvním / za posledním slovem segmentu se ztlumí (clean_edges – lupnutí na konci
     nahrávek; „clean_edges“: false); pod celý hlas jde tichý šum prostoru „room_tone“ (dBFS RMS,
@@ -455,14 +457,15 @@ def main():
             subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', p,
                             '-filter:a', f"volume={float(seg['gain'])}dB", st], check=True)
             os.replace(st, p)
-        if tempo != 1.0:
+        seg_tempo = float(seg.get('tempo', tempo))   # „tempo“ v segmentu = jen tahle věta jinak (např. pomalejší otázka)
+        if seg_tempo != 1.0:
             # celý hlas o pár procent rychleji, výška beze změny (ffmpeg atempo); časy znaků se přepočtou
             st = p[:-4] + '-t.wav'
             subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', p,
-                            '-filter:a', f'atempo={tempo}', st], check=True)
+                            '-filter:a', f'atempo={seg_tempo}', st], check=True)
             os.replace(st, p)
             if al:
-                al = dict(al, **{k: [x / tempo for x in al[k]] for k in
+                al = dict(al, **{k: [x / seg_tempo for x in al[k]] for k in
                                  ('character_start_times_seconds', 'character_end_times_seconds') if k in al})
         with wave.open(p) as wf:
             sr = wf.getframerate()

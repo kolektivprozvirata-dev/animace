@@ -149,3 +149,10 @@ a EFSA, fotky jsou „Ilustrační záběr“ bez loga a názvu farmy → riziko
 | „Celý jeho život trvá jen kolem 30 dní“ | ✅ | ČZU (Chodová, Náš chov 2024): Ross a Cobb v ČR 30–35 dní; na obrazovce „ČR: 30–35 dní“. Pozor: JČU 2017 uvádí 35–42 dní, Habart 2024 „jateční váha za 35 dní“. |
 | „V Česku jich ročně v těchto podmínkách žije 110 milionů. Je to zároveň stejný počet kuřat, které skončí na jatkách.“ | ❌ → upraveno | 116 mil. (ČSÚ 2025) je počet **poražených** kuřat. Živých je víc (část uhyne v hale – v testech 2–5 %), a „v těchto podmínkách“ u všech doložené nemáme. Ve v2: „V Česku jich ročně skončí na jatkách přes 110 milionů.“ |
 | „cítit puch z výkalů“ | ✅ | čpavek z trusu – VFU (Kosťuková, Náš chov 2023), VÚŽV 2024. |
+
+## v8 – nová tvrzení z feedbacku KPZ (2026-12-03)
+
+| tvrzení | stav | poznámka |
+|---|---|---|
+| „Maso z takových hal přitom prodává většina obchodních řetězců.“ | ✅ (odhad) | Seznam Zprávy – „Pravidla chovu kuřat se zpřísní v celé Evropě. Počkáme, říká ministerstvo“ (seznamzpravy.cz, článek 249557): „Ministerstvo zemědělství každopádně odhaduje, že 95 procent veškerého kuřecího masa v tuzemských obchodech pochází právě z konvenčních chovů, kde rychle rostoucí kuřata žijí maximálně pětatřicet dní.“ V konvenčních halách se podestýlka po celý výkrm nemění (VÚŽV, viz 1). Článek je z prostředí jen ve výňatku z vyhledávání (web neotevřeme) – datum ověřit při publikaci. Žádný řetězec ve videu nejmenujeme. Kdyby to někdo napadl: „Podle odhadu ministerstva je z konvenčních chovů 95 % kuřecího v obchodech.“ |
+| „Svého psa nebo kočku bychom v tom nenechali ani den. Proč by si to zasloužila kuřata?“ | — postoj | Hodnotové srovnání, ne faktické tvrzení. Nic netvrdí o tom, jak dlouho kuřata leží ve výkalech (to říká část 1 a 5). |

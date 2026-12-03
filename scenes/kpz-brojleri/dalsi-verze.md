@@ -36,7 +36,14 @@ Přepis sedí na 401 slovech.
 
 Úvodní otázka: KPZ vybrali z ukázek dvojku (`eleven_multilingual_v2`, bez kontextu, seed 4). Jinak jako v6. Přepis sedí na 402 slovech.
 
-## Do v8 (sbírá se – nevyrábět, dokud KPZ neřekne)
+## v8 (2026-12-03) – render `out/kpz-brojleri-reel-v8.mp4`, hlas `vo-v8.json` → `assets-v8/` (2:48,9), scénář `scenar-v8.md`
+
+Konec jako u telat: „Kolektiv pro zvířata. Zdroje v popisku.“ jednou větou – stejná nahrávka z cache telat (kpz-telata v62,
+tempo 1,0087 jen pro tuto větu). Nové věty po „…válí ve vlastních výkalech“: pes a kočka („ani den“), otázka „Proč by si to
+zasloužila kuřata?“ (v renderu ukázka 3 = seed 2) a „Maso z takových hal přitom prodává většina obchodních řetězců.“ (odhad
+MZe 95 %). Grafika: pes a kočka v pelíšku, „?“, regál s vaničkami. Přepis sedí na 427 slovech.
+
+## Do v9 (sbírá se – nevyrábět, dokud KPZ neřekne)
 
 | # | datum | úprava | stav |
 |---|---|---|---|
@@ -45,3 +52,4 @@ Přepis sedí na 401 slovech.
 | 3 | 2026-10-29 | (z v2) KPZ vypustili „Kuře není jídlo. Je to někdo.“ – vrátit? | k rozhodnutí |
 | 4 | 2026-11-13 | (z v3) Bezpečnější varianta přisypávání: „…nejspíše neděje. A i když ano, ta stará zůstává pod ní.“ – na námitku „přistýláme“ (viz `overeni-tvrzeni.md`). | hotovo ve v5 |
 | 5 | 2026-11-13 | (z v6) Úvodní otázka zní „chcíple“, hlavně konec – vybrat z ukázek 1–4 (bez kontextu seed 3 / 4 / 1; nápověda „zeptal se vážně a důrazně“ seed 4), pak render v7. | hotovo ve v7 – vybrána 2 (seed 4) |
+| 6 | 2026-12-03 | (z v8) Otázka „Proč by si to zasloužila kuřata?“ – ukázky 1–4 s větou před i po (1 = bez seedu, 2 = seed 1, 3 = seed 2, 4 = seed 3); v renderu 3. Když KPZ vyberou jinou, jen přepnout seed u `pet2` a přerenderovat. | čeká na výběr KPZ |
