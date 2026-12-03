@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.30.7**
+**Verze skillu: 0.30.8**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -186,3 +186,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-12-02 | 0.30.5 | kpz-telata zdroje | „Já to nechápu – to dlouhé na FB je taky do komentáře? Na FB se to do popisku vejde, ne?“ | U textů pro sítě vždy napsat u každého bloku, KAM přesně patří (IG popisek / IG první komentář / FB popisek). FB: popisek + dlouhé zdroje s odkazy celé do příspěvku. |
 | 2026-12-02 | 0.30.6 | kpz-telata zdroje | „Dávám to ještě na YouTube do Shorts – jaký název? Zdroje do popisku stejné jako na FB, nebo jiné podmínky?“ | YouTube Shorts: název ≤ 100 znaků (vidět ~40), popis ≤ 5 000, odkazy v popisu Shorts neproklikávací → popis = popisek + podrobné zdroje bez odkazů. Shorts až 3 min, reel 2:59 projde. |
 | 2026-12-03 | 0.30.7 | kpz-telata plátno v62 | „Už jsem to uzavřel a uploadnul. Teď udělej znovu verzi 16:9.“ | Plátno = převod finálního svislého hlasu (tempo 0,95, pauzy ×1,7 min. 0,35, bez „Zdroje v popisku“) + `make-wide.py`. Segmentové tempo (řečnická otázka) přepočítat, aby zůstal stejný poměr proti zbytku. |
+| 2026-12-03 | 0.30.8 | kpz-telata komentáře | „Máme první komenty. Odpovídej jménem organizace, slušně a věcně. Vždycky mi napiš, která odpověď je ke komu. Jsi nad věcí, slušný a věcný.“ | Odpovědi do `odpovedi-komentare.md`, nadpis = jméno + citace komentáře; zásady v `brand/kpz/README.md`. |
