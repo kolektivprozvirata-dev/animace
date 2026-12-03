@@ -11,13 +11,13 @@ Psát lidsky, ne strojově: kratší věty, málo pomlček a závorek, žádné 
 
 Dobrý den, díky za slušný komentář. Ve videu nikoho neobviňujeme, že by se o krávy nestaral. Jde nám o jednu konkrétní věc, o to, že se tele bere matce. A to si nevymýšlíme. Výzkumný ústav živočišné výroby se ptal 136 českých farem a na 87,5 % z nich se tele odebírá nejpozději do 12 hodin po porodu. Na 96,7 % farem pak telata žijí v samostatných boxech. Kravíny navíc dobře známe, spoustu z nich uvidíte i v našem dokumentárním seriálu Síla soucitu, který moc doporučujeme. Celý je na https://komplet.silasoucitu.cz. A vycházíme i z toho, co nám vyprávěli lidé, kteří v chovech dřív pracovali.
 
-K polím bychom se rádi zastavili víc, protože tohle slýcháme často, a ono je to spíš naopak. Živočišná výroba je na půdu strašně náročná. Když se sečtou pastviny a pole, na kterých roste krmivo, zabírá kolem 80 % zemědělské půdy na světě. Lidem z toho ale přijde jen asi 18 % kalorií a 37 % bílkovin. Spočítala to velká studie v časopise Science z roku 2018, která porovnávala data z desítek tisíc farem.
+K polím bychom se rádi zastavili víc, protože tohle slýcháme často, a ono je to spíš naopak. Živočišná výroba je na půdu strašně náročná. Když se sečtou pastviny a pole, na kterých roste krmivo, zabírá kolem 80 % zemědělské půdy na světě. Maso, mléko a vejce ale lidem dávají jen asi 17 % kalorií a 38 % bílkovin. Ta čísla shrnuje třeba Our World in Data z Oxfordské univerzity.
 
-Proč je to tak nevýhodné? Kráva většinu toho, co sní, spotřebuje sama na život, na pohyb, na zahřátí, na trávení. Do mléka se dostane zhruba čtvrtina kalorií z krmiva, u hovězího masa ani ne dvě procenta. Je to jako uvařit hrnec polévky a tři čtvrtiny vylít, než si sednete ke stolu. Proto taky asi třetina všeho, co se na světě vypěstuje, neskončí na talíři, ale ve žlabu.
+Proč je to tak nevýhodné? Kráva většinu toho, co sní, spotřebuje sama na život, na pohyb, na zahřátí, na trávení. U hovězího masa se do výsledku dostanou asi 2 % energie z krmiva, u mléka je to víc, ale pořád jen menší část. Je to jako uvařit velký hrnec polévky a většinu vylít, než si sednete ke stolu. Proto taky z obilí, které se na světě sklidí, lidé snědí jen necelou polovinu. Přes 40 % se zkrmí zvířatům.
 
 A s tím souvisí i monokultury. Obří lány kukuřice a sóji, které vyčerpávají půdu a při dešti ji nechávají odplavit, se z velké části pěstují právě pro zvířata. Zhruba tři čtvrtiny sóji na světě se zkrmí. U nás je typický příklad kukuřice na siláž, kterou žerou hlavně krávy.
 
-Kdyby lidé jedli rostliny rovnou, podle stejné studie by stačilo o víc než 75 % méně zemědělské půdy a najedli by se všichni. Uvolnila by se plocha velká jako USA, Čína, Evropská unie a Austrálie dohromady a mohla by se vrátit přírodě. A plevel by na polích nerostl. Úrodnost půdy se dá držet luštěninami, které do ní samy dodávají dusík, zeleným hnojením, kompostem a střídáním plodin. V Evropě už dnes fungují farmy, které hospodaří úplně bez zvířat. Veganský svět by se tedy uživil, a dokonce na menší ploše.
+Kdyby lidé jedli rostliny rovnou, podle velké studie v časopise Science by stačilo zhruba o 75 % méně zemědělské půdy a najedli by se všichni. Uvolnila by se plocha velká jako Severní Amerika a Brazílie dohromady a mohla by se vrátit přírodě. A plevel by na polích nerostl. Úrodnost půdy se dá držet luštěninami, které do ní samy dodávají dusík, zeleným hnojením, kompostem a střídáním plodin. V Evropě už dnes fungují farmy, které hospodaří úplně bez zvířat. Veganský svět by se tedy uživil, a dokonce na menší ploše.
 
 Nikomu nic nevnucujeme. Ukazujeme, jak to chodí, a co si s tím kdo vezme, je na něm. Hezký den!
 
@@ -33,10 +33,10 @@ Dobrý den, v jednom máte pravdu. Nejde nám jen o to, aby se zvířatům v cho
 
 Dobrý den, lidi, kteří v chovech pracují, video nekritizuje. Mluví o systému. A kravíny neznáme z obrázků ani z reklam. Spoustu z nich ukazujeme v našem dokumentárním seriálu Síla soucitu, který vřele doporučujeme, celý je na https://komplet.silasoucitu.cz. Vycházíme i ze svědectví lidí, kteří v chovech dřív pracovali. A čísla ve videu jsou hlavně od samotných chovatelů a výzkumníků, třeba z Výzkumného ústavu živočišné výroby nebo z časopisu Náš chov. Jestli je ve videu konkrétní chyba, napište nám, co přesně. Rádi se na to podíváme.
 
-## Zdroje k odpovědi o polích (mimo zdroje videa)
+## Zdroje k odpovědi o polích (mimo zdroje videa, ověřeno 2026-12-03)
 
-- Poore & Nemecek 2018, Science 360:987 – živočišné produkty ~83 % zemědělské půdy, 18 % kalorií, 37 % bílkovin; bez nich o >75 % méně půdy (plocha USA + Čína + EU + Austrálie).
-- Cassidy et al. 2013, Environmental Research Letters – 36 % kalorií z plodin jde na krmivo.
-- Our World in Data (Alexander et al. 2016) – energetická účinnost: mléko ~24 %, hovězí ~1,9 %.
-- Our World in Data, Soy – ~77 % sóji se zkrmí.
+- Our World in Data, Land use diets (https://ourworldindata.org/land-use-diets): „around 80% of all agricultural land is used for meat and dairy production“; bez živočišných produktů z 4,1 na 1 mld. ha, „A reduction of 75%… the size of North America and Brazil combined“ (Poore & Nemecek 2018, Science); „beef has an energy efficiency of about 2%“; obilí: 48 % lidé, 41 % krmivo, 11 % biopaliva.
+- Our World in Data, Global land for agriculture (https://ourworldindata.org/global-land-for-agriculture): maso, mléko a chované ryby 17 % kalorií a 38 % bílkovin (starší verze 77 % půdy / 18 % / 37 %).
+- Our World in Data, Soy (https://ourworldindata.org/soy): 77 % sóji se zkrmí, ~6 % jedí lidé přímo.
 - Bezdobytčí hospodaření: biocyklický veganský standard (Biozyklisch-Vegan, EU).
+- Neověřeno, proto v odpovědi není: účinnost mléka ~24 % (Alexander 2016), Cassidy 2013 (36 % kalorií na krmivo).
