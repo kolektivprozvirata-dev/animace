@@ -205,5 +205,18 @@ Nový projekt = kopie do `scenes/<projekt>/`, vlastní `vo-v1.json` (stejné nas
   skutečné fotky z farem označit „Ilustrační záběr“. Ilustrační obrázky zvířat smí být z Midjourney (aby se nebraly cizí fotky) –
   **neoznačovat** je (rozhodnutí KPZ 2026-10-27); viditelná slabina: prázdné ušní známky.
 - Texty se zdroji pro sítě: úvodní hláška bez chlubení („Ověřili jsme každé slovo“, „Žádné dojmy“ ne) – věcně říct, odkud zdroje jsou (české chovatelské svazy, časopisy pro chovatele, VÚŽV).
-- Odpovědi v komentářích jménem KPZ [2026-12-03]: vykat, „Dobrý den“ bez oslovení jménem, slušně, věcně a nad věcí, na vulgarity nereagovat; kritizujeme systém, ne lidi; jedno dvě fakta s (českým) zdrojem + „zdroje v popisku“; pozvat ke konkrétní opravě. Kde se hodí: kravíny známe, řada z nich je v našem dokumentárním seriálu **Síla soucitu** (https://komplet.silasoucitu.cz, doporučujeme), vycházíme i ze svědectví bývalých pracovníků. Psát lidsky, ne „jako AI“: kratší věty, málo pomlček a závorek, bez výčtů. Vzor `scenes/kpz-telata/odpovedi-komentare.md`.
+- Odpovědi v komentářích: viz sekce „Odpovědi v komentářích [KPZ]“ níže.
 - Komunikace: tykáme si; vysvětlovat krátce, v číslovaných bodech, jen na tématu; ke změnám textu nabídnout 2–3 varianty s doporučením.
+
+## Odpovědi v komentářích [KPZ, 2026-12-03 – platí pro všechny další komentáře]
+
+KPZ pošle screenshot komentářů → napsat odpověď ke každému a **vždy uvést, která odpověď je ke komu** (jméno + krátká citace komentáře).
+
+- Jménem organizace, **slušně, věcně a nad věcí**. Vykat, začít „Dobrý den“, bez oslovení jménem (FB jméno označí sám).
+- Na vulgarity a urážky nereagovat. Kritizujeme systém, ne lidi, kteří v chovech pracují.
+- Fakta s (pokud možno českým) zdrojem, zdroj zmínit ve větě; odkázat na zdroje v popisku. Čísla mimo zdroje videa zapsat do souboru s odpověďmi a upozornit na ně KPZ.
+- **Obecně, kde se hodí:** kravíny známe, řada z nich je v našem dokumentárním seriálu **Síla soucitu**, který doporučujeme – celý na https://komplet.silasoucitu.cz; vycházíme i ze **svědectví bývalých pracovníků**.
+- Pozvat ke konkrétní opravě („Pokud je ve videu konkrétní chyba, napište nám, co přesně.“). Nikomu nic nevnucujeme, rozhodnutí je na každém.
+- **Psát lidsky, ne strojově – nesmí to působit jako z AI:** kratší věty, hovorový tón, málo pomlček a závorek, žádné výčty, přirovnání místo hromady čísel.
+- Argumenty „bez živočišné výroby jen plevel / nejde to bez zvířat“: polopaticky – kolik půdy zabírá živočišná výroba (~80 % půdy, 18 % kalorií – Poore & Nemecek 2018), plýtvání (kráva většinu krmiva spotřebuje na vlastní život), monokultury pro krmivo (sója, kukuřice na siláž), veganský svět by se uživil na menší ploše (luštěniny, zelené hnojení, kompost, bezdobytčí farmy).
+- Ukládat do `scenes/<projekt>/odpovedi-komentare.md` a commitnout.
