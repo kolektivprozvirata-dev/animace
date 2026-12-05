@@ -49,6 +49,20 @@ A k hale: souhlasíme, že pro tele by nebezpečná byla, a tak jsme to ve videu
 
 Děkujeme i za nabídku, rádi se někdy na něco zeptáme. Hezký den 🌱
 
+**v2 (po dotazu KPZ „proč můžou být ve školkách, když si předávají nemoci?“), 1900 znaků:**
+
+Dobrý den, moc děkujeme za klidné a věcné vysvětlení, takových komentářů si vážíme. A těší nás, že i vy si myslíte, že by to šlo jinak a lépe.
+
+S boxy máte pravdu v tom, že kontakt mezi telaty riziko nákazy zvyšuje. Hodně ale záleží na podmínkách. Výzkumný ústav živočišné výroby ve své metodice ke skupinovému odchovu píše, že u telat v párech a malých skupinách studie zhoršení zdraví neukazují. Riziko roste hlavně s velkými skupinami, malým prostorem a velkým věkovým rozdílem, kdy starší telata nakazí mladší. Proto to jinde jde, třeba ve školkách u tzv. masných krav, kde se telata rodí v podobnou dobu, mají víc místa a sají od mámy.
+
+K pupku jsme si to dohledali, protože nejsme veterináři. Pupek je v prvních dnech opravdu otevřená cesta pro bakterie, hodně ale záleží na prostředí. Velká německá studie (3 445 telat z 567 farem, Meier a kol. 2024) zjistila, že telata se suchým ležením měla asi o čtvrtinu nižší riziko zánětu pupku než telata na vlhké podestýlce. A zajímavé je, že telata z farem, kde zůstávala s mámou déle než 12 hodin, na tom byla spíš líp než ta oddělená hned po porodu. Autoři píšou, že jde jen o náznak a že by se to mělo dělat jen tam, kde je porodna opravdu čistá. Vysvětlují to tím, že tele častěji vstává k sání, líp přijme protilátky z mleziva a pupek mu může líp zasychat.
+
+A k hale: souhlasíme, že pro tele by nebezpečná byla, a tak jsme to ve videu i mysleli. Za současného systému by tele s mámou muselo do haly, protože dnešní kravíny na nic jiného postavené nejsou. Přesně jak píšete, chtělo by to novou halu nebo školku a na to nemá každý chov. Školky známe ze zimovišť tzv. masných krav a z chovů, které ve videu zmiňujeme, ale o běžném kravínu, který by na to byl přizpůsobený, nevíme. Proto ve videu říkáme, že problém je v tom, jak je dnešní systém postavený, ne v teleti ani v mámě.
+
+Děkujeme i za nabídku, rádi se někdy na něco zeptáme. Hezký den 🌱
+
+Zdroj ke skupinám: metodika VÚŽV 2023 (Malá a kol.), viz `overeni-tvrzeni.md` sekce O.
+
 Zdroj k pupku (ověřeno 2026-12-05): Meier K. K. a kol. 2024, Risk factors for omphalitis in neonatal dairy calves, Frontiers in Veterinary Science 11, doi 10.3389/fvets.2024.1480851 – průřezová studie, 3 445 telat, 567 farem, Německo. Suché ležení IRR 0,77 (0,66–0,90; p = 0,001). Oddělení po > 12 h vs. hned IRR 0,75 (0,58–0,99; p = 0,04, globálně nevýznamné – autoři: „tended“); doporučují odložené oddělení jen při hygienické porodně; vysvětlení: pravidelné sání (protilátky), častější vstávání → zasychání pupku. Dezinfekce pupku bez průkazného vlivu. Prevalence 30,9 %. Hojení pupku obvykle 7–10 dní (Penn State Extension).
 
 ## Zdroje k odpovědi o polích (mimo zdroje videa, ověřeno 2026-12-03)

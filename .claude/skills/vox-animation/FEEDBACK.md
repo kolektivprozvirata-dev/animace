@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.30.10**
+**Verze skillu: 0.30.11**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -189,3 +189,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-12-03 | 0.30.8 | kpz-telata komentáře | „Máme první komenty. Odpovídej jménem organizace, slušně a věcně. Vždycky mi napiš, která odpověď je ke komu. Jsi nad věcí, slušný a věcný.“ | Odpovědi do `odpovedi-komentare.md`, nadpis = jméno + citace komentáře; zásady v `brand/kpz/README.md`. |
 | 2026-12-03 | 0.30.9 | kpz-telata komentáře | „Dopiš obecně, že kravíny známe, hodně z nich je v našem seriálu Síla soucitu… a vycházíme i ze svědectví bývalých pracovníků. U Ondřeje víc k polím, polopaticky… monokultury… veganský svět by pole zvládl. Nepiš to tak strojově, ať to nepůsobí jako AI.“ | Texty pro lidi (komentáře, popisky) psát hovorově: kratší věty, méně pomlček/závorek/citací v závorce, přirovnání místo čísel tam, kde to jde; zdroj zmínit ve větě. Čísla mimo zdroje videa zapsat do souboru s odpověďmi. |
 | 2026-12-05 | 0.30.10 | kpz-telata komentáře | „Píše nám slušně, tak odepiš slušně a s pokorou. Je to na IG, hlídej počet znaků. U kravínů jsem myslel: za současného systému by tele opravdu muselo do haly… O pupečních šňůrách nevím nic, zjisti to a zahrň.“ | Neznámé téma z komentáře dohledat v primární studii (ne jen v souhrnu vyhledávače – souhrny si odporovaly) a v odpovědi říct, že jsme dohledávali; uvést i nejistotu („jen náznak“). Postoj k hale/školkám zapsán do `brand/kpz/README.md`. |
+| 2026-12-05 | 0.30.11 | kpz-telata komentáře | „Píšeme, že telata mezi sebou chytají nemoci. Proč tedy můžou být ve společných školkách?“ + „Když je jedno tele vedle druhého, to přece nechytne nemoc?“ | Neuznávat v odpovědi tvrzení protistrany bez výhrady („s boxy máte pravdu“) – nejdřív ověřit, za jakých podmínek platí. Česká odpověď: metodika VÚŽV 2023 o skupinovém odchovu (overeni-tvrzeni O). |

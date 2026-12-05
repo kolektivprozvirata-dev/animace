@@ -295,3 +295,21 @@ a „hned“ v doslovném smyslu jen na malé části farem. Doporučení (VÚŽ
 https://vuzv.cz/wp-content/uploads/2020/07/Rocenka-chovu-skotu-v-Ceske-republice-za-rok-2019.pdf
 → „velkochovy, ze kterých pochází drtivá většina mléka na trhu“ obstojí (krávy ≈ mléko; přes 96 % krav v podnicích nad 100 krav).
 → „Stovky krav, jedna podlaha“: průměrná stáj 272 krav (2019) – silnější doklad než velikost stáda (část J).
+
+## O · Proč můžou být telata ve skupinách / školkách, když si předávají nemoci? (dotaz KPZ 2026-12-05)
+
+✔ G. Malá a kol. 2023, *Management odchovu skupinově ustájených telat*, certifikovaná metodika VÚŽV (plný text):
+- s. 5: „vzájemný kontakt mezi telaty zvyšuje riziko šíření infekčních onemocnění“; častější vzájemné sání; potřeba sát ~10 min „se kryje s průměrnou délkou trvání periody sání mléka pod krávou“.
+- s. 5: očekává se „brzký zákaz individuální[ho] ustájení“ (EFSA, End the Cage Age).
+- s. 9: v Evropě ~60 % telat individuálně prvních 8 týdnů; v ČR „více než tři čtvrtiny“ ve venkovních individuálních boxech. Individuální ustájení: „Nižší výskyt onemocnění dýchacího a zažívacího aparátu“, „Jednodušší management“, „Větší tolerance k chybám managementu“.
+- s. 8: turnusový provoz = nižší infekční tlak; kontinuální provoz: „Jednotlivá zvířata mají imunitní systém na různém stupni vývoje. Jedno nemocné zvíře může nakazit všechny ostatní.“
+- s. 7: „Chovatelé, kteří nemají rutinně zvládnutý kolostrální management u většiny telat, by se do skupinového nebo párového ustájení neměli vůbec pouštět.“
+- s. 14: víc telat na malé ploše = víc nemocí (hlavně respiračních).
+- s. 25: „současné práce se shodují na tom, že při časném odchovu telat v malých skupinách nebo párech nedochází ke zhoršení zdravotního stavu telat“; riziko v prvních 3 týdnech u skupin 6–18 telat, u 2–3 telat ne.
+- s. 28–29: věkový rozdíl ≤ 10 dní; „Starší telata mohou být zdrojem patogenů pro telata mladší.“
+✔ EFSA 2023: malé skupiny (2–7) od prvního týdne, individuálním kotcům se vyhnout (pro mléčné i telecí chovy).
+✔ Sandhills calving system (Univ. of Nebraska): u masného skotu se průjmy telat řeší oddělením telat podle věku a přesunem březích krav na čistou pastvu – ne odebráním od matky.
+✔ Směrnice 2008/119/ES, vyhl. 208/2004 Sb. (464/2009 Sb.): individuální kotce (kromě izolace nemocných) nesmějí mít celistvé stěny – otvory pro „přímý vizuální a hmatový kontakt“ s ostatními telaty; neplatí pro telata s matkami kvůli kojení a stáje < 6 telat; nad 8 týdnů individuální kotec zakázán.
+✔ Extension (UGA, Hoard's): boudy aspoň na šířku boudy od sebe, aby nebyl kontakt „nose-to-nose“.
+→ Odpověď: kontakt nemoci přenáší všude, riziko ale určují podmínky (velikost skupiny, prostor, věkové rozdíly, nepřetržitý provoz, mlezivo). Masné chovy: tele u matky (mlezivo, sání), sezónní telení = podobný věk, víc místa. Individuální box riziko snižuje, ne nuluje (sousední boxy, vzduch, lidé a nádoby) – a je to hlavně řešení pro velký nepřetržitý provoz s jednodušší obsluhou.
+
