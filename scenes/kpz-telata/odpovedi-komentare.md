@@ -33,6 +33,24 @@ Dobrý den, v jednom máte pravdu. Nejde nám jen o to, aby se zvířatům v cho
 
 Dobrý den, lidi, kteří v chovech pracují, video nekritizuje. Mluví o systému. A kravíny neznáme z obrázků ani z reklam. Spoustu z nich ukazujeme v našem dokumentárním seriálu Síla soucitu, který vřele doporučujeme, celý je na https://komplet.silasoucitu.cz. Vycházíme i ze svědectví lidí, kteří v chovech dřív pracovali. A čísla ve videu jsou hlavně od samotných chovatelů a výzkumníků, třeba z Výzkumného ústavu živočišné výroby nebo z časopisu Náš chov. Jestli je ve videu konkrétní chyba, napište nám, co přesně. Rádi se na to podíváme.
 
+## Instagram, 2026-12-05
+
+### luciprdik_ – „vyučený farmář… hygiena není problém prostor, ale mezi telaty; boxy proti šíření nemocí; nejčastěji čerstvě narozená telata, pupeční šňůra; do haly ne, tele s krávou by šlo do školky = nová hala, dotace“
+
+Pokyn KPZ: píše slušně → odpovědět slušně a s pokorou; IG (≤ 2 200 znaků, tato má 1512).
+
+Dobrý den, moc děkujeme za klidné a věcné vysvětlení, takových komentářů si vážíme. A těší nás, že i vy si myslíte, že by to šlo jinak a lépe.
+
+S boxy máte pravdu, jsou hlavně proto, aby se nemoci nešířily mezi telaty. To je důležitý bod a díky za něj.
+
+K pupku jsme si to dohledali, protože nejsme veterináři. Pupek je v prvních dnech opravdu otevřená cesta pro bakterie, hodně ale záleží na prostředí. Velká německá studie (3 445 telat z 567 farem, Meier a kol. 2024) zjistila, že telata se suchým ležením měla asi o čtvrtinu nižší riziko zánětu pupku než telata na vlhké podestýlce. A zajímavé je, že telata z farem, kde zůstávala s mámou déle než 12 hodin, na tom byla spíš líp než ta oddělená hned po porodu. Autoři píšou, že jde jen o náznak a že by se to mělo dělat jen tam, kde je porodna opravdu čistá. Vysvětlují to tím, že tele častěji vstává k sání, líp přijme protilátky z mleziva a pupek mu může líp zasychat.
+
+A k hale: souhlasíme, že pro tele by nebezpečná byla, a tak jsme to ve videu i mysleli. Za současného systému by tele s mámou muselo do haly, protože dnešní kravíny na nic jiného postavené nejsou. Přesně jak píšete, chtělo by to novou halu nebo školku a na to nemá každý chov. Školky známe ze zimovišť tzv. masných krav a z chovů, které ve videu zmiňujeme, ale o běžném kravínu, který by na to byl přizpůsobený, nevíme. Proto ve videu říkáme, že problém je v tom, jak je dnešní systém postavený, ne v teleti ani v mámě.
+
+Děkujeme i za nabídku, rádi se někdy na něco zeptáme. Hezký den 🌱
+
+Zdroj k pupku (ověřeno 2026-12-05): Meier K. K. a kol. 2024, Risk factors for omphalitis in neonatal dairy calves, Frontiers in Veterinary Science 11, doi 10.3389/fvets.2024.1480851 – průřezová studie, 3 445 telat, 567 farem, Německo. Suché ležení IRR 0,77 (0,66–0,90; p = 0,001). Oddělení po > 12 h vs. hned IRR 0,75 (0,58–0,99; p = 0,04, globálně nevýznamné – autoři: „tended“); doporučují odložené oddělení jen při hygienické porodně; vysvětlení: pravidelné sání (protilátky), častější vstávání → zasychání pupku. Dezinfekce pupku bez průkazného vlivu. Prevalence 30,9 %. Hojení pupku obvykle 7–10 dní (Penn State Extension).
+
 ## Zdroje k odpovědi o polích (mimo zdroje videa, ověřeno 2026-12-03)
 
 - Our World in Data, Land use diets (https://ourworldindata.org/land-use-diets): „around 80% of all agricultural land is used for meat and dairy production“; bez živočišných produktů z 4,1 na 1 mld. ha, „A reduction of 75%… the size of North America and Brazil combined“ (Poore & Nemecek 2018, Science); „beef has an energy efficiency of about 2%“; obilí: 48 % lidé, 41 % krmivo, 11 % biopaliva.

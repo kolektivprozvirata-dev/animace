@@ -119,6 +119,7 @@ používat jen s vysvětlením.
 
 ## Specifické postoje KPZ (z feedbacku)
 
+- **Hala a „školky“ [KPZ, 2026-12-05]:** „S mámou by tele muselo do velkokapacitní haly“ = za současného systému, protože dnešní kravíny na nic jiného postavené nejsou. Školky známe ze zimovišť tzv. masného skotu a z chovů s kontaktem matky a telete, ne z běžných kravínů (chtělo by to novou halu/dotace). Problém je v tom, jak je systém postavený.
 - **Kravíny [KPZ, 2026-12-01]:** nepsat „přeplněná hala“ ani „plná výkalů“ – haly bývají velké a výkaly se většinou uklízejí; problém jsou zbytky a bakterie na společné podlaze a to, že krávy nemají kam jinam → „Stovky krav, jedna podlaha“.
 
 - **Refrén „Odnese to (zase) tele a jeho máma.“ [KPZ, 2026-11-09]:** nechat i když se opakuje – bez něj „to tam chybí“ (pokus v37 zamítnut, i přes pomalejší hlas). Opakování pointy je záměr, ne chyba.
@@ -219,4 +220,6 @@ KPZ pošle screenshot komentářů → napsat odpověď ke každému a **vždy u
 - Pozvat ke konkrétní opravě („Pokud je ve videu konkrétní chyba, napište nám, co přesně.“). Nikomu nic nevnucujeme, rozhodnutí je na každém.
 - **Psát lidsky, ne strojově – nesmí to působit jako z AI:** kratší věty, hovorový tón, málo pomlček a závorek, žádné výčty, přirovnání místo hromady čísel.
 - Argumenty „bez živočišné výroby jen plevel / nejde to bez zvířat“: polopaticky – kolik půdy zabírá živočišná výroba (~80 % půdy, 17 % kalorií, 38 % bílkovin – Our World in Data; o 75 % méně půdy – Poore & Nemecek 2018; ověřené zdroje v `scenes/kpz-telata/odpovedi-komentare.md`), plýtvání (kráva většinu krmiva spotřebuje na vlastní život), monokultury pro krmivo (sója, kukuřice na siláž), veganský svět by se uživil na menší ploše (luštěniny, zelené hnojení, kompost, bezdobytčí farmy).
+- Kdo píše slušně (i chovatel/ka), tomu odpovídat **s pokorou**: poděkovat, uznat, v čem má pravdu, co nevíme, dohledat a říct, že jsme dohledávali.
+- Délku hlídat podle sítě: Instagram ≤ 2 200 znaků (počítat i emoji), Facebook bez praktického limitu.
 - Ukládat do `scenes/<projekt>/odpovedi-komentare.md` a commitnout.
