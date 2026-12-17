@@ -16,3 +16,20 @@ Znovu sestavit (z cache, nic se neplatí):
 
 Nový hlas mluví při stejném nastavení zhruba o 19 % pomaleji (ukázka 26,3 s proti 22,1 s) – celý reel by vyšel ~3:20, tj. nad limitem
 2:59; při výběru doladit `speed` / `tempo`. Přepis (Scribe) ukázek 2–4 sedí slovo od slova.
+
+## Ženské hlasy (2026-12-17)
+
+KPZ: „Ukázka 3 nezní špatně. Co nějakej ženskej hlas? … Nepošlu ID, vyber nějaký.“ Klíč v prostředí nemá `voices_read`
+(knihovna) ani `voice_generation` (návrh hlasu podle popisu), takže rodilé české hlasy vybrat nejde. Zkoušeny výchozí ženské
+hlasy ElevenLabs (anglické, česky přes `eleven_multilingual_v2`) se stejným textem a zpracováním jako ukázka 3:
+
+| ukázka | hlas | voice_id | délka |
+|---|---|---|---|
+| E | Sarah | `EXAVITQu4vr4xnSDxMaL` | 22 s |
+| F | Matilda | `XrExE9yKIg1WjnnlVkGX` | 24 s |
+| G | Jessica | `cgSgspJ2msm6clMCkdW9` | 22 s |
+| H | Alice | `Xb7hH8MSUJpSbSDYk0k2` | 26 s |
+
+Přepis (Scribe) sedí u všech, přízvuk ale přepis nezachytí – posoudit poslechem. Rodilé české ženské hlasy: KPZ pošle ID
+z knihovny, nebo klíči přidá právo Voices: Read.
+

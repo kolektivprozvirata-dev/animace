@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.31.1**
+**Verze skillu: 0.31.2**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -169,3 +169,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-12-03 | 0.30.0 | kpz-brojleri v8 | „Ten konec ‚Kolektiv pro zvířata – zdroje v popisku‘ dej stejně, jako si to udělal u reelu o krávách.“ „Mohla by tam být ještě zmínka o tom, že naše domácí mazlíčky také nenecháme válet ve výkalech, tak proč si to zaslouží kuřata? Také, že tato kuřata se prodávají ve většině řetězců.“ | **v8**: podpis = nahrávka z telat (cache, `tempo` 1.0087 jen pro segment – nová volba `tts.py`), nové věty pet1/pet2/shop + grafika (pes a kočka v pelíšku, „?“, regál s vaničkami – ikony `cat`, `dog`, `chickenpack` ve `vox-icons.js`); otázka: 4 ukázky s větou před i po, v renderu seed 2; 2:48,9, přepis sedí na 427 slovech. |
 | 2026-12-17 | 0.31.0 | kpz-brojleri (hlas) | „Zkusím jinej hlas. Jak to mám udělat v elevenlabs?“ „Vyber ukázky ty.“ „QQEKqkfC43uPPOnuPhjI“ „Mně jde o to, že to zní moc strojově tím, že je to namluvený profi dabérem a zároveň je to AI.“ | Návod na výběr hlasu; knihovnu API neprojde (chybí `voices_read`). 4 ukázky (současný / nový hlas × jako reel / přirozeněji) v `scenes/kpz-brojleri/ukazky-hlasu/`; nový hlas ~19 % pomalejší. |
 | 2026-12-17 | 0.31.1 | kpz-brojleri (hlas) | „Ta trojka nezní špatně. Co nějakej ženskej hlas?“ | Ukázka 3 (nový hlas `QQEK…`, zpracování po odstavcích) je kandidát. KPZ zkouší i ženský hlas: ID vyberou v knihovně (klíč nemá `voices_read`), ukázky pak se stejným textem a zpracováním jako 3. |
+| 2026-12-17 | 0.31.2 | kpz-brojleri (hlas) | „Pošlu ID hlasů.“ → „Nepošlu, vyber nějaký.“ | Knihovna (`voices_read`) ani Voice Design (`voice_generation`) klíčem nejdou; 4 výchozí ženské hlasy ElevenLabs (Sarah, Matilda, Jessica, Alice) se zpracováním jako ukázka 3 – nejsou rodilé, přízvuk posoudí KPZ (`ukazky-hlasu/README.md`). |
