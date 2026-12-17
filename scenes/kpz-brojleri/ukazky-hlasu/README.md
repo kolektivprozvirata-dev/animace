@@ -33,3 +33,4 @@ hlasy ElevenLabs (anglické, česky přes `eleven_multilingual_v2`) se stejným 
 Přepis (Scribe) sedí u všech, přízvuk ale přepis nezachytí – posoudit poslechem. Rodilé české ženské hlasy: KPZ pošle ID
 z knihovny, nebo klíči přidá právo Voices: Read.
 
+**Výsledek (2026-12-17):** ženské hlasy KPZ odmítli („zní to vše na kokot“), zůstává původní hlas `dSByRdUbTGloB7TFA1qD` – reel v8 beze změny.
