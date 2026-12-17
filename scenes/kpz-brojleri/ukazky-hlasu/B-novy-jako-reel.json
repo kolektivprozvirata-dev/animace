@@ -1,0 +1,59 @@
+{
+ "engine": "elevenlabs",
+ "voice_id": "QQEKqkfC43uPPOnuPhjI",
+ "model_id": "eleven_multilingual_v2",
+ "el_cache": "../el-cache",
+ "gap": 0.255,
+ "lead_in": 0.1,
+ "tail": 0.2,
+ "speed": 0.9,
+ "breath_pause": 0.19,
+ "tempo": 1.05,
+ "segments": [
+  {
+   "id": "hook0",
+   "text": "Válí se vaše jídlo ve svých vlastních *výkalech?*",
+   "pause": 0.425,
+   "el": {
+    "context": false
+   }
+  },
+  {
+   "id": "hook1",
+   "text": "Než kuře skončí na talíři, žije ve většině případů v hale s *desítkami tisíc* dalších.",
+   "pause": 0.245,
+   "el": {
+    "context": false
+   }
+  },
+  {
+   "id": "hook2",
+   "text": "Celý jeho život trvá jen kolem *30 dní.*",
+   "say": "Celý jeho život trvá jen kolem třiceti dní.",
+   "pause": 0.245
+  },
+  {
+   "id": "hook3",
+   "text": "A celou tu dobu žije na *stejné podestýlce*, která se nemění.",
+   "pause": 1.0,
+   "el": {
+    "next_text": "Možná znáte fotky z hal, které vám ukazují prodejci takzvaného kuřecího: roztomilá malá žlutá kuřátka na čisté podestýlce, kde má každé kuřátko spoustu prostoru."
+   }
+  },
+  {
+   "id": "pet1",
+   "text": "Svého psa nebo kočku bychom v tom nenechali *ani den.*",
+   "pause": 0.22,
+   "el": {
+    "previous_text": "A většina z nich se předtím válí ve vlastních výkalech."
+   }
+  },
+  {
+   "id": "pet2",
+   "text": "Proč by si to zasloužila *kuřata?*",
+   "el": {
+    "next_text": "Maso z takových hal přitom prodává většina obchodních řetězců."
+   }
+  }
+ ]
+}
