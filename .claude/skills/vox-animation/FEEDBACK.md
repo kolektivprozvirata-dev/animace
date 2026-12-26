@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.32.0**
+**Verze skillu: 0.33.0**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -64,7 +64,8 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 - **[vizuál]** Skutečné fotky zvířat ve 4–6 klíčových momentech (hook, tele samo, hala, pastva, pouto), ilustrace na vysvětlování; ne rychlá montáž fotek na konci. _(2026-10-19, kpz-telata v5)_
 - **[vizuál]** Fotky ne celé přes obraz, ale jako **papírové výstřižky**: zvíře vystřižené s okrajem z utrženého papíru (`scripts/cutout.py`), prostředí jako utržený kus fotky. _(2026-10-19, kpz-telata v5)_
 - **[vizuál]** Ve výstřižcích jen **celá zvířata** – žádné useknuté půlky těla (fotka oříznutá okrajem = nepoužít). _(2026-10-19, kpz-telata v5)_
-- **[vizuál]** Jednotné pravidlo: **zvíře = fotka (výstřižek), kresba = jen věci a schémata** (grafy, šipky, ikony, pohled shora). Stejnou věc neukazovat jednou fotkou a jindy kresbou. _(2026-10-20, kpz-telata v10)_
+- **[vizuál]** Jednotné pravidlo: **zvíře = fotka (výstřižek), kresba = jen věci a schémata** (grafy, šipky, ikony, pohled shora). Stejnou věc neukazovat jednou fotkou a jindy kresbou. Platí **pro všechna zvířata, i psa a kočku** (kuřata v8: kreslení pes a kočka → KPZ „dej realný, najdi fotky a udělej jejich výřez“). Jídlo z nich (maso v obchodě) taky fotka – kresbou jen obal (vanička, cenovka). _(2026-10-20, kpz-telata v10; 2026-12-26, kpz-brojleri v9)_
+- **[vizuál]** Kresby ve videích KPZ (ikony, předměty) **vždy ve stylu KPZ** – „špinavá punková grafika“: ploché tvary bez obrysů v paletě KPZ, tmavě modrá s krémovými rytinami, zrno linorytu `filter="url(#kpz-lino)"`, pruhy a štítky s `.print`. **Ne voxovské ikony `VOXI.icon()` s inkoustovým obrysem** (kuřata v8: vaničky, cenovky, pes a kočka – „by měly být v našem KPZ grafickém stylu, koukni na ostatní ikonky co máme“). Nová ikona = nová nálepka v `brand/kpz/kpz-theme.js` (`KPZ.sticker()`, vzor sprig/wheat/heart, `chickenpack`, `pricetag`); `VOXI.icon()` jen přebarvené v kroužku (stodola, košík), pokud ho už video má. _(2026-12-26, kpz-brojleri v9)_
 - **[vizuál]** Při „vytržení“ jednoho zvířete z fotky nesmí tomu, které zůstane, chybět kus těla (díra po vytrženém). Použít dvojici srovnaných fotek – s teletem a stejnou bez telete – a `scripts/tear_swap.py`: v okamžiku trhnutí se kráva vymění za celou. _(2026-10-21, kpz-telata v10 → v11)_
 - **[obsah]** Fotky zvířat musí odpovídat tématu: ve videu o mléčných chovech ukazovat mléčná plemena (holštýnka apod.), ne tzv. masný skot – ten jen tam, kde o něm hlas mluví. _(2026-10-21, kpz-telata v11)_
 - **[vizuál]** Stejnou fotku zvířete nepoužívat ve víc záběrech (opakování je vidět); výjimka = záměrná návaznost (stejná kráva plynule přejede do dalšího záběru). _(2026-10-21, kpz-telata v11)_
@@ -172,3 +173,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-12-17 | 0.31.1 | kpz-brojleri (hlas) | „Ta trojka nezní špatně. Co nějakej ženskej hlas?“ | Ukázka 3 (nový hlas `QQEK…`, zpracování po odstavcích) je kandidát. KPZ zkouší i ženský hlas: ID vyberou v knihovně (klíč nemá `voices_read`), ukázky pak se stejným textem a zpracováním jako 3. |
 | 2026-12-17 | 0.31.2 | kpz-brojleri (hlas) | „Pošlu ID hlasů.“ → „Nepošlu, vyber nějaký.“ | Knihovna (`voices_read`) ani Voice Design (`voice_generation`) klíčem nejdou; 4 výchozí ženské hlasy ElevenLabs (Sarah, Matilda, Jessica, Alice) se zpracováním jako ukázka 3 – nejsou rodilé, přízvuk posoudí KPZ (`ukazky-hlasu/README.md`). |
 | 2026-12-17 | 0.32.0 | kpz-brojleri (hlas) | „Zní to vše na kokot. Zůstaňme u toho, co jsme vybrali původně, než jsem tě požádal o změnu.“ | Hlas zůstává původní `dSByRdUbTGloB7TFA1qD` (reel v8 beze změny); nové pravidlo: žádné výchozí anglické hlasy pro češtinu. |
+| 2026-12-26 | 0.33.0 | kpz-brojleri v9 | „Ty ikonky toho kuřecího ve 2:34 by měly být v našem KPZ grafickém stylu… taková ta špinavá punková grafika. To samý chvíli předtím, jak je tam ten pes a kočka.“ „Tu kočku a psa dej realný, najdi nějaký fotky a udělej jejich výřez.“ „Tady máš třeba real kuřecí a můžeš to dát do vaničky, ale nechám to na tobě.“ | Pes a kočka = utržené kusy fotek (Unsplash, provizorně), maso = výstřižek fotky od KPZ ve vaničce jako linoryt nálepka (`KPZ.sticker('chickenpack', …, false)`), cenovky a police ve stylu KPZ. Nová pravidla: kresby u KPZ jen ve stylu KPZ; „zvíře = fotka“ i pro psa a kočku. |

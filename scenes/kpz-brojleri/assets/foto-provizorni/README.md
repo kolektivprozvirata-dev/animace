@@ -21,3 +21,17 @@ Postup výstřižků:
     python3 .claude/skills/vox-animation/scripts/cutout.py kure-sedi-podestylka-upr.jpg vystrizky/kure-sedi-tvar.png --piece --shape blob --crop 470,110,1185,722 --seed 5
 
 (`kure-velke.png`: matte z `cutout.py` s vymaskovanou plošinou váhy – nohy a kroužek ponechané podle barvy.)
+
+## Pes a kočka (v9, 2026-12-26)
+
+Z datasetu **`wtcherr/unsplash_20k`** (fotky z Unsplash, 512 px) – `hf_photos.py "cat|cats|kitten|dog|dogs|puppy" …`.
+Unsplash licence volné použití dovoluje, ale autora z datasetu dohledat nejde – před zveřejněním ověřit nebo nahradit.
+
+| soubor | zdroj (soubor z datasetu) | úprava | kde ve videu |
+|---|---|---|---|
+| kote-deka.jpg → `vystrizky/kote-deka-tvar.png` | `01_2_0570` | utržený kus | „Svého psa nebo *kočku*…“ (2:25) |
+| pes-pelisek.jpg → `vystrizky/pes-pelisek-tvar.png` | `01_0_0758` | utržený kus, **štítek výrobce na pelíšku rozmazaný** (měkká maska) | „Svého *psa*…“ (2:25) |
+
+    python3 .claude/skills/vox-animation/scripts/cutout.py kote-deka.jpg vystrizky/kote-deka-tvar.png --piece --shape blob --crop 50,80,470,740 --seed 6
+    python3 .claude/skills/vox-animation/scripts/cutout.py pes-pelisek.jpg vystrizky/pes-pelisek-tvar.png --piece --shape blob --crop 30,250,512,683 --seed 4
+    # pak rozmazat štítek: GaussianBlur(9) přes zaoblený obdélník (200,312)–(300,362) s maskou rozmazanou o 7 px

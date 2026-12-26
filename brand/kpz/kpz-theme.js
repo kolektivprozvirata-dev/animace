@@ -7,6 +7,7 @@
  *   KPZ.blocks('.h1, .h2');            // text → bloky po řádcích (teal)
  *   el.innerHTML = KPZ.badge(170);     // kulaté černé logo
  *   el.innerHTML = KPZ.sticker('sprig'|'wheat'|'heart');   // linoryt nálepky
+ *   el.innerHTML = KPZ.sticker('chickenpack', 'KUŘECÍ', false) | KPZ.sticker('pricetag', 'Kč');   // linoryt vanička / cenovka
  *   <path filter="url(#kpz-brush)">    // tah štětcem (šipky, škrty)
  *
  * Vše je deterministické (pevné seedy), takže render je opakovatelný.
@@ -14,6 +15,7 @@
 (function () {
   const BASE = (document.currentScript && document.currentScript.src || '').replace(/[^/]*$/, '');
   const NAVY = '#17323d', CREAM = '#efe4dd', RASP = '#d9465f', MAROON = '#920637';
+  const MUSTARD = '#d38f03', MEAT = '#f3cfc2';
 
   const FILTERS = `
     <!-- tiskový grunge na bloky textu: lehce roztřepené hrany + vybledlá místa
@@ -186,8 +188,27 @@
             <path d="M68,90 C74,78 84,76 92,80 M70,114 C68,106 68,100 70,96" fill="none" stroke="${CREAM}" stroke-width="5" stroke-linecap="round"/>`;
       return `<svg viewBox="0 0 210 210" width="100%" overflow="visible"><g filter="url(#kpz-lino)">${s}</g></svg>`;
     },
+    // ---- linoryt ilustrace (kuřata v9, 2026-12-26): plochý tmavý tvar, krémové rytiny, zrno #kpz-lino ----
+    // vanička s kuřecím masem a štítkem
+    // meat = false: jen vanička (maso dodá scéna – např. výstřižek skutečné fotky za vaničkou)
+    chickenpack: (txt = 'KUŘECÍ', meat = true) => {
+      const s = `${meat ? `<path d="M30,54 C32,26 64,14 98,22 C128,12 166,22 172,54 Z" fill="${MEAT}"/>
+        <path d="M70,26 C78,36 80,46 78,54 M128,24 C120,36 118,46 120,54 M44,44 C48,36 54,32 62,30" fill="none" stroke="${NAVY}" stroke-width="4" stroke-linecap="round"/>
+        <path d="M140,30 L156,22 M150,40 L164,33" stroke="${CREAM}" stroke-width="4" stroke-linecap="round"/>` : ''}
+        <path d="M6,52 L194,52 L182,124 L18,124 Z" fill="${NAVY}"/>
+        <path d="M16,62 L184,62" stroke="${CREAM}" stroke-width="4" stroke-linecap="round" stroke-dasharray="26 9"/>
+        <rect x="42" y="74" width="116" height="40" fill="${MUSTARD}"/>
+        <text x="100" y="105" text-anchor="middle" font-size="34" fill="${NAVY}">${txt}</text>`;
+      return `<svg viewBox="0 0 200 130" width="100%" overflow="visible"><g filter="url(#kpz-lino)">${s}</g></svg>`;
+    },
+    // cenovka
+    pricetag: (txt = 'Kč') => {
+      const s = `<path d="M28,4 L116,4 L116,66 L28,66 L4,35 Z" fill="${CREAM}"/><circle cx="26" cy="35" r="6" fill="${NAVY}"/>
+        <text x="74" y="51" text-anchor="middle" font-size="40" fill="${NAVY}">${txt}</text>`;
+      return `<svg viewBox="0 0 120 70" width="100%" overflow="visible"><g filter="url(#kpz-lino)">${s}</g></svg>`;
+    },
   };
-  const sticker = (name) => STICKERS[name]();
+  const sticker = (name, ...a) => STICKERS[name](...a);
 
   window.KPZ = { theme, bg, blocks, kb, badge, sticker, colors: { NAVY, CREAM, RASP, MAROON } };
 })();

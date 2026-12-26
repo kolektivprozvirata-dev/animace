@@ -43,7 +43,14 @@ tempo 1,0087 jen pro tuto větu). Nové věty po „…válí ve vlastních výk
 zasloužila kuřata?“ (v renderu ukázka 3 = seed 2) a „Maso z takových hal přitom prodává většina obchodních řetězců.“ (odhad
 MZe 95 %). Grafika: pes a kočka v pelíšku, „?“, regál s vaničkami. Přepis sedí na 427 slovech.
 
-## Do v9 (sbírá se – nevyrábět, dokud KPZ neřekne)
+## v9 (2026-12-26) – render `out/kpz-brojleri-reel-v9.mp4`, hlas beze změny (`vo-v8.json` → `assets-v8/`, 2:48,9), scénář `scenar-v8.md`
+
+Jen grafika (KPZ: „ikonky by měly být v našem KPZ grafickém stylu“, „kočku a psa dej realný“): pes a kočka (2:25) = utržené kusy
+skutečných fotek místo kreslených (pelíšek je přímo na fotce psa); regál (2:31) = vanička „KUŘECÍ“ jako linoryt nálepka KPZ
+s výstřižkem fotky syrového kuřete od KPZ, cenovky „Kč“ krémové s linorytem, police jako potištěné pruhy. Fotky psa a kočky
+jsou provizorní (`assets/foto-provizorni/README.md`), kuře od KPZ (`assets/foto-kpz/README.md`).
+
+## Do v10 (sbírá se – nevyrábět, dokud KPZ neřekne)
 
 | # | datum | úprava | stav |
 |---|---|---|---|
@@ -54,3 +61,4 @@ MZe 95 %). Grafika: pes a kočka v pelíšku, „?“, regál s vaničkami. Pře
 | 5 | 2026-11-13 | (z v6) Úvodní otázka zní „chcíple“, hlavně konec – vybrat z ukázek 1–4 (bez kontextu seed 3 / 4 / 1; nápověda „zeptal se vážně a důrazně“ seed 4), pak render v7. | hotovo ve v7 – vybrána 2 (seed 4) |
 | 6 | 2026-12-03 | (z v8) Otázka „Proč by si to zasloužila kuřata?“ – ukázky 1–4 s větou před i po (1 = bez seedu, 2 = seed 1, 3 = seed 2, 4 = seed 3); v renderu 3. Když KPZ vyberou jinou, jen přepnout seed u `pet2` a přerenderovat. | čeká na výběr KPZ |
 | 7 | 2026-12-17 | Jiný hlas? Zkoušen hlas `QQEK…` (ukázka 3 „nezní špatně“) a 4 výchozí ženské hlasy – KPZ: zůstat u původního hlasu (`ukazky-hlasu/`). Zpracování po odstavcích jde případně použít i se současným hlasem (ukázka 4). | rozhodnuto – hlas beze změny |
+| 8 | 2026-12-26 | (z v9) Fotky psa a kočky (Unsplash přes dataset) a syrového kuřete (od KPZ) – před zveřejněním ověřit původ a licenci, případně nahradit fotkami KPZ. | k ověření |

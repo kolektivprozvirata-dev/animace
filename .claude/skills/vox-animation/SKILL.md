@@ -75,6 +75,7 @@ zadání větší než jeden záběr:
 `runtime/vox-icons.js`: `VOXI.cow()`, `VOXI.cow({calf:true, facing:'right', spots:false})`,
 `VOXI.cowTop()`, `VOXI.icon('germ'|'scissors'|'milk'|'cart'|'plant'|'tag'|'barn'|'cat'|'dog'|'chickenpack')`
 (kočka a pes sedí zepředu, pes s obojkem; `chickenpack` = vanička „KUŘECÍ“, text jde změnit argumentem).
+U KPZ tyto ikony nepoužívat – mají vlastní linoryt nálepky (`KPZ.sticker()` v `brand/kpz/kpz-theme.js`) a zvířata jen fotkou (FEEDBACK).
 Papírový výřez s trhaným okrajem je zabudovaný. Nové ilustrace přidávej sem, ať jsou znovupoužitelné.
 Barvy ilustrací lze přepnout pro celou scénu: `VOXI.palette({ ink, paper, border, red, blue, … })`
 (volat před kreslením).

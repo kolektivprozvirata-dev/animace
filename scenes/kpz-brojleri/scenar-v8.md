@@ -7,6 +7,7 @@ Z v7 (`scenar-v7.md`). Změny KPZ (2026-12-03):
   obchodních řetězců (odhad MZe: 95 % kuřecího v obchodech je z konvenčních chovů).
 - Otázka „Proč by si to zasloužila kuřata?“: ze 4 ukázek (s větou před i po) v renderu **trojka** (seed 2: +0,5 pt, p90 +6,1,
   konec +2,8, důraz na „kuřata“) – KPZ může vybrat jinou.
+- **v9 (2026-12-26, jen grafika):** pes a kočka jako utržené kusy fotek, regál s vaničkami „KUŘECÍ“ (linoryt KPZ + fotka kuřete od KPZ), cenovky a police ve stylu KPZ. Hlas i text beze změny.
 *hvězdičky* = slovo zvýrazněné v titulcích. Ověření tvrzení: `overeni-tvrzeni.md`.
 
 # A · HLAS A TITULKY
@@ -67,6 +68,12 @@ Kolektiv pro zvířata. Zdroje v popisku.
 - „Maso z takových hal…“: regál se dvěma policemi, šest vaniček „KUŘECÍ“ s cenovkami, štítek „Většina obchodních řetězců“;
   pak kruh nabídka – poptávka jako dřív.
 - Řádek se zdrojem u regálu: odhad MZe (95 % kuřecího v obchodech z konvenčních chovů, Seznam Zprávy) + VÚŽV.
+
+# B (v9) · ZMĚNY V GRAFICE PROTI v8
+
+- Kočka a pes: místo kreseb **utržené kusy fotek** – kotě na dece a pes v pelíšku (štítek výrobce rozmazaný); kreslený pelíšek pryč.
+- Regál: vaničky „KUŘECÍ“ jako **linoryt nálepka KPZ** (tmavě modrá, krémové rytiny, hořčicový štítek) a v nich **výstřižek fotky
+  syrového kuřete** (od KPZ); cenovky „Kč“ krémové s linorytem; police jako potištěné tmavě tyrkysové pruhy.
 - Outro: „Zdroje v popisku“ se objeví se slovem „Zdroje“ (podpis je zas jedna věta jako u telat).
 
 # B (v7) · ZMĚNY V GRAFICE PROTI v5
