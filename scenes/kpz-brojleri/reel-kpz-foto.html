@@ -2,7 +2,7 @@
 <html lang="cs">
 <head>
 <meta charset="utf-8">
-<title>KPZ – kuřata ve výkalech (reel 9:16, styl KPZ, v9)</title>
+<title>KPZ – kuřata ve výkalech (reel 9:16, styl KPZ, v10)</title>
 <link rel="stylesheet" href="../../.claude/skills/vox-animation/runtime/vox.css">
 <link rel="stylesheet" href="../../brand/kpz/kpz-theme.css">
 <script src="../../.claude/skills/vox-animation/runtime/vox.js"></script>
@@ -64,7 +64,7 @@
         <clipPath id="h-clip"><rect id="h-cliprect" x="90" y="40" width="900" height="140"/></clipPath></defs>
       <g clip-path="url(#h-clip)"><path id="h-litter" fill="url(#h-grad)"/><g id="h-straw"></g></g>
       <text x="100" y="235" font-size="40" fill="var(--kpz-teal-d)">DEN 1</text>
-      <text x="980" y="235" text-anchor="end" font-size="40" fill="var(--kpz-teal-d)" id="h-d35">DEN 35</text>
+      <text x="980" y="235" text-anchor="end" font-size="40" fill="var(--kpz-teal-d)" id="h-d35">DEN 30</text>
     </svg>
     <div class="abs tag green big print" id="h-same" style="left:90px; top:1110px; white-space:nowrap">Pořád stejná podestýlka</div>
   </div></div>
@@ -90,7 +90,7 @@
       <path id="r-line" d="M100,40 L960,40" stroke="var(--kpz-teal-d)" stroke-width="6" fill="none" stroke-linecap="round"/>
       <path id="r-head" d="M930,18 L962,40 L930,62" stroke="var(--kpz-teal-d)" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="200" y="110" text-anchor="middle" font-size="42" fill="var(--kpz-teal-d)">DEN 1</text>
-      <text x="780" y="110" text-anchor="middle" font-size="42" fill="var(--kpz-teal-d)" id="r-d35">DEN 35</text>
+      <text x="780" y="110" text-anchor="middle" font-size="42" fill="var(--kpz-teal-d)" id="r-d35">DEN 30</text>
     </svg>
     <div class="kpz-cut" id="r-chick" style="left:70px; top:760px; width:280px"><img src="assets/foto-provizorni/vystrizky/kuratko-stoji.png"></div>
     <div class="kpz-cut" id="r-big" style="left:520px; top:430px; width:470px"><img src="assets/foto-provizorni/vystrizky/kure-velke-vaha.png"></div>
@@ -123,12 +123,12 @@
     <div class="abs tag red big print" id="p-old" style="left:600px; top:412px; font-size:42px; white-space:nowrap">V praxi spíš ne</div>
     <div class="abs tag print" id="p-stay" style="left:560px; top:760px; font-size:42px; white-space:nowrap">Stará zůstává pod ní</div>
     <div class="abs tag yellow big print" id="p-out" style="left:90px; top:1090px; font-size:50px; line-height:1.15">Vyklízí se až po<br>odvozu na jatka</div>
-    <!-- kalendář: 35 dní -->
+    <!-- kalendář: 30 dní (v10 – KPZ: výkrm zhruba 4 týdny, 4–5 týdnů) -->
     <div class="card" id="p-cal" style="left:110px; top:380px; width:860px; padding:24px 30px">
-      <div class="mono" style="color:var(--kpz-teal)">Výkrm · zhruba 5 týdnů</div>
+      <div class="mono" style="color:var(--kpz-teal)">Výkrm · 4–5 týdnů</div>
       <svg width="800" height="400" style="margin-top:10px" id="p-cals"></svg>
     </div>
-    <div class="abs tag red big print" id="p-jatka" style="left:640px; top:880px; font-size:60px; white-space:nowrap">Jatka</div>
+    <div class="abs tag red big print" id="p-jatka" style="left:420px; top:762px; font-size:60px; white-space:nowrap">Jatka</div>
     <div class="abs h2 kblocks print" id="p-swap" style="left:110px; top:1010px"><span class="strike-wrap"><span class="kb cream">Výměna podestýlky</span><span class="strike" id="p-strike"></span></span></div>
   </div></div>
 
@@ -360,7 +360,7 @@
     for (let i = 0; i < n; i++) { const x = x0 + R() * (x1 - x0), y = y0 + R() * (y1 - y0), a = R() * Math.PI;
       s += `<line x1="${x.toFixed(1)}" y1="${y.toFixed(1)}" x2="${(x + len * Math.cos(a)).toFixed(1)}" y2="${(y + len * Math.sin(a)).toFixed(1)}" stroke="${color}" stroke-width="${wdt}" stroke-linecap="round"/>`; }
     return s; };
-  // hook: pruh podestýlky, který se doprava zatmavuje (Den 1 → Den 35)
+  // hook: pruh podestýlky, který se doprava zatmavuje (Den 1 → Den 30)
   $('#h-litter').setAttribute('d', wavyTop(90, 990, 70, 18, 11) + ' L990,180 L90,180 Z');
   $('#h-straw').innerHTML = straw(90, 90, 990, 80, 175, '#f6ead0', 12, 20, 4) + straw(60, 560, 990, 80, 175, '#3f2a19', 13, 26, 9);
   // řez podestýlkou: hobliny dole, nad nimi vrstvy trusu (týdny 1–5), navrch tenká nová vrstva
@@ -369,8 +369,8 @@
     `<g id="pl${i}"><path d="${wavyTop(0, 900, y, i ? 22 : 10, 30 + i)} L900,${y + h + 10} L0,${y + h + 10} Z" fill="${c}"/>${
       i ? straw(26, 10, 890, y + 8, y + h, '#2e1f14', 40 + i, 20, 8) : straw(70, 10, 890, y + 6, y + h, '#fff6e0', 40, 22, 5)}</g>`).join('');
   $('#p-new').innerHTML = `<path d="${wavyTop(0, 900, 112, 10, 50)} L900,150 L0,150 Z" fill="#f2e3c0"/>${straw(60, 10, 890, 114, 146, '#fffaf0', 51, 20, 4)}`;
-  // kalendář 5 × 7 dní
-  (() => { let s = ''; for (let i = 0; i < 35; i++) { const c = i % 7, r = Math.floor(i / 7), x = c * 114, y = r * 78;
+  // kalendář: 30 dní (4 týdny + 2 dny)
+  (() => { let s = ''; for (let i = 0; i < 30; i++) { const c = i % 7, r = Math.floor(i / 7), x = c * 114, y = r * 78;
     s += `<rect x="${x}" y="${y}" width="104" height="68" fill="none" stroke="var(--kpz-teal-d)" stroke-width="3"/>
       <path id="cx${i}" d="M${x + 22},${y + 14} L${x + 82},${y + 54} M${x + 82},${y + 14} L${x + 22},${y + 54}" stroke="var(--kpz-maroon)" stroke-width="9" stroke-linecap="round" fill="none"/>`; }
     $('#p-cals').innerHTML = s; })();
@@ -497,9 +497,9 @@
       set('#p-topx', { sx: prog(t, W('pod2', 'praxi') - 0.05, 0.3, ease.outCubic) });
       popIn('#p-old', t, W('pod2', 'neděje') - 0.15, { r: -2, o: 1 - outS });
       popIn('#p-out', t, W('pod2b', 'vyklidí') - 0.1, { r: -2, o: 1 - outS });
-      // kalendář: 35 dní se odškrtá během otázky, na konci „Jatka“
+      // kalendář: 30 dní se odškrtá během otázky, na konci „Jatka“ hned za posledním dnem
       slideIn('#p-cal', t, t3 - 0.05, 0, 100, 0.5);
-      for (let i = 0; i < 35; i++) draw('#cx' + i, prog(t, t3 + 0.25 + i * (E('pod3') - t3 - 0.6) / 35, 0.15));
+      for (let i = 0; i < 30; i++) draw('#cx' + i, prog(t, t3 + 0.25 + i * (E('pod3') - t3 - 0.6) / 30, 0.15));
       popIn('#p-jatka', t, W('pod3', 'jatka') - 0.1, { r: -6 });
       slideIn('#p-swap', t, t4 - 0.1, 0, 60, -1);
       set('#p-strike', { sx: prog(t, W('pod4', 'nepočítá') - 0.1, 0.35, ease.outCubic) });

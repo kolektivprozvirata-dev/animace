@@ -76,6 +76,7 @@ všude mokrá; tvrdíme, že je to pořád ta samá vrstva, do které celý výk
 - **Vyhl. 377/2013 Sb., příloha č. 1 A**: drůbež – **čerstvý trus 9,4 t/rok na 1 DJ** (1 DJ = 500 kg živé hmotnosti, 28 % sušiny);
   **příloha 1 C: brojleři – průměrná hmotnost 1,0 kg/ks, 0,002 DJ/ks**. https://www.zakonyprolidi.cz/cs/2013-377 ✅ (text normativu)
 - Výpočet: 9,4 t × 0,002 = **18,8 kg trusu na jedno místo za rok** → za 35 dní **≈ 1,8 kg**, za 40 dní ≈ 2,1 kg na kuře.
+  ⚠️ v10 (2026-12-27): KPZ – výkrm „4 týdny cca, mezi 4 a 5“ → za 30 dní **≈ 1,5 kg** (hala 30 000 kuřat ≈ 46 t). „Dvě kila“ platí jen pro horní hranici – k rozhodnutí (`dalsi-verze.md` #9).
   Kuře na konci váží ≈ 2 kg → „**skoro tolik, kolik samo váží**“.
 - Hala s 30 000 kuřaty: 30 000 × 1,8 kg ≈ **54 t** čerstvého trusu za jeden výkrm (část vody se odpaří) → „**desítky tun**“.
 - Kontrola řádu: kuře spotřebuje za výkrm ≈ 3–4 kg krmiva; normativ je spíš konzervativní.

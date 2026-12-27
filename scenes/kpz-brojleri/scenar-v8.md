@@ -7,6 +7,7 @@ Z v7 (`scenar-v7.md`). Změny KPZ (2026-12-03):
   obchodních řetězců (odhad MZe: 95 % kuřecího v obchodech je z konvenčních chovů).
 - Otázka „Proč by si to zasloužila kuřata?“: ze 4 ukázek (s větou před i po) v renderu **trojka** (seed 2: +0,5 pt, p90 +6,1,
   konec +2,8, důraz na „kuřata“) – KPZ může vybrat jinou.
+- **v10 (2026-12-27, jen grafika):** kalendář „Výkrm · 4–5 týdnů“ s 30 dny (dřív „zhruba 5 týdnů“, 35 dní), „DEN 35“ → „DEN 30“ v úvodu a u růstu.
 - **v9 (2026-12-26, jen grafika):** pes a kočka jako utržené kusy fotek, regál s vaničkami „KUŘECÍ“ (linoryt KPZ + fotka kuřete od KPZ), cenovky a police ve stylu KPZ. Hlas i text beze změny.
 *hvězdičky* = slovo zvýrazněné v titulcích. Ověření tvrzení: `overeni-tvrzeni.md`.
 
