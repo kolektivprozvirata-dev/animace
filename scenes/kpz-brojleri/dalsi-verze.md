@@ -56,7 +56,13 @@ KPZ: „1:19 – ten výkrm je 4 týdny cca nebo něco mezi 4 a 5ti.“ Kalendá
 a odškrtá se 30 dní, „Jatka“ hned za posledním dnem. Sjednoceno i jinde: „DEN 35“ v úvodu (pruh podestýlky) a u růstu → „DEN 30“
 (hlas říká „kolem 30 dní“, na obrazovce „ČR: 30–35 dní“).
 
-## Do v11 (sbírá se – nevyrábět, dokud KPZ neřekne)
+## v11 (2026-12-27) – render `out/kpz-brojleri-reel-v11.mp4`, hlas `vo-v11.json` → `assets-v11/` (2:49,6), scénář `scenar-v11.md`
+
+Úvodní otázka víc jako otázka: 24 nových verzí, ukázky 1–3 (seed 8 / 19 / 11) + současná se zvednutým koncem → KPZ: **1 (seed 8)**
+(„dvojka taky není špatná, hodně podobná“). **„Výkaly“ místo „trus“** ve 4 větách hlasu (nově namluvené jen ty, přepis Scribe sedí),
+v grafice, zdrojích a popisku; zákonný název „drůbeží trus s podestýlkou“ jen jako citace. Text hlasu `hlas-v11.txt`.
+
+## Do v12 (sbírá se – nevyrábět, dokud KPZ neřekne)
 
 | # | datum | úprava | stav |
 |---|---|---|---|

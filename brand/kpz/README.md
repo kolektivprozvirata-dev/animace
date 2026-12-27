@@ -109,6 +109,7 @@ používat jen s vysvětlením.
 | krutá praxe, krutý systém | útoky na osoby |
 | rostlinné alternativy | „náhražky“ |
 | **tzv. masné krávy**, **tzv. dojnice** (vždy s „tzv.“) | „masné krávy“, „dojnice“ bez odstupu **[KPZ]** |
+| **výkaly** (u všech zvířat, i drůbeže) | „trus“ – zní odborně a zjemňuje; jen v citaci zákona („drůbeží trus s podestýlkou“) **[KPZ, kuřata v11]** |
 
 ## Podklady KPZ
 - `clanky/mlecne-kravy-materstvi-ve-sluzbach-vyroby.md` – článek KPZ s 30 zdroji

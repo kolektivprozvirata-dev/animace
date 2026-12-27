@@ -2,13 +2,13 @@
 <html lang="cs">
 <head>
 <meta charset="utf-8">
-<title>KPZ – kuřata ve výkalech (reel 9:16, styl KPZ, v10)</title>
+<title>KPZ – kuřata ve výkalech (reel 9:16, styl KPZ, v11)</title>
 <link rel="stylesheet" href="../../.claude/skills/vox-animation/runtime/vox.css">
 <link rel="stylesheet" href="../../brand/kpz/kpz-theme.css">
 <script src="../../.claude/skills/vox-animation/runtime/vox.js"></script>
 <script src="../../.claude/skills/vox-animation/runtime/vox-icons.js"></script>
 <script src="../../brand/kpz/kpz-theme.js"></script>
-<script src="assets-v8/vo-timing.js"></script>
+<script src="assets-v11/vo-timing.js"></script>
 <style>
   /* Scénář v7 (scenar-v7.md, hlas assets-v7/) ve stylu KPZ – šablona scenes/kpz-telata/reel-kpz-foto.html.
      Fotky v assets/foto-provizorni/ jsou provizorní (dataset na HF) – nahradit fotkami KPZ (README u fotek). */
@@ -83,7 +83,7 @@
     <div class="abs tag red big print" id="f-only" style="left:90px; top:620px; font-size:84px; white-space:nowrap">Jen na začátku</div>
   </div></div>
 
-  <!-- 3 · RŮST, PROSTOR, TRUS -->
+  <!-- 3 · RŮST, PROSTOR, VÝKALY -->
   <div id="s3" class="layer"><div class="world" id="w3">
     <div class="abs eyebrow" id="r-eye" style="left:80px; top:290px">Vyšlechtěná na rychlý růst</div>
     <svg class="abs" id="r-axis" width="1080" height="160" style="left:0; top:1040px">
@@ -104,7 +104,7 @@
     <div class="abs tag red big print" id="r-a4tag" style="left:110px; top:1060px; white-space:nowrap">≈ 1 list A4 na kuře</div>
     <div class="card" id="r-trus" style="left:90px; top:1040px; width:900px; padding:22px 34px">
       <div class="row"><div class="big-number" id="r-kg2" style="font-size:120px; color:var(--kpz-maroon)">≈ 2 kg</div>
-        <div class="h3" style="margin-left:30px; font-size:46px">trusu na kuře za výkrm<br><span style="color:var(--kpz-teal)" id="r-same2">skoro tolik, kolik samo váží</span></div></div>
+        <div class="h3" style="margin-left:30px; font-size:46px">výkalů na kuře za výkrm<br><span style="color:var(--kpz-teal)" id="r-same2">skoro tolik, kolik samo váží</span></div></div>
     </div>
   </div></div>
 
@@ -299,12 +299,12 @@
     [T('foto2'), C.s2[1], 'Zdroj: hala se před naskladněním čistí a stelí – vyhl. 208/2004 Sb. § 11 · kvalita podestýlky se s délkou výkrmu zhoršuje – Chodová (ČZU), Náš chov 2024'],
     [W('rust1', 'Za pár'), T('rust2'), 'Zdroj: hmotnost na konci výkrmu kolem 2 kg – Náš chov 2002, 2007, 2021'],
     [W('rust2', 'Ke konci'), T('trus1'), 'Zdroj: max. 33–42 kg/m² – zákon 246/1992 Sb. § 12d → při 2 kg 16–21 kuřat na m² (list A4 = 0,062 m²)'],
-    [W('trus1', 'Za celý'), C.s3[1], 'Zdroj: odhad podle normativu vyhl. 377/2013 Sb. (9,4 t čerstvého trusu na 500 kg živé hmotnosti za rok) · hala 30 000 kuřat ≈ 54 t'],
+    [W('trus1', 'Za celý'), C.s3[1], 'Zdroj: odhad podle normativu vyhl. 377/2013 Sb. (9,4 t čerstvých výkalů na 500 kg živé hmotnosti za rok) · hala 30 000 kuřat ≈ 54 t'],
     [W('pod1', 'Ta se'), T('pod3'), 'Zdroj: neměněná podestýlka, částečné doplňování nové – Mikulášková, Glancová (VÚŽV), Náš chov 2024 · stelivo se odstraní po vyskladnění – vyhl. 208/2004 Sb. § 11'],
     [C.s5[0] + 0.3, T('lez2'), 'Zdroj: kuřata většinu času sedí a leží na podestýlce – EFSA 2023 · zdravá kuřata ~76 % času (39–49 dní) – Weeks et al. 2000'],
     [T('lez2'), T('lez3'), 'Zdroj: popelení čistí peří; ke konci výkrmu ho omezuje horší podestýlka – EFSA 2023'],
-    [W('lez4', 'hnojivo') - 0.6, C.s5[1], 'Zdroj: drůbeží trus s podestýlkou = statkové hnojivo – vyhl. 377/2013 Sb.'],
-    [C.s6[0] + 0.3, T('dus2'), 'Zdroj: čpavek z trusu – M. Kosťuková (VFU), Náš chov 2023 · Mikulášková, Glancová (VÚŽV), Náš chov 2024'],
+    [W('lez4', 'hnojivo') - 0.6, C.s5[1], 'Zdroj: „drůbeží trus s podestýlkou“ = statkové hnojivo – vyhl. 377/2013 Sb.'],
+    [C.s6[0] + 0.3, T('dus2'), 'Zdroj: čpavek z výkalů – M. Kosťuková (VFU), Náš chov 2023 · Mikulášková, Glancová (VÚŽV), Náš chov 2024'],
     [T('dus2'), C.s6[1], 'Zdroj: popáleniny na kůži a končetinách – VÚŽV, Náš chov 2024 · kontaktní dermatitidy jsou bolestivé – EFSA 2023'],
     [T('shop') - 0.2, W('zav1b', 'neběží') - 0.3, 'Zdroj: odhad MZe – 95 % kuřecího masa v obchodech je z konvenčních chovů (Seznam Zprávy) · v konvenčních halách se podestýlka po celý výkrm nemění (VÚŽV)'],
     [C.s9[0] + 0.3, T('shop') - 0.2, 'Zdroj: ČSÚ 2025 – součet čtvrtletí ≈ 116 mil. poražených kuřat · podestýlka se po celý výkrm nemění – K. Mikulášková, L. Glancová (VÚŽV), Náš chov 2024'],
@@ -468,7 +468,7 @@
       set('#r-a4', { o: a4 });
       popIn('#r-a4tag', t, W('rust2', 'listu') - 0.1, { r: -2, o: 1 - prog(t, t3 - 0.15, 0.2) });
       // trus přibývá mezi kuřaty
-      for (let i = 0; i < 70; i++) { const p = prog(t, W('trus1', 'trusu') - 0.3 + i * 0.045, 0.2); set('#rt' + i, { o: p }); }
+      for (let i = 0; i < 70; i++) { const p = prog(t, W('trus1', 'výkalů') - 0.3 + i * 0.045, 0.2); set('#rt' + i, { o: p }); }
       slideIn('#r-trus', t, W('trus1', 'Za celý') - 0.1, 0, 90, -0.6);
       count('#r-kg2', 0, 2, prog(t, W('trus1', 'dvě') - 0.4, 0.8, ease.outCubic), (n) => '≈ ' + n.toFixed(1).replace('.', ',').replace(',0', '') + ' kg');
       set('#r-same2', { o: prog(t, W('trus1', 'skoro') - 0.1, 0.3) });
@@ -480,7 +480,7 @@
       const outS = prog(t, t3 - 0.25, 0.35, ease.inCubic);
       set('#p-sec', { o: prog(t, t0, 0.2) * (1 - outS), y: -outS * 60 });
       // vrstvy trusu přibývají (týdny 1–5) během „padá do stejné podestýlky…“
-      const tL = W('pod1', 'padá') - 0.1, dL = (W('pod1', 'nemění') - 0.1 - tL) / 5;
+      const tL = W('pod1', 'padají') - 0.1, dL = (W('pod1', 'nemění') - 0.1 - tL) / 5;
       LAY.forEach((_, i) => { const p = i ? prog(t, tL + (i - 1) * dL, 0.35, ease.outBack) : prog(t, t0, 0.2);
         set('#pl' + i, { y: (1 - p) * -80, o: p > 0 ? 1 : 0 }); });
       set('#p-l0', { o: prog(t, t0 + 0.1, 0.2) * (1 - prog(t, tL + dL, 0.2)) * (1 - outS) });
