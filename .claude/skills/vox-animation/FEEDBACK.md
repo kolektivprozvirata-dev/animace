@@ -1,6 +1,6 @@
 # Feedback & vývoj skillu
 
-**Verze skillu: 0.33.1**
+**Verze skillu: 0.33.2**
 
 Tento soubor je paměť skillu. Pravidla níže mají **přednost** před
 `references/style-guide.md`. Postup zápisu je v `SKILL.md` → „Smyčka zpětné vazby“.
@@ -175,3 +175,4 @@ Pravidla specifická pro organizaci KPZ (obsah, tón, slovník) jsou v
 | 2026-12-17 | 0.32.0 | kpz-brojleri (hlas) | „Zní to vše na kokot. Zůstaňme u toho, co jsme vybrali původně, než jsem tě požádal o změnu.“ | Hlas zůstává původní `dSByRdUbTGloB7TFA1qD` (reel v8 beze změny); nové pravidlo: žádné výchozí anglické hlasy pro češtinu. |
 | 2026-12-26 | 0.33.0 | kpz-brojleri v9 | „Ty ikonky toho kuřecího ve 2:34 by měly být v našem KPZ grafickém stylu… taková ta špinavá punková grafika. To samý chvíli předtím, jak je tam ten pes a kočka.“ „Tu kočku a psa dej realný, najdi nějaký fotky a udělej jejich výřez.“ „Tady máš třeba real kuřecí a můžeš to dát do vaničky, ale nechám to na tobě.“ | Pes a kočka = utržené kusy fotek (Unsplash, provizorně), maso = výstřižek fotky od KPZ ve vaničce jako linoryt nálepka (`KPZ.sticker('chickenpack', …, false)`), cenovky a police ve stylu KPZ. Nová pravidla: kresby u KPZ jen ve stylu KPZ; „zvíře = fotka“ i pro psa a kočku. |
 | 2026-12-27 | 0.33.1 | kpz-brojleri v10 | „1:19 – ten výkrm je 4 týdny cca nebo něco mezi 4 a 5ti.“ | Kalendář „Výkrm · zhruba 5 týdnů“ (35 dní) → „Výkrm · 4–5 týdnů“, odškrtá se 30 dní (jako „kolem 30 dní“ v hlase); „DEN 35“ v úvodu a u růstu → „DEN 30“ (pravidlo „opravit stejné tvrzení všude“). Odvozený odhad trusu (2 kg počítané z 35 dní) poslán KPZ k rozhodnutí. |
+| 2026-12-27 | 0.33.2 | kpz-brojleri v10 | „Nechat dvě kila.“ | Trus zůstává „odhadem dvě kila“ i při výkrmu 4–5 týdnů (rozhodnutí KPZ, zapsané v `overeni-tvrzeni.md` a `dalsi-verze.md` #9); v10 beze změny. |
